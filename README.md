@@ -29,6 +29,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [BloodyRAR](https://github.com/t12lve/BloodyRAR) — Manage compressed archives in a graphical file browser.
 - [Chum](https://github.com/xxxoooxoxo/Chum) — Keep a floating Markdown notebook above other macOS windows.
 - [DiskPulse](https://github.com/ngutman/diskpulse) — Track changes in Mac disk usage with a Blood engine and a SwiftUI interface.
+- [Glimpse](https://github.com/ExtraBinoss/Glimpse) — Press Space in GNOME Files to preview PDFs, edit text, play videos and rotate 3D models.
 - [PDF Editor](https://github.com/danxvv/pdfeditor-macos) — Edit text directly in PDF documents on macOS.
 - [Platelet (notes)](https://github.com/ryanmiville/platelet) — Open a floating Markdown note with a hotkey and edit it with Vim motions.
 - [Platelet (voice control)](https://github.com/markshenouda/Platelet) — Launch apps and control your Mac with spoken commands.
