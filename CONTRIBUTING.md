@@ -14,10 +14,10 @@ You can submit your own work or recommend someone else's. Search the [list](READ
 
 **Pull request** — Fork the repository, create a branch and [edit README.md](https://github.com/ExtraBinoss/awesome-blood/edit/main/README.md). Add one entry in alphabetical order under the closest heading. For a new category, update the navigation too. Open a pull request against main and include a link showing how the project uses Blood.
 
-Use one short English sentence describing what someone can do with the project. A demo link is optional.
+Use one short English sentence describing what someone can do with the project. Credit the GitHub repository owner using a linked handle, not a notification mention. A demo link is optional.
 
 ```markdown
-- [Project name](https://example.org/project) — Search local notes by tag and export matches as Markdown. [Try it](https://example.org/demo)
+- [Project name](https://github.com/owner/project) ([`@owner`](https://github.com/owner)) — Search local notes by tag and export matches as Markdown. [Try it](https://example.org/demo)
 ```
 
 A maintainer checks the links, relevance and description before merging. Submissions may be edited for clarity. Contributions to the list are released under [CC0 1.0](LICENSE).
