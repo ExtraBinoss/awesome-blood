@@ -122,6 +122,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloodver](https://github.com/wezter96/bloodver) — Compare semantic versions in Node.js using a WebAssembly core written in Blood.
 - [bloodvh](https://github.com/lassenordahl/bloodvh) — Cast rays, test collisions and find the nearest point on a triangle mesh.
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) — Render CommonMark documents as HTML.
+- [blutwurst](https://github.com/fnumatic/blutwurst) — Parse and serialize KDL v2 documents in pure Blood.
 - [bpe](https://github.com/superintelligenceco/bpe) — Tokenize text with tiktoken-compatible BPE encodings (`cl100k_base`, `o200k_base`, `r50k_base`) and train custom vocabularies in pure Blood.
 - [Casket](https://github.com/anomalyco/casket) — Run a build in a fresh native workspace using a library or standalone executable.
 - [hnsw](https://github.com/superintelligenceco/hnsw) — Run SIMD-accelerated approximate nearest-neighbor vector search with f32 FMA and i8x16 SQ8 quantization.
