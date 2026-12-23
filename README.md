@@ -6,7 +6,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 
 **Apps** · [Web apps](#web-apps) · [Desktop apps](#desktop-apps) · [Games](#games) · [AI and coding agents](#ai-and-coding-agents) · [Creative tools](#creative-tools) · [Command line](#command-line) · [Hardware](#hardware)
 
-**Development** · [Servers and APIs](#servers-and-apis) · [Networking](#networking) · [Databases and data formats](#databases-and-data-formats) · [Libraries](#libraries) · [Game engines and tools](#game-engines-and-tools) · [Developer tools](#developer-tools) · [Learning](#learning)
+**Development** · [Servers and APIs](#servers-and-apis) · [Networking](#networking) · [Operating systems](#operating-systems) · [Databases and data formats](#databases-and-data-formats) · [Libraries](#libraries) · [Game engines and tools](#game-engines-and-tools) · [Developer tools](#developer-tools) · [Learning](#learning)
 
 ## Web apps
 
@@ -84,14 +84,17 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [baoc](https://github.com/WillCraig/baoc) — Work through Advent of Code puzzles from the terminal.
 - [bcsv](https://github.com/anomalyco/blood/tree/HEAD/apps/bcsv) — Filter columns, compute statistics and convert CSV or TSV files.
 - [bdu](https://github.com/anomalyco/blood/tree/HEAD/apps/bdu) — Inspect disk usage interactively or from a script.
+- [bh](https://github.com/maria-rcks/bh) — Run common read-only GitHub CLI queries and pass other commands through to `gh`.
 - [bleedhix](https://github.com/kulmicas/bleedhix) — Edit text with Helix-style modal controls on macOS and Linux.
 - [bless](https://github.com/hyein-cbio/bless) — Page through plain text and BGZF-compressed files in the terminal.
 - [Blood Pressure](https://github.com/fedeya/blood-pressure) — Watch a heartbeat animation respond to CPU use on an Apple Silicon Mac.
 - [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) — Send files between computers using a short pairing code.
 - [blooddex](https://github.com/Decryptu/blooddex) — Browse Pokémon sprites in a terminal.
 - [BloodLog](https://github.com/0xkernveil/BloodLog) — Stream and filter local logs, apply Sigma rules and correlate events over time.
+- [brep](https://github.com/maria-rcks/brep) — Search file contents and directory trees on Linux with Blood implementations of GNU `grep` and `find`.
 - [bsed](https://github.com/FelineStateMachine/bsed) — Apply sed scripts to a stream of text.
 - [btree](https://github.com/ishaan-jindal/btree) — Print a directory tree with a Blood implementation of the tree command.
+- [burl](https://github.com/maria-rcks/burl) — Handle simple GET and HEAD requests directly and delegate other requests to `curl`.
 - [eda](https://github.com/ashaney/eda) — Browse folders side by side in a three-pane terminal file manager.
 - [gyrase](https://github.com/zaydiscold/gyrase) — Search and compare biological sequences from the command line.
 - [hemo](https://github.com/G9Pedro/hemo) — Automate Windows tasks such as editing files and taking screenshots.
@@ -129,6 +132,12 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [BloodRDP](https://github.com/orkuhh/bloodrdp) — Build a Remote Desktop Protocol client with Blood.
 - [hemogram](https://github.com/AmanoTeam/hemogram) — Experiment with the Telegram API using an MTProto client library.
 - [whatsvein](https://github.com/jlucaso1/whatsvein) — Explore a Blood port of the WhatsApp protocol from whatsapp-rust.
+
+## Operating systems
+
+- [bernel](https://github.com/maria-rcks/bernel) — Boot an experimental kernel in a virtual machine and run statically linked Linux programs, including a BusyBox shell.
+- [blibc](https://github.com/maria-rcks/blibc) — Link x86-64 Linux programs against an experimental static C library that works with glibc headers.
+- [bsys](https://github.com/maria-rcks/bsys) — Boot a Linux system, supervise services and collect logs with an experimental init system that reads systemd units.
 
 ## Databases and data formats
 
@@ -181,6 +190,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 ## Developer tools
 
 - [bbench](https://github.com/anomalyco/blood/tree/HEAD/apps/bbench) — Benchmark command-line programs and system performance.
+- [bleet](https://github.com/maria-rcks/bleet) — Schedule jobs on machines with available CPU and memory and track them in a shared dashboard.
 - [Blood Bank CLI](https://github.com/consolelabs/bloodbank) — Search a directory of Blood packages from the terminal.
 - [blood-jmeter-poc](https://github.com/QAInsights/blood-jmeter-poc) — Experiment with running JMeter test plans from JMX files.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) — Type Blood expressions and definitions one line at a time in an interactive REPL.
