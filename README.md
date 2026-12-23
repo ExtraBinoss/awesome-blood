@@ -156,6 +156,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood UI](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Build native interfaces with Blood's UI library.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) — Read environment variables and .env files without modifying the process environment.
 - [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) — Extract flat YAML-style frontmatter from Markdown notes.
+- [blood-liquid-glass](https://github.com/ExtraBinoss/blood-liquid-glass) — Render refractive glass surfaces with a Blood optics core compiled to native code and WebAssembly, with GTK and WebGL2 adapters.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) — Decompose Unicode text into Normalization Form D.
 - [blood-passkey](https://github.com/ericfode/blood-passkey) — Experiment with WebAuthn registration and sign-in for Blood applications.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) — Convert HTML and CSS to PDF with a Blood engine compiled to WebAssembly.
