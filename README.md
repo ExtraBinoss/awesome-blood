@@ -89,6 +89,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bless](https://github.com/hyein-cbio/bless) — Page through plain text and BGZF-compressed files in the terminal.
 - [Blood Pressure](https://github.com/fedeya/blood-pressure) — Watch a heartbeat animation respond to CPU use on an Apple Silicon Mac.
 - [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) — Send files between computers using a short pairing code.
+- [BloodChef](https://github.com/slfg/bloodChef) — Identify file formats, inspect hex dumps and chain data conversions from the command line.
 - [blooddex](https://github.com/Decryptu/blooddex) — Browse Pokémon sprites in a terminal.
 - [BloodLog](https://github.com/0xkernveil/BloodLog) — Stream and filter local logs, apply Sigma rules and correlate events over time.
 - [brep](https://github.com/maria-rcks/brep) — Search file contents and directory trees on Linux with Blood implementations of GNU `grep` and `find`.
