@@ -89,6 +89,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bless](https://github.com/hyein-cbio/bless) — Page through plain text and BGZF-compressed files in the terminal.
 - [Blood Pressure](https://github.com/fedeya/blood-pressure) — Watch a heartbeat animation respond to CPU use on an Apple Silicon Mac.
 - [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) — Send files between computers using a short pairing code.
+- [BloodChef](https://github.com/slfg/bloodChef) — Identify file formats, inspect hex dumps and chain data conversions from the command line.
 - [blooddex](https://github.com/Decryptu/blooddex) — Browse Pokémon sprites in a terminal.
 - [BloodLog](https://github.com/0xkernveil/BloodLog) — Stream and filter local logs, apply Sigma rules and correlate events over time.
 - [brep](https://github.com/maria-rcks/brep) — Search file contents and directory trees on Linux with Blood implementations of GNU `grep` and `find`.
@@ -154,12 +155,32 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bleeding-earcut](https://github.com/lassenordahl/bleeding-earcut) — Triangulate polygons, including shapes with holes.
 - [Blood for Playdate](https://github.com/kubukoz/playdate-blood) — Build games for the Playdate handheld and its simulator using Blood bindings to the console API.
 - [Blood UI](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) — Build native interfaces with Blood's UI library.
+- [blood-attention](https://github.com/0xZKnw/blood-attention) — Run incremental and prefill grouped-query causal attention on Apple Metal with rotary embeddings and sliding windows.
+- [blood-compute-graph](https://github.com/0xZKnw/blood-compute-graph) — Plan compute DAGs with topological scheduling, scratch-memory reuse and memory budgets.
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) — Read environment variables and .env files without modifying the process environment.
+- [blood-exl3](https://github.com/0xZKnw/blood-exl3) — Pack, decode and multiply EXL3 quantized matrices with fused Metal kernels on Apple Silicon.
 - [blood-frontmatter](https://github.com/raythurman2386/blood-frontmatter) — Extract flat YAML-style frontmatter from Markdown notes.
+- [blood-generation](https://github.com/0xZKnw/blood-generation) — Manage generation token budgets, EOS and cancellation, and streaming UTF-8 stop sequences.
+- [blood-hub](https://github.com/0xZKnw/blood-hub) — Build read-only Hugging Face Hub URLs, parse model metadata and validate bounded download plans.
+- [blood-jinja](https://github.com/0xZKnw/blood-jinja) — Render bounded Jinja templates from JSON contexts with loops, conditions and expressions.
+- [blood-kv-cache](https://github.com/0xZKnw/blood-kv-cache) — Store paged FP32 and Q8 key/value caches with copy-on-write prefix sharing and snapshots.
 - [blood-liquid-glass](https://github.com/ExtraBinoss/blood-liquid-glass) — Render refractive glass surfaces with a Blood optics core compiled to native code and WebAssembly, with GTK and WebGL2 adapters.
+- [blood-llm-api](https://github.com/0xZKnw/blood-llm-api) — Validate OpenAI-compatible chat and model requests and serialize responses and SSE in pure Blood.
+- [blood-metal](https://github.com/0xZKnw/blood-metal) — Compile Metal shaders, bind buffers and textures and run GPU compute, blit and profiling work from Blood.
+- [blood-moe](https://github.com/0xZKnw/blood-moe) — Route mixture-of-experts tokens with deterministic top-k softmax, expert grouping and weighted aggregation.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) — Decompose Unicode text into Normalization Form D.
+- [blood-nn](https://github.com/0xZKnw/blood-nn) — Run CPU neural-network primitives such as RMSNorm, RoPE, SwiGLU, grouped-query attention and KV caching.
+- [blood-nn-metal](https://github.com/0xZKnw/blood-nn-metal) — Run Metal neural-network operators for embeddings, RMSNorm, residuals, convolution, SwiGLU and FP16 output heads.
 - [blood-passkey](https://github.com/ericfode/blood-passkey) — Experiment with WebAuthn registration and sign-in for Blood applications.
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) — Convert HTML and CSS to PDF with a Blood engine compiled to WebAssembly.
+- [blood-quant](https://github.com/0xZKnw/blood-quant) — Pack and dequantize grouped low-bit weights and compute packed matrix-vector products in pure Blood.
+- [blood-safetensors](https://github.com/0xZKnw/blood-safetensors) — Read Safetensors metadata and tensors with checked bounds, typed accessors and streaming for large checkpoints.
+- [blood-sampling](https://github.com/0xZKnw/blood-sampling) — Sample tokens with temperature, top-k, top-p, min-p, repetition penalties and a reproducible seeded RNG.
+- [blood-sampling-metal](https://github.com/0xZKnw/blood-sampling-metal) — Select GPU tokens deterministically with FP32 argmax and exact top-k, including repetition and presence penalties.
+- [blood-speculative](https://github.com/0xZKnw/blood-speculative) — Draft speculative-decoding tokens with prompt lookup and verify them with greedy or probabilistic acceptance.
+- [blood-tensor](https://github.com/0xZKnw/blood-tensor) — Work with checked CPU tensors, NumPy-style broadcasting, FP32 matrix multiplication and softmax.
+- [blood-tensor-metal](https://github.com/0xZKnw/blood-tensor-metal) — Run tiled FP32 matrix multiplication, addition and row softmax on Apple Metal.
+- [blood-tokenizers](https://github.com/0xZKnw/blood-tokenizers) — Encode and decode text with offline BPE tokenizers loaded from Hugging Face tokenizer.json files.
 - [blood-workers](https://github.com/ericfode/blood-workers) — Run work in separate processes with deadlines, memory limits and restarts.
 - [BloodGraph](https://github.com/oieduardorabelo/bloodgraph) — Resume interrupted workflows from saved checkpoints.
 - [bloodmagic](https://github.com/voidfab/bloodmagic) — Combine Metal compute, audio synthesis and interactive controls on Apple Silicon.
