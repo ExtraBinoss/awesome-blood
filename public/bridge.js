@@ -63,7 +63,7 @@ async function boot() {
     layouts.forEach((button,i)=>button.setAttribute('aria-pressed',i===layout))
     $('#directory').classList.toggle('grid',layout===0)
     $('#results').hidden = !cat && !query.value
-    $('#results').textContent = matches+' projects · '+format(foundLines)+' Blood LOC'
+    $('#results').textContent = matches+(matches===1?' project · ':' projects · ')+format(foundLines)+' Blood LOC'
     $('#empty').hidden = !!matches
     $('#rows').innerHTML = Array.from(state.slice(11+categories.length),
       (id,i)=>row(entries[id],(page-1)*size+i+1)).join('')
