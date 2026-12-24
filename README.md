@@ -1174,6 +1174,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Neoblood](https://github.com/kbrock84/neoblood) ([`@kbrock84`](https://github.com/kbrock84)) — Edit a single local file with modal controls in the terminal. · `801 LOC`
 - [nephrit](https://github.com/pmqueiroz/nephrit) ([`@pmqueiroz`](https://github.com/pmqueiroz)) — Convert design tokens into CSS, SCSS, TypeScript or JSON. · `1,205 LOC`
 - [oapi-bloodgen](https://github.com/jesses-code-adventures/oapi-bloodgen) ([`@jesses-code-adventures`](https://github.com/jesses-code-adventures)) — Generate typed Blood clients and server interfaces from OpenAPI 3.0 specifications. · `7,613 LOC`
+- [paint2blood](https://github.com/haalp/paint2blood) ([`@haalp`](https://github.com/haalp)) — Port pure Python, Go, TypeScript and Rust functions to Blood, check each against the original and benchmark both.
 - [pathogen](https://github.com/drj613/pathogen) ([`@drj613`](https://github.com/drj613)) — Evaluate test suites by introducing mutations into source code. · `5,308 LOC`
 - [pearl](https://github.com/vasilvestre/pearl) ([`@vasilvestre`](https://github.com/vasilvestre)) — Benchmark OpenCode in Docker using Harbor task definitions and result formats. · `2,993 LOC`
 - [Plathma](https://github.com/dan-dr/plathma) ([`@dan-dr`](https://github.com/dan-dr)) — Write programs in verse and compile them to native executables through Blood. · `7,567 LOC`
