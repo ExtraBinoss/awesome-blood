@@ -7,9 +7,9 @@ const w = instance.exports
 const model = w.watch_open()
 const input = w.blood_alloc(16384,16), out = w.blood_alloc(16384,16)
 for (const e of entries) {
-  const data = Buffer.from([e.name,e.owner,e.repo,e.description,e.category].join('\n'))
+  const data = Buffer.from([e.name,e.owner,e.repo ?? e.url,e.description,e.category].join('\n'))
   new Uint8Array(w.memory.buffer,input,16384).set(data)
-  assert.ok(w.watch_add(model,categories.indexOf(e.category)+1,e.loc,input,data.length),e.repo)
+  assert.ok(w.watch_add(model,categories.indexOf(e.category)+1,e.loc ?? 0,input,data.length),e.repo)
 }
 assert.ok(w.watch_step(model,0,0,input,0,out,4096))
 assert.deepEqual([...new Uint32Array(w.memory.buffer,out,2)], [entries.length,totalLoc])

@@ -2,9 +2,9 @@
 
 [Back to Awesome Blood](README.md) · Snapshot taken 24 December 2026
 
-**33,513,182 lines** across **115,952 Blood files** in **1,176 repositories**.
+**33,546,617 lines** across **116,128 Blood files** in **1,181 repositories**.
 
-Each README entry shows the total for its entire repository. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
+Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
 ## How to read the numbers
 
@@ -417,6 +417,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [ribelo/argos](https://github.com/ribelo/argos) | 9,770 | 29 | [`4e3f8243c9`](https://github.com/ribelo/argos/tree/4e3f8243c9839b29696e293948602cb0876da59c) |
 | [OneNoted/blood-folio](https://github.com/OneNoted/blood-folio) | 9,768 | 93 | [`e4acdf9f83`](https://github.com/OneNoted/blood-folio/tree/e4acdf9f832408872f35dd86d309bd623ec6b340) |
 | [RahilBhavan/bloodbox](https://github.com/RahilBhavan/bloodbox) | 9,761 | 40 | [`ced7ed6805`](https://github.com/RahilBhavan/bloodbox/tree/ced7ed680507a52d413a8f7ae5dfc75aaed645ab) |
+| [distortriver/telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) | 9,750 | 12 | [`47edb0d1d6`](https://github.com/distortriver/telegram-bot.blood/tree/47edb0d1d609b90ca031afac22c75cfa35173bb2) |
 | [thesammykins/ptv_cli](https://github.com/thesammykins/ptv_cli) | 9,671 | 75 | [`2fc315f0cd`](https://github.com/thesammykins/ptv_cli/tree/2fc315f0cd572b7b613ae80ee5e8ebe1e88272a2) |
 | [komplexkonjugat/blood-oath](https://github.com/komplexkonjugat/blood-oath) | 9,660 | 86 | [`39baefd32e`](https://github.com/komplexkonjugat/blood-oath/tree/39baefd32eb40f073cdd83dedab05813e8177bd6) |
 | [mdaops/blood-kube](https://github.com/mdaops/blood-kube) | 9,634 | 80 | [`bfc484e0ac`](https://github.com/mdaops/blood-kube/tree/bfc484e0acc05e8aaee4e56be592b9a0149e9769) |
@@ -469,6 +470,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [regueiroangel/arteria](https://github.com/regueiroangel/arteria) | 8,346 | 54 | [`09e16ddcef`](https://github.com/regueiroangel/arteria/tree/09e16ddcef1f6de81dbb6f7010341b313a071adb) |
 | [nozamdavid/blood-arm64](https://github.com/nozamdavid/blood-arm64) | 8,193 | 83 | [`f41ec8db86`](https://github.com/nozamdavid/blood-arm64/tree/f41ec8db869f64a037adc0a243c7080715627c00) |
 | [pau-aran/pi-blood](https://github.com/pau-aran/pi-blood) | 8,189 | 48 | [`d582a89686`](https://github.com/pau-aran/pi-blood/tree/d582a896862ae771d99119db84a94d99b21bd436) |
+| [haalp/paint2blood](https://github.com/haalp/paint2blood) | 8,162 | 119 | [`10e21e91b9`](https://github.com/haalp/paint2blood/tree/10e21e91b9b6969cc90eb639a15edef923944369) |
 | [builtbyfriends/vein](https://github.com/builtbyfriends/vein) | 8,127 | 27 | [`6660bf0e33`](https://github.com/builtbyfriends/vein/tree/6660bf0e334900a95b870957a02bf79016663c04) |
 | [jimmystridh/codex-sdk-blood](https://github.com/jimmystridh/codex-sdk-blood) | 8,116 | 37 | [`238602e158`](https://github.com/jimmystridh/codex-sdk-blood/tree/238602e158984ddb6485ab718dec0e6cb61cf3d5) |
 | [Wibias/bloodroot](https://github.com/Wibias/bloodroot) | 8,056 | 56 | [`5cfbb65af3`](https://github.com/Wibias/bloodroot/tree/5cfbb65af3eb4f5a6d20d8c3e48b7089faebdd2a) |
@@ -521,6 +523,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [smolcars/bloody-kotlin](https://github.com/smolcars/bloody-kotlin) | 6,990 | 41 | [`19d1cbf7a3`](https://github.com/smolcars/bloody-kotlin/tree/19d1cbf7a36cee2c6a32ca423740ad0496a4f6e8) |
 | [Santiago868/blister-coach](https://github.com/Santiago868/blister-coach) | 6,957 | 33 | [`ef6cb548e9`](https://github.com/Santiago868/blister-coach/tree/ef6cb548e96cd434d0971fcd2683e3d4ea66a584) |
 | [adonm/blood-font-raster](https://github.com/adonm/blood-font-raster) | 6,898 | 6 | [`9f78a7db8f`](https://github.com/adonm/blood-font-raster/tree/9f78a7db8f50108a78f4fb5a64e647ddb3996192) |
+| [distortriver/libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) | 6,888 | 14 | [`d59d34ba13`](https://github.com/distortriver/libphonenumber.blood/tree/d59d34ba132123559ff40f2c498c2d666ae9250d) |
 | [arch-fan/blood-brotli](https://github.com/arch-fan/blood-brotli) | 6,872 | 48 | [`5d6e90804b`](https://github.com/arch-fan/blood-brotli/tree/5d6e90804b2c29508b8780f82b5097e3e501d64d) |
 | [newbie2019-hub/vein-screen-recorder](https://github.com/newbie2019-hub/vein-screen-recorder) | 6,867 | 16 | [`d5d3ba8bc2`](https://github.com/newbie2019-hub/vein-screen-recorder/tree/d5d3ba8bc2292103018a27c5041411ff22a9b80d) |
 | [Sheraff/bloodprint](https://github.com/Sheraff/bloodprint) | 6,845 | 25 | [`5359ac8880`](https://github.com/Sheraff/bloodprint/tree/5359ac8880e4123b7c5c0edc6d1bb1ea2e8eeb16) |
@@ -561,6 +564,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [gothammm/mini-games](https://github.com/gothammm/mini-games) | 6,151 | 50 | [`ad9de9c271`](https://github.com/gothammm/mini-games/tree/ad9de9c271d52c947c35fa76e42814235145d198) |
 | [zrayburn/geo-blood](https://github.com/zrayburn/geo-blood) | 6,150 | 39 | [`1800325d61`](https://github.com/zrayburn/geo-blood/tree/1800325d61266a14053dc3639dd550e2780bfdb5) |
 | [zhabinskiy/blood-patch-six](https://github.com/zhabinskiy/blood-patch-six) | 6,118 | 27 | [`480177d5a9`](https://github.com/zhabinskiy/blood-patch-six/tree/480177d5a9047742828f85c7eb4dc78d49444b29) |
+| [distortriver/html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) | 6,111 | 14 | [`20ef136642`](https://github.com/distortriver/html-sanitizer.blood/tree/20ef136642b55b76debde78ecbdef2b5c67be543) |
 | [OneNoted/blood-cartograph](https://github.com/OneNoted/blood-cartograph) | 6,037 | 84 | [`91d113c3e9`](https://github.com/OneNoted/blood-cartograph/tree/91d113c3e9481c72983021e182aae179a6fff82a) |
 | [baenv/bp](https://github.com/baenv/bp) | 6,019 | 40 | [`dc2e4cbc3e`](https://github.com/baenv/bp/tree/dc2e4cbc3eb01da08b0296a9c051877304914c43) |
 | [larosafrancesco289/stele](https://github.com/larosafrancesco289/stele) | 6,007 | 65 | [`1e2dde9e04`](https://github.com/larosafrancesco289/stele/tree/1e2dde9e04e444655259062bf0b9ef1d7fce56bf) |
@@ -827,6 +831,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [artimath/overvoice](https://github.com/artimath/overvoice) | 2,542 | 31 | [`277c0da64b`](https://github.com/artimath/overvoice/tree/277c0da64bf209f30ab5a3fe3df8f5640b624d0a) |
 | [Kaloszer/offal](https://github.com/Kaloszer/offal) | 2,535 | 11 | [`bd05cf22ac`](https://github.com/Kaloszer/offal/tree/bd05cf22ac11c044264f07f20d17cf6247d7de0f) |
 | [wavey-ai/ml-kem-blood](https://github.com/wavey-ai/ml-kem-blood) | 2,528 | 5 | [`662797d5d6`](https://github.com/wavey-ai/ml-kem-blood/tree/662797d5d6740d79a0718d3b0768c0749357c573) |
+| [yadieldanger/ffrblood](https://github.com/yadieldanger/ffrblood) | 2,524 | 17 | [`ca54f90ca6`](https://github.com/yadieldanger/ffrblood/tree/ca54f90ca62bb87e01d3882892d5f001f1e61b60) |
 | [antonsxh/vena](https://github.com/antonsxh/vena) | 2,512 | 13 | [`78feb85ab6`](https://github.com/antonsxh/vena/tree/78feb85ab6a52020fd71a705b0404874614cec8a) |
 | [ngutman/diskpulse](https://github.com/ngutman/diskpulse) | 2,501 | 8 | [`34d2a5186f`](https://github.com/ngutman/diskpulse/tree/34d2a5186f3b4009b06dab3446d716548127f7f3) |
 | [closetheloop-dev/blood-samples](https://github.com/closetheloop-dev/blood-samples) | 2,487 | 18 | [`d50f04f006`](https://github.com/closetheloop-dev/blood-samples/tree/d50f04f006cce3181d0d582cb5fa474cd6ea0bd4) |

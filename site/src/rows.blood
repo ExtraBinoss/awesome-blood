@@ -26,7 +26,7 @@ fn row_percent(text: str) -> bool {
 pub fn watch_row(data: [u8], mut dest: [u8]) -> u32 {
     let fields = std.text.splitn(std.text.from_utf8_lossy(data), "\n", 10)
     if fields.len() != 9 { return 0u32 }
-    if !fields[3].starts_with("https://github.com/") || !row_percent(fields[8]) { return 0u32 }
+    if (!fields[3].starts_with("https://github.com/") && fields[3] != "https://blood-lang-book.netlify.app/") || !row_percent(fields[8]) { return 0u32 }
     let name = row_escape(fields[0])
     let owner = row_escape(fields[1])
     let url = row_escape(fields[3])

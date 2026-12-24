@@ -39,7 +39,7 @@ pub fn watch_surface(mut dest: [u8]) -> u32 {
 </main>
 <dialog><form method="dialog"><button aria-label="Close">×</button></form><h2>Blood Watch</h2>
 <p>A community directory of projects written in <a href="https://blood-lang.org/">Blood</a>, sourced from Awesome Blood.</p>
-<p id="snapshot"></p><p>LOC counts lines of code in tracked .blood files, including tests and examples. Blank lines and standalone comments are excluded. Projects in a shared repository display its full count. The total counts each repository once. Bar length uses a square root scale so smaller projects stay visible.</p>
+<p id="snapshot"></p><p>A dash indicates a guide without a measured repository. LOC counts lines of code in tracked .blood files, including tests and examples. Blank lines and standalone comments are excluded. Projects in a shared repository display its full count. The total counts each repository once. Bar length uses a square root scale so smaller projects stay visible.</p>
 <p>Most LOC lists one project per repository first, followed by the remaining entries.</p>
 <a href="https://github.com/ExtraBinoss/awesome-blood/blob/main/BLOOD_LOC.md">See measured revisions ↗</a></dialog>
 "##

@@ -1,8 +1,8 @@
 # 🩸 Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**1,185 entries** · **16 categories** · **1,176 repositories** · [33,513,182 lines of Blood](BLOOD_LOC.md)
+**1,191 entries** · **16 categories** · **1,181 repositories** · [33,546,617 lines of Blood](BLOOD_LOC.md)
 
-Discover apps built with [Blood](https://blood-lang.org/), explore their source code and find tools for your next project. Each entry credits the GitHub account or organization behind its repository.
+Discover apps built with [Blood](https://blood-lang.org/), explore their source code and find tools for your next project. Each entry credits its author or organization. Online guides without a public repository are excluded from LOC totals.
 
 **Want to be featured?** [Submit your project](https://github.com/ExtraBinoss/awesome-blood/issues/new?template=submit.yml) or [open a pull request](CONTRIBUTING.md). Either is enough.
 
@@ -413,6 +413,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Cutline](https://github.com/thesammykins/cutline) ([`@thesammykins`](https://github.com/thesammykins)) — Draw and arrange cut paths and export FCM files for Brother ScanNCut machines. · `5,773 LOC`
 - [Dead Water](https://github.com/digiland/dead-water) ([`@digiland`](https://github.com/digiland)) — Render a one-minute action trailer in the browser with a simulated ocean and a speedboat chase. · `16,808 LOC`
 - [earworm](https://github.com/hex248/earworm) ([`@hex248`](https://github.com/hex248)) — Describe loops for games and websites in Blood source files. · `3,988 LOC`
+- [ffrblood](https://github.com/yadieldanger/ffrblood) ([`@yadieldanger`](https://github.com/yadieldanger)) — Animate SVG scenes with keyframes and springs, then export PNG frames or encode video with FFmpeg. · `2,524 LOC`
 - [FORMIR3D](https://github.com/cyuxSz/FORMIR3D) ([`@cyuxSz`](https://github.com/cyuxSz)) — Model printable enclosures and brackets in the terminal and export STL or 3MF files. · `2,588 LOC`
 - [Galley](https://github.com/OneNoted/blood-galley) ([`@OneNoted`](https://github.com/OneNoted)) — Typeset manuscripts as PDFs with footnotes, tables and an index. · `5,725 LOC`
 - [GB Tracker](https://github.com/daniel-black/mac-tracker) ([`@daniel-black`](https://github.com/daniel-black)) — Arrange music on macOS with an emulation of the original Game Boy sound chip. · `3,665 LOC`
@@ -659,6 +660,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Sanguinite](https://github.com/magndotcc/sanguinite) ([`@magndotcc`](https://github.com/magndotcc)) — Host a survival world for Minecraft Java Edition 26.4.1 on an experimental server. · `358,445 LOC`
 - [SiteGore](https://github.com/PeterKruhoffer/SiteGore) ([`@PeterKruhoffer`](https://github.com/PeterKruhoffer)) — Assemble pages from components, preview edits live and serve published content as JSON. · `75,087 LOC`
 - [Systole](https://github.com/imranbarbhuiya/systole) ([`@imranbarbhuiya`](https://github.com/imranbarbhuiya)) — Queue, schedule and retry background jobs over HTTP with SQLite storage. · `9,548 LOC`
+- [telegram-bot.blood](https://github.com/distortriver/telegram-bot.blood) ([`@distortriver`](https://github.com/distortriver)) — Build Telegram bots with file uploads and webhooks, and test them offline. · `9,750 LOC`
 - [temporal-blood](https://github.com/jmeyers35/temporal-blood) ([`@jmeyers35`](https://github.com/jmeyers35)) — Run Temporal workflows and activities with replayable workers. · `22,217 LOC`
 - [Vein (workflow engine)](https://github.com/TheLiberal/vein) ([`@TheLiberal`](https://github.com/TheLiberal)) — Run and inspect durable background workflows using an Inngest-compatible TypeScript SDK. · `2,836 LOC`
 - [vena](https://github.com/ricki-io/vena) ([`@ricki-io`](https://github.com/ricki-io)) — Declare API routes with typed inputs and explicit access rules. · `3,062 LOC`
@@ -931,6 +933,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Hemoglyph](https://github.com/EntasisLabs/bloody-letters) ([`@EntasisLabs`](https://github.com/EntasisLabs)) — Render Grapheme applications with Blood’s native GPU-accelerated UI toolkit. · `4,233 LOC`
 - [hemoplague](https://github.com/c2bw/hemoplague) ([`@c2bw`](https://github.com/c2bw)) — Write native Elixir functions in Blood and exchange values with the BEAM runtime. · `427 LOC`
 - [hnsw](https://github.com/superintelligenceco/hnsw) ([`@superintelligenceco`](https://github.com/superintelligenceco)) — Run SIMD-accelerated approximate nearest-neighbor vector search with f32 FMA and i8x16 SQ8 quantization. · `1,742 LOC`
+- [html-sanitizer.blood](https://github.com/distortriver/html-sanitizer.blood) ([`@distortriver`](https://github.com/distortriver)) — Filter user-submitted HTML against an allowlist of elements and attributes. · `6,111 LOC`
 - [html5](https://github.com/djgrant/blood-html5) ([`@djgrant`](https://github.com/djgrant)) — Parse HTML into a document tree using browser parsing rules. · `4,484 LOC`
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) ([`@infinitytmbots`](https://github.com/infinitytmbots)) — Format numbers, file sizes, durations and relative times as readable text. · `1,297 LOC`
 - [Ichor](https://github.com/flazouh/ichor) ([`@flazouh`](https://github.com/flazouh)) — Assemble native desktop interfaces from components with matching light and dark themes. · `28,867 LOC`
@@ -943,6 +946,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [LandNav Field Kit](https://github.com/raythurman2386/blood-landnav) ([`@raythurman2386`](https://github.com/raythurman2386)) — Add geospatial calculations to native and WebAssembly mapping tools. · `144,582 LOC`
 - [lava](https://github.com/lostcoords/lava) ([`@lostcoords`](https://github.com/lostcoords)) — Parse JavaScript, TypeScript and JSX for use in developer tools. · `15,779 LOC`
 - [leech](https://github.com/weskor/leech) ([`@weskor`](https://github.com/weskor)) — Read HTML, CSS and fonts with an early rendering library that lacks page layout and drawing. · `1,077 LOC`
+- [libphonenumber.blood](https://github.com/distortriver/libphonenumber.blood) ([`@distortriver`](https://github.com/distortriver)) — Parse, validate and format international phone numbers with a port of Google's libphonenumber. · `6,888 LOC`
 - [libwayland-blood](https://github.com/spinualexandru/libwayland-blood) ([`@spinualexandru`](https://github.com/spinualexandru)) — Build Wayland clients and servers on Linux with support for cursors and EGL. · `16,800 LOC`
 - [lingua-blood](https://github.com/JonasDoesThings/lingua-blood) ([`@JonasDoesThings`](https://github.com/JonasDoesThings)) — Identify the language of a text from 76 supported languages. · `5,894 LOC`
 - [macml-blood](https://github.com/pottekkat/macml-blood) ([`@pottekkat`](https://github.com/pottekkat)) — Recognize text in images, transcribe speech, translate and prompt the on-device model with Apple's frameworks on macOS. · `3,287 LOC`
@@ -1174,6 +1178,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Neoblood](https://github.com/kbrock84/neoblood) ([`@kbrock84`](https://github.com/kbrock84)) — Edit a single local file with modal controls in the terminal. · `801 LOC`
 - [nephrit](https://github.com/pmqueiroz/nephrit) ([`@pmqueiroz`](https://github.com/pmqueiroz)) — Convert design tokens into CSS, SCSS, TypeScript or JSON. · `1,205 LOC`
 - [oapi-bloodgen](https://github.com/jesses-code-adventures/oapi-bloodgen) ([`@jesses-code-adventures`](https://github.com/jesses-code-adventures)) — Generate typed Blood clients and server interfaces from OpenAPI 3.0 specifications. · `7,613 LOC`
+- [paint2blood](https://github.com/haalp/paint2blood) ([`@haalp`](https://github.com/haalp)) — Port pure Python, Go, TypeScript and Rust functions to Blood, check each against the original and benchmark both. · `8,162 LOC`
 - [pathogen](https://github.com/drj613/pathogen) ([`@drj613`](https://github.com/drj613)) — Evaluate test suites by introducing mutations into source code. · `5,308 LOC`
 - [pearl](https://github.com/vasilvestre/pearl) ([`@vasilvestre`](https://github.com/vasilvestre)) — Benchmark OpenCode in Docker using Harbor task definitions and result formats. · `2,993 LOC`
 - [Plathma](https://github.com/dan-dr/plathma) ([`@dan-dr`](https://github.com/dan-dr)) — Write programs in verse and compile them to native executables through Blood. · `7,567 LOC`
@@ -1241,6 +1246,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [rattle-vs-blood-vs-rust](https://github.com/bebuu-998/rattle-vs-blood-vs-rust) ([`@bebuu-998`](https://github.com/bebuu-998)) — Compare radix sorting in Rattle, Blood and Rust by restoring a million shuffled pixels. · `102 LOC`
 - [Sort Dashboard](https://github.com/BanguDevClub/sort-dashboard) ([`@BanguDevClub`](https://github.com/BanguDevClub)) — Watch sorting algorithms operate side by side and compare their steps. · `2,270 LOC`
 - [Tanda en Blood](https://github.com/Alanbk101/tanda-blood) ([`@Alanbk101`](https://github.com/Alanbk101)) — Study Blood effects and refinement types by simulating a rotating savings group of ten people. · `83 LOC`
+- [The Blood Book](https://blood-lang-book.netlify.app/) ([`@jah2488`](https://github.com/jah2488)) — Learn Blood 0.0.19 from a first program through model checking with examples you can run in the browser. · `LOC unavailable`
 - [violet-blood](https://github.com/third774/violet-blood) ([`@third774`](https://github.com/third774)) — Learn to build small VioletOS apps with a shared C adapter. · `58 LOC`
 
 ## Contributing
