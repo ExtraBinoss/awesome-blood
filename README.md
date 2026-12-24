@@ -224,6 +224,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [OpenRouter for Blood](https://github.com/oieduardorabelo/openrouter-blood-sdk) ([`@oieduardorabelo`](https://github.com/oieduardorabelo)) — Use an unofficial SDK for streaming chat, embeddings and other OpenRouter API calls.
 - [Parla for Blood](https://github.com/parlajs/parla-blood) ([`@parlajs`](https://github.com/parlajs)) — Compile ICU and MessageFormat 2 translations into typed messages.
 - [pulse](https://github.com/shinokamix/pulse) ([`@shinokamix`](https://github.com/shinokamix)) — Tokenize text with a Blood byte-level BPE implementation compatible with tiktoken and Hugging Face vocabularies.
+- [remux.blood](https://github.com/8bury/remux.blood) ([`@8bury`](https://github.com/8bury)) — Read MKV, WebM, MP4 and MOV files and convert them to MP4 segments for browsers and HLS without re-encoding.
 - [stark-blood](https://github.com/starkwm/stark-blood) ([`@starkwm`](https://github.com/starkwm)) — Access macOS system services from Blood on Apple Silicon.
 - [Type O](https://github.com/oorestisime/type-o) ([`@oorestisime`](https://github.com/oorestisime)) — Call AI models from different providers through a common Blood interface.
 - [uuid](https://github.com/superintelligenceco/uuid) ([`@superintelligenceco`](https://github.com/superintelligenceco)) — Generate, parse, and format RFC 9562 UUIDs (v4/v5/v7), ULIDs, and NanoIDs with zero heap allocations.
