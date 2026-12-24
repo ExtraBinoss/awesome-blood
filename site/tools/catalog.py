@@ -1,4 +1,4 @@
-"""Rebuild public/catalog.json from the sibling awesome-blood checkout."""
+"""Rebuild public/catalog.json from the repository root."""
 
 import json
 import re
@@ -7,7 +7,7 @@ from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT.parent / "awesome-blood"
+SOURCE = ROOT.parent
 ENTRY = re.compile(
     r"- \[(?P<name>(?:\\.|[^\\\]])+)\]"
     r"\((?P<url>https://github\.com/(?P<repo>[\w.-]+/[\w.-]+)(?:/(?:\\.|[^)\\])*)?)\)"
@@ -38,10 +38,6 @@ def build(readme, table):
                 raise ValueError(f"BLOOD_LOC.md:{i} invalid or duplicate repository")
             counts[row[1].lower()] = number(row[2])
 
-    # The December snapshot uses the earlier name for this repository.
-    old, new = "lassenordahl/blood-earcut", "lassenordahl/bleeding-earcut"
-    if old in counts and new not in counts and f"github.com/{new})" in readme:
-        counts[new] = counts.pop(old)
 
     entries, categories = [], []
     for i, line in enumerate(readme.splitlines(), 1):

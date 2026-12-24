@@ -1,6 +1,6 @@
 # 🩸 Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**1,185 entries** · **16 categories** · **1,176 repositories** · [33,372,946 lines of Blood](BLOOD_LOC.md)
+**1,185 entries** · **16 categories** · **1,176 repositories** · [33,513,182 lines of Blood](BLOOD_LOC.md)
 
 Discover apps built with [Blood](https://blood-lang.org/), explore their source code and find tools for your next project. Each entry credits the GitHub account or organization behind its repository.
 
@@ -18,7 +18,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [better-invoice](https://github.com/hazlijohar95/better-invoice) ([`@hazlijohar95`](https://github.com/hazlijohar95)) — Preview invoices in a browser and download them as PDF or PNG files. · `10,077 LOC`
 - [Blood Bath](https://github.com/kvvasuu/blood-bath) ([`@kvvasuu`](https://github.com/kvvasuu)) — Stir a pool of simulated blood and adjust the particle count in a WebGPU browser. · `1,299 LOC`
 - [Blood Ninja](https://github.com/spacemandev-git/blood-ninja) ([`@spacemandev-git`](https://github.com/spacemandev-git)) — Host a browser voice room and assign guests to camera or screen slots for streaming. · `11,827 LOC`
-- [Blood Watch](https://github.com/ExtraBinoss/blood-watch) ([`@ExtraBinoss`](https://github.com/ExtraBinoss)) — Search Awesome Blood projects and compare lines of Blood code by repository and category. · `280 LOC`
 - [blood-table](https://github.com/juanbeniteza/blood-table) ([`@juanbeniteza`](https://github.com/juanbeniteza)) — Filter SQLite tables and run read-only SQL queries on CSV files in a local browser. · `887 LOC`
 - [Bloodboard](https://github.com/dennist12/bloodboard) ([`@dennist12`](https://github.com/dennist12)) — Organize tasks on a Kanban board backed by SQLite. · `719 LOC`
 - [BloodFlow (media)](https://github.com/turdutra/bloodflow) ([`@turdutra`](https://github.com/turdutra)) — Draw workflows that convert and rename media files as they arrive in watched folders. · `10,915 LOC`
@@ -229,6 +228,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood Snake](https://github.com/cybort360/blood-snake) ([`@cybort360`](https://github.com/cybort360)) — Play Snake in the terminal against a friend or computer and replay past rounds. · `1,619 LOC`
 - [Blood Sport](https://github.com/nearbycoder/blood-sport) ([`@nearbycoder`](https://github.com/nearbycoder)) — Fight as a heart armed with a hose in a boxing arena with simulated fluids. · `3,023 LOC`
 - [blood-arcade](https://github.com/luispfreitas/blood-arcade) ([`@luispfreitas`](https://github.com/luispfreitas)) — Play small browser games compiled to WebAssembly. · `8,505 LOC`
+- [blood-borne](https://github.com/bentsignal/blood-borne) ([`@bentsignal`](https://github.com/bentsignal)) — Explore a Windows port of Bloodborne with a launcher, loader and graphics layer rewritten in Blood. · `140,516 LOC`
 - [blood-gd](https://github.com/illinis/blood-gd) ([`@illinis`](https://github.com/illinis)) — Set up squad battles on different maps and change the weather in a browser. · `1,881 LOC`
 - [blood-lab](https://github.com/lucaswilliameufrasio/blood-lab) ([`@lucaswilliameufrasio`](https://github.com/lucaswilliameufrasio)) — Fight bacteria as a white blood cell and compete on a browser leaderboard. · `1,003 LOC`
 - [blood-test](https://github.com/padsbanger/blood-test) ([`@padsbanger`](https://github.com/padsbanger)) — Play a desktop game of Pong. · `1,542 LOC`
@@ -1251,4 +1251,4 @@ This is an independent community list. [CC0 1.0](LICENSE) covers the list itself
 
 ## Interactive website
 
-[Explore all projects on Blood Watch](https://extrabinoss.github.io/blood-watch/). Search by project or author, filter by category and compare repositories by lines of Blood code.
+[Explore all projects on Blood Watch](https://extrabinoss.github.io/awesome-blood/). Search by project or author, filter by category and compare repositories by lines of Blood code.

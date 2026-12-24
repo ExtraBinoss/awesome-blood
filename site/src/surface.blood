@@ -35,7 +35,7 @@ pub fn watch_surface(mut dest: [u8]) -> u32 {
 <div id="empty" hidden>No matching projects. <button>Clear filters</button></div>
 <div id="pages"><button id="prev">← Previous</button><span></span><button id="next">Next →</button></div>
 </section>
-<footer><span id="date"></span><a href="https://blood-lang.org/">Blood language ↗</a><a href="https://github.com/ExtraBinoss/blood-watch">Source ↗</a></footer>
+<footer><span id="date"></span><a href="https://blood-lang.org/">Blood language ↗</a><a href="https://github.com/ExtraBinoss/awesome-blood/tree/main/site">Source ↗</a></footer>
 </main>
 <dialog><form method="dialog"><button aria-label="Close">×</button></form><h2>Blood Watch</h2>
 <p>A community directory of projects written in <a href="https://blood-lang.org/">Blood</a>, sourced from Awesome Blood.</p>

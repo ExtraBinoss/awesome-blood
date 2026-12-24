@@ -6,14 +6,13 @@ import { pathToFileURL } from 'node:url'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 
-const publish = process.argv[2] === '--publish'
-const dir = resolve(publish ? 'public' : process.argv[2] || 'public')
+const dir = resolve('public')
 const read = file => readFileSync(join(dir,file),'utf8')
 const data = JSON.parse(read('catalog.json'))
 const number = n => n.toLocaleString('en-US')
 const projects = number(data.entries.length)
 const loc = number(data.totalLoc)
-const url = 'https://extrabinoss.github.io/blood-watch/'
+const url = 'https://extrabinoss.github.io/awesome-blood/'
 const work = mkdtempSync(join(tmpdir(),'watch-share-'))
 try {
   for (const asset of ['anton.woff2','ibm-plex-mono.woff2','mark.svg','ink.svg','noise.svg'])
@@ -58,20 +57,7 @@ try {
   const block = /<!-- share -->[\s\S]*?<!-- \/share -->/
   if(!block.test(html)) throw Error('Missing metadata block')
   const updated = html.replace(block,meta)
-  if (publish) {
-    // Use a private index so publishing never modifies the developer's checkout.
-    const git = (args,input) => execFileSync('git',args,{
-      input,env:{...process.env,GIT_INDEX_FILE:join(work,'index')}
-    }).toString().trim()
-    git(['read-tree','HEAD:public'])
-    for(const [name,bytes] of [['card.png',card],['index.html',updated]]){
-      const oid=git(['hash-object','-w','--stdin'],bytes)
-      git(['update-index','--add','--cacheinfo','100644',oid,name])
-    }
-    console.log(git(['write-tree']))
-  } else {
-    writeFileSync(join(dir,'card.png'),card)
-    writeFileSync(join(dir,'index.html'),updated)
-    console.log(description,image)
-  }
+  writeFileSync(join(dir,'card.png'),card)
+  writeFileSync(join(dir,'index.html'),updated)
+  console.log(description,image)
 } finally { rmSync(work,{recursive:true,force:true}) }

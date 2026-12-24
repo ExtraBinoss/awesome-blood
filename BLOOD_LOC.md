@@ -2,7 +2,7 @@
 
 [Back to Awesome Blood](README.md) · Snapshot taken 24 December 2026
 
-**33,372,946 lines** across **115,488 Blood files** in **1,176 repositories**.
+**33,513,182 lines** across **115,952 Blood files** in **1,176 repositories**.
 
 Each README entry shows the total for its entire repository. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
@@ -63,6 +63,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [raythurman2386/blood-landnav](https://github.com/raythurman2386/blood-landnav) | 144,582 | 379 | [`56e40093dc`](https://github.com/raythurman2386/blood-landnav/tree/56e40093dc57a4f6cdd14ab93563c183b846a422) |
 | [nearbycoder/blood-xr](https://github.com/nearbycoder/blood-xr) | 144,152 | 675 | [`7fcf8ae1ed`](https://github.com/nearbycoder/blood-xr/tree/7fcf8ae1ed1b8dc9aac8d5930aa07e46aa71e688) |
 | [aintoniodev/teseo-blood](https://github.com/aintoniodev/teseo-blood) | 143,057 | 652 | [`3cf359771e`](https://github.com/aintoniodev/teseo-blood/tree/3cf359771e520afbc109c40fa8c6e864d95a377b) |
+| [bentsignal/blood-borne](https://github.com/bentsignal/blood-borne) | 140,516 | 469 | [`57d5e0ef4e`](https://github.com/bentsignal/blood-borne/tree/57d5e0ef4e1f330eaef65ec78fb8774b57d20fec) |
 | [julionav/blood-gpu](https://github.com/julionav/blood-gpu) | 137,988 | 163 | [`21984be198`](https://github.com/julionav/blood-gpu/tree/21984be198ed109903ba30349e0a91c4293678c0) |
 | [rbaljinder/RaktUI](https://github.com/rbaljinder/RaktUI) | 136,209 | 673 | [`c9f0601de6`](https://github.com/rbaljinder/RaktUI/tree/c9f0601de6db0f3e54c6e8248d0889cc2634108d) |
 | [MBemera/blood-brain-barrier](https://github.com/MBemera/blood-brain-barrier) | 135,732 | 256 | [`e2c6aa410c`](https://github.com/MBemera/blood-brain-barrier/tree/e2c6aa410c094a0a9c14c609beb97c827258382d) |
@@ -1136,7 +1137,6 @@ Each README entry shows the total for its entire repository. When several entrie
 | [blood-school/blood-in-the-browser](https://github.com/blood-school/blood-in-the-browser) | 305 | 17 | [`1620d74e7e`](https://github.com/blood-school/blood-in-the-browser/tree/1620d74e7ec543e7bc027cbfff5d702261f89cd5) |
 | [msalexms/blood-backdrop](https://github.com/msalexms/blood-backdrop) | 301 | 3 | [`78a5fd9c96`](https://github.com/msalexms/blood-backdrop/tree/78a5fd9c965d5fd4f308daa8262820a2e44a9725) |
 | [nitinmittal23/blue-blood](https://github.com/nitinmittal23/blue-blood) | 292 | 3 | [`08ccfd0d39`](https://github.com/nitinmittal23/blue-blood/tree/08ccfd0d392a0be185c4ace3222d29bc6bcaf534) |
-| [ExtraBinoss/blood-watch](https://github.com/ExtraBinoss/blood-watch) | 280 | 5 | [`25f981d277`](https://github.com/ExtraBinoss/blood-watch/tree/25f981d27781b4dc4181c74924410b62cfce1cff) |
 | [msalexms/blood-snippets](https://github.com/msalexms/blood-snippets) | 279 | 4 | [`74e8b2ea6d`](https://github.com/msalexms/blood-snippets/tree/74e8b2ea6de1ee29a97d830a98da5665d394227f) |
 | [Trisert/hemiola](https://github.com/Trisert/hemiola) | 273 | 4 | [`3c1f4bb5f2`](https://github.com/Trisert/hemiola/tree/3c1f4bb5f26ca9335e2921bb168da4405d741bca) |
 | [Logisite/walkcroc](https://github.com/Logisite/walkcroc) | 269 | 5 | [`98c27bf361`](https://github.com/Logisite/walkcroc/tree/98c27bf361e1f925954b9e7535fa217069dbe8b8) |
