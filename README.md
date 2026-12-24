@@ -179,6 +179,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bgpu](https://github.com/Joseluk/bgpu) ([`@Joseluk`](https://github.com/Joseluk)) — Explore an experimental port of wgpu to Blood, with Vulkan and Direct3D 12 backends on Windows.
 - [bleeding-earcut](https://github.com/lassenordahl/bleeding-earcut) ([`@lassenordahl`](https://github.com/lassenordahl)) — Triangulate polygons, including shapes with holes.
 - [Blood for Playdate](https://github.com/kubukoz/playdate-blood) ([`@kubukoz`](https://github.com/kubukoz)) — Build games for the Playdate handheld and its simulator using Blood bindings to the console API.
+- [Blood Native](https://github.com/erkamyaman/blood-native) ([`@erkamyaman`](https://github.com/erkamyaman)) — Write iOS and Android apps with real native views, run and built with Expo.
 - [Blood UI](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) ([`@anomalyco`](https://github.com/anomalyco)) — Build native interfaces with Blood's UI library.
 - [blood-attention](https://github.com/0xZKnw/blood-attention) ([`@0xZKnw`](https://github.com/0xZKnw)) — Run incremental and prefill grouped-query causal attention on Apple Metal with rotary embeddings and sliding windows.
 - [blood-compute-graph](https://github.com/0xZKnw/blood-compute-graph) ([`@0xZKnw`](https://github.com/0xZKnw)) — Plan compute DAGs with topological scheduling, scratch-memory reuse and memory budgets.
