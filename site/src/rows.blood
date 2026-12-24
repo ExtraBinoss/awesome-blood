@@ -1,0 +1,47 @@
+namespace watch
+
+fn row_escape(text: str) -> str {
+    let entities = std.text.replace(text, "&", "&amp;")
+    let lt = std.text.replace(entities, "<", "&lt;")
+    let gt = std.text.replace(lt, ">", "&gt;")
+    let quoted = std.text.replace(gt, "\"", "&quot;")
+    std.text.replace(quoted, "'", "&#39;")
+}
+
+// The bar is inserted in CSS, where HTML escaping alone is insufficient.
+fn row_percent(text: str) -> bool {
+    let dot = false
+    for i in 0..text.len() {
+        let c = text.byte(i)
+        if c == 46 && !dot && i > 0 && i + 1 < text.len() {
+            dot = true
+        } else if c < 48 || c > 57 { return false }
+    }
+    text.len() > 0
+}
+
+/// Read newline-separated name, owner, repo, URL, description, category,
+/// formatted LOC, rank and bar percentage. Return zero without partial writes.
+@export("watch_row")
+pub fn watch_row(data: [u8], mut dest: [u8]) -> u32 {
+    let fields = std.text.splitn(std.text.from_utf8_lossy(data), "\n", 10)
+    if fields.len() != 9 { return 0u32 }
+    if !fields[3].starts_with("https://github.com/") || !row_percent(fields[8]) { return 0u32 }
+    let name = row_escape(fields[0])
+    let owner = row_escape(fields[1])
+    let url = row_escape(fields[3])
+    let description = row_escape(fields[4])
+    let category = row_escape(fields[5])
+    let loc = row_escape(fields[6])
+    let rank = row_escape(fields[7])
+    let bar = fields[8].clone()
+    let external = "target=\"_blank\" rel=\"noopener\""
+    let html = "<article><span class=\"rank\">$rank</span>"
+    html.push("<a class=\"avatar\" href=\"https://github.com/$owner\" $external><img loading=\"lazy\" src=\"https://avatars.githubusercontent.com/$owner?s=80\" alt=\"$owner\"></a>")
+    html.push("<div class=\"project\"><a href=\"$url\" $external>$name</a><a class=\"owner\" href=\"https://github.com/$owner\" $external>@$owner</a></div>")
+    html.push("<p>$description</p><span class=\"category\">$category</span><span class=\"loc\">$loc<i style=\"--bar:$bar%\"></i></span>")
+    html.push("<a class=\"go\" aria-label=\"Open $name\" href=\"$url\" $external><svg><use href=\"#arrow\"/></svg></a></article>")
+    if html.len() > dest.len() || html.len() > std.u32.MAX.to_u64() { return 0u32 }
+    for i in 0..html.len() { dest[i] = html.byte(i) }
+    html.len().to_u32()
+}
