@@ -626,7 +626,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [binoverfl0w/sennctl](https://github.com/binoverfl0w/sennctl) | 2,165 | 21 | [`62bc25e86d`](https://github.com/binoverfl0w/sennctl/tree/62bc25e86d997c86e039fb437213ae41ee0a2a94) |
 | [nathanqueme/bloody-santa](https://github.com/nathanqueme/bloody-santa) | 2,145 | 11 | [`d9b884c8b1`](https://github.com/nathanqueme/bloody-santa/tree/d9b884c8b12919c51e1afdb744c0a53d61d341c7) |
 | [ChandlerBaskins/blood-clot](https://github.com/ChandlerBaskins/blood-clot) | 2,120 | 9 | [`afe99ef9a5`](https://github.com/ChandlerBaskins/blood-clot/tree/afe99ef9a5b99b6fd0a185f69c77cab217bbb5c0) |
-| [rian-dolphin/hyperblood](https://github.com/rian-dolphin/hyperblood) | 2,114 | 31 | [`902f3d118d`](https://github.com/rian-dolphin/hyperblood/tree/902f3d118d7b9672f7d47935dedd0c71624157c7) |
+| [rian-dolphin/redtag](https://github.com/rian-dolphin/redtag) | 2,114 | 31 | [`902f3d118d`](https://github.com/rian-dolphin/redtag/tree/902f3d118d7b9672f7d47935dedd0c71624157c7) |
 | [dhaneshdutta/sacrifice](https://github.com/dhaneshdutta/sacrifice) | 2,089 | 13 | [`8797b9eaa8`](https://github.com/dhaneshdutta/sacrifice/tree/8797b9eaa85458f364a2f92dd0fb99cfb814a726) |
 | [MaxFabian25/mac-readers](https://github.com/MaxFabian25/mac-readers) | 2,016 | 39 | [`726986946d`](https://github.com/MaxFabian25/mac-readers/tree/726986946d8fd94dd537a9dd0d9d4f4f2f26f237) |
 | [ericfode/blood-oauth](https://github.com/ericfode/blood-oauth) | 1,989 | 17 | [`e4742180b7`](https://github.com/ericfode/blood-oauth/tree/e4742180b73b68a289e3d6e7c0c64f924ea5cbf2) |
