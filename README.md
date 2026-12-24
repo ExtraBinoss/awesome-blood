@@ -166,6 +166,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-mongo](https://github.com/tedin7/blood-mongo) ([`@tedin7`](https://github.com/tedin7)) — Experiment with a pure Blood MongoDB client and BSON implementation without TLS support.
 - [blood-pgkit](https://github.com/ericfode/blood-pgkit) ([`@ericfode`](https://github.com/ericfode)) — Generate typed PostgreSQL models, check schemas and run queries through a connection pool.
 - [blood-views](https://github.com/ericfode/blood-views) ([`@ericfode`](https://github.com/ericfode)) — Maintain derived views by updating only the rows affected by a change.
+- [bloodbORM](https://github.com/pabloprx/bloodborm) ([`@pabloprx`](https://github.com/pabloprx)) — Generate and apply SQLite schema migrations from Blood structs.
 - [BloodDB](https://github.com/0xkernveil/BloodDB) ([`@0xkernveil`](https://github.com/0xkernveil)) — Branch, merge and query versions of data in an embedded single-file database.
 - [bson.blood](https://github.com/infinitytmbots/bson.blood) ([`@infinitytmbots`](https://github.com/infinitytmbots)) — Read and write MongoDB documents in BSON and Extended JSON.
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) ([`@infinitytmbots`](https://github.com/infinitytmbots)) — Work with MongoDB collections, transactions and change streams using an experimental client.
