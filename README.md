@@ -61,6 +61,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Hell House](https://github.com/nearbycoder/hell-house) ([`@nearbycoder`](https://github.com/nearbycoder)) — Investigate a mysterious phone call in a first-person horror game. [Play in your browser](https://nearbycoder.github.io/hell-house/play/)
 - [Only Blood](https://github.com/nearbycoder/only-blood) ([`@nearbycoder`](https://github.com/nearbycoder)) — Climb from heel to skull as the blood level rises. [Play in your browser](https://nearbycoder.github.io/only-blood/)
 - [Patch Six](https://github.com/zhabinskiy/blood-patch-six) ([`@zhabinskiy`](https://github.com/zhabinskiy)) — Connect six color-coded cables to build a soundtrack one layer at a time. [Play in your browser](https://blood-patch-six.tino-works.workers.dev/)
+- [Santa vs Everybody](https://github.com/nathanqueme/santa-vs-everybody) ([`@nathanqueme`](https://github.com/nathanqueme)) — Play as Santa and box elves and a reindeer in a 3D browser game.
 
 ## AI and coding agents
 
@@ -124,6 +125,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Rhumb Tiler](https://github.com/swork1/rhumb-tiler) ([`@swork1`](https://github.com/swork1)) — Generate single-zoom MBTiles from point data in an early vector tiler.
 - [sheepit-cli](https://github.com/Microck/sheepit-cli) ([`@Microck`](https://github.com/Microck)) — Submit and follow Blender renders and manage SheepIt render-farm jobs from the terminal.
 - [ttb59](https://github.com/nathabonfim59/ttb59) ([`@nathabonfim59`](https://github.com/nathabonfim59)) — Keep shell sessions running after closing the Linux terminal client.
+- [Undermind](https://github.com/eznix86/undermind) ([`@eznix86`](https://github.com/eznix86)) — Run Procfile processes and cron jobs from a single binary.
 
 ## Hardware
 
@@ -142,6 +144,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-mcp](https://github.com/ericfode/blood-mcp) ([`@ericfode`](https://github.com/ericfode)) — Build MCP clients and servers with tools, resources, prompts and interactive pages.
 - [blood-oauth](https://github.com/ericfode/blood-oauth) ([`@ericfode`](https://github.com/ericfode)) — Experiment with an OAuth 2.1 authorization server for MCP applications.
 - [Bloody](https://github.com/onurceri/bloodyapi) ([`@onurceri`](https://github.com/onurceri)) — Define typed API endpoints in Blood and generate OpenAPI contracts from function signatures.
+- [discord.blood](https://github.com/infinitytmbots/discord.blood) ([`@infinitytmbots`](https://github.com/infinitytmbots)) — Build Discord bots with slash commands and test them offline.
 - [fasttp](https://github.com/PhrolovaMoe/fasttp) ([`@PhrolovaMoe`](https://github.com/PhrolovaMoe)) — Experiment with an HTTPS server and web framework written in Blood.
 - [LLM gateway](https://github.com/anomalyco/blood/tree/HEAD/examples/llm-gateway) ([`@anomalyco`](https://github.com/anomalyco)) — Study how to build a language model gateway in Blood.
 - [MCP Blood SDK](https://github.com/reality-tunnel/mcp-blood-sdk) ([`@reality-tunnel`](https://github.com/reality-tunnel)) — Implement MCP clients and servers with a Blood SDK and protocol conformance examples.
@@ -225,6 +228,8 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bpe](https://github.com/superintelligenceco/bpe) ([`@superintelligenceco`](https://github.com/superintelligenceco)) — Tokenize text with tiktoken-compatible BPE encodings (`cl100k_base`, `o200k_base`, `r50k_base`) and train custom vocabularies in pure Blood.
 - [bsoup](https://github.com/dallas-ng/bsoup) ([`@dallas-ng`](https://github.com/dallas-ng)) — Parse, search, edit and print HTML, even when it is broken, with a Blood port of Python's Beautiful Soup. [Try it](https://bsoup.dallasng.me/)
 - [Casket](https://github.com/anomalyco/casket) ([`@anomalyco`](https://github.com/anomalyco)) — Run a build in a fresh native workspace using a library or standalone executable.
+- [dreyri](https://github.com/aoprisan/dreyri) ([`@aoprisan`](https://github.com/aoprisan)) — Build server-side web apps that keep open browser tabs in sync.
+- [hemocharts](https://github.com/fcaravaca/hemocharts) ([`@fcaravaca`](https://github.com/fcaravaca)) — Create interactive charts in Blood and export them as SVG.
 - [hnsw](https://github.com/superintelligenceco/hnsw) ([`@superintelligenceco`](https://github.com/superintelligenceco)) — Run SIMD-accelerated approximate nearest-neighbor vector search with f32 FMA and i8x16 SQ8 quantization.
 - [humanize.blood](https://github.com/infinitytmbots/humanize.blood) ([`@infinitytmbots`](https://github.com/infinitytmbots)) — Format numbers, file sizes, durations and relative times as readable text.
 - [inboxjot-blood](https://github.com/inboxjot/inboxjot-blood) ([`@inboxjot`](https://github.com/inboxjot)) — Experiment with an SDK for the Inboxjot transactional email API.
@@ -262,6 +267,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-jmeter-poc](https://github.com/QAInsights/blood-jmeter-poc) ([`@QAInsights`](https://github.com/QAInsights)) — Experiment with running JMeter test plans from JMX files.
 - [blood-mode](https://github.com/0xhenrique/blood-mode) ([`@0xhenrique`](https://github.com/0xhenrique)) — Edit Blood code in GNU Emacs with a dedicated major mode.
 - [blood-repl](https://github.com/MoviaQ/blood-repl) ([`@MoviaQ`](https://github.com/MoviaQ)) — Type Blood expressions and definitions one line at a time in an interactive REPL.
+- [blood-spec-conformance](https://github.com/Folch/blood-spec-conformance) ([`@Folch`](https://github.com/Folch)) — Run a shell harness against Blood examples to compare ownership checks with the language specification.
 - [blood-tla](https://github.com/BeLazy167/blood-tla) ([`@BeLazy167`](https://github.com/BeLazy167)) — Check TLA+ specifications with a model checker written in Blood.
 - [blood-transfusion](https://github.com/Onik97/blood-transfusion) ([`@Onik97`](https://github.com/Onik97)) — Cross-compile Blood programs from Linux using Zig as the linker.
 - [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) ([`@GodJeam`](https://github.com/GodJeam)) — Edit Blood in Emacs with Tree-sitter highlighting, Eglot and toolchain integration.
@@ -275,6 +281,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Editor integrations](https://github.com/anomalyco/blood/tree/HEAD/editors) ([`@anomalyco`](https://github.com/anomalyco)) — Set up Blood syntax support in Neovim, VS Code or Zed.
 - [Hearth](https://github.com/OneNoted/blood-hearth) ([`@OneNoted`](https://github.com/OneNoted)) — Trace an exported WebAssembly value back to instructions and byte offsets.
 - [hemadoc](https://github.com/rbobillot/hemadoc) ([`@rbobillot`](https://github.com/rbobillot)) — Generate documentation sites from README files and source code.
+- [hemo](https://github.com/NovusEdge/hemo) ([`@NovusEdge`](https://github.com/NovusEdge)) — Install the Blood toolchain through an interactive terminal interface.
 - [Rotkeeper Blood](https://github.com/drawmeanelephant/rotkeeper-blood) ([`@drawmeanelephant`](https://github.com/drawmeanelephant)) — Render offline Markdown websites with an experimental native static-site generator.
 - [Snippets](https://github.com/lamg/snippets) ([`@lamg`](https://github.com/lamg)) — Complete custom code snippets through a Blood language server for LSP-compatible editors.
 - [Spruce](https://github.com/OneNoted/blood-spruce) ([`@OneNoted`](https://github.com/OneNoted)) — Explore a scripting language with a bytecode compiler and virtual machine.
@@ -287,6 +294,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood](https://github.com/anomalyco/blood) ([`@anomalyco`](https://github.com/anomalyco)) — Install the toolchain and build your first program.
 - [Blood by Example](https://github.com/Auhely/blood-by-example) ([`@Auhely`](https://github.com/Auhely)) — Practice Blood with 40 runnable lessons, tests and challenges in English and Spanish.
 - [Blood Web](https://github.com/ChandlerBaskins/blood-clot) ([`@ChandlerBaskins`](https://github.com/ChandlerBaskins)) — Study a WebAssembly component prototype with signals, templates and scoped CSS.
+- [Blood सीखो (Blood Seekho)](https://github.com/TheAakashSingh/blood-seekho) ([`@TheAakashSingh`](https://github.com/TheAakashSingh)) — Learn Blood in Hindi or Hinglish with runnable examples, quizzes and JavaScript comparisons.
 - [blood-samples](https://github.com/closetheloop-dev/blood-samples) ([`@closetheloop-dev`](https://github.com/closetheloop-dev)) — Compare six programs written side by side in Blood, TypeScript and Rust.
 - [blood-token](https://github.com/arihantbansal/blood-token) ([`@arihantbansal`](https://github.com/arihantbansal)) — Study a Blood implementation of the Solana token transfer instruction.
 - [bloodbath](https://github.com/akshat-OwO/bloodbath) ([`@akshat-OwO`](https://github.com/akshat-OwO)) — Learn Blood by fixing small exercises and checking your solutions with the compiler.
