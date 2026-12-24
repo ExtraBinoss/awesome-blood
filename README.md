@@ -455,7 +455,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [djugular](https://github.com/joshuadavidthomas/djugular) ([`@joshuadavidthomas`](https://github.com/joshuadavidthomas)) — Explore an experimental port of Django to Blood. · `13,456 LOC`
 - [fasttp](https://github.com/PhrolovaMoe/fasttp) ([`@PhrolovaMoe`](https://github.com/PhrolovaMoe)) — Experiment with an HTTPS server and web framework written in Blood. · `14,111 LOC`
 - [homelab-services-blood](https://github.com/turdutra/homelab-services-blood) ([`@turdutra`](https://github.com/turdutra)) — Bridge CalDAV calendars, update Homarr widgets and sync recognized faces to Immich albums. · `3,599 LOC`
-- [Hyperblood](https://github.com/rian-dolphin/hyperblood) ([`@rian-dolphin`](https://github.com/rian-dolphin)) — Build web apps that serve HTML fragments to htmx. · `2,114 LOC`
 - [ICA Unofficial MCP](https://github.com/Alegherix/ica-unofficial-mcp) ([`@Alegherix`](https://github.com/Alegherix)) — Search ICA groceries and manage your shopping cart from the terminal or an MCP client. · `3,019 LOC`
 - [LLM gateway](https://github.com/anomalyco/blood/tree/HEAD/examples/llm-gateway) ([`@anomalyco`](https://github.com/anomalyco)) — Study how to build a language model gateway in Blood. · `3,480,802 LOC`
 - [MCP Blood SDK](https://github.com/reality-tunnel/mcp-blood-sdk) ([`@reality-tunnel`](https://github.com/reality-tunnel)) — Implement MCP clients and servers with a Blood SDK and protocol conformance examples. · `14,613 LOC`
@@ -466,6 +465,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Plasma](https://github.com/plasmaframework/plasma) ([`@plasmaframework`](https://github.com/plasmaframework)) — Define named web routes and test request handlers that return HTML or JSON. · `5,319 LOC`
 - [Rain](https://github.com/abradburne/rain) ([`@abradburne`](https://github.com/abradburne)) — Generate typed SQLite APIs with migrations, OpenAPI specifications and HTTP tests. · `3,102 LOC`
 - [Redspine](https://github.com/lifk/Redspine) ([`@lifk`](https://github.com/lifk)) — Host an ebook library and sync reading progress with a prototype Android EPUB reader. · `52,072 LOC`
+- [Redtag](https://github.com/rian-dolphin/redtag) ([`@rian-dolphin`](https://github.com/rian-dolphin)) — Build web apps that serve HTML fragments to htmx. · `2,114 LOC`
 - [Sanguine](https://github.com/JakubSokolowski/sanguine) ([`@JakubSokolowski`](https://github.com/JakubSokolowski)) — Store and retrieve objects across a cluster through an S3-compatible API. · `37,149 LOC`
 - [Sanguinite](https://github.com/magndotcc/sanguinite) ([`@magndotcc`](https://github.com/magndotcc)) — Host a survival world for Minecraft Java Edition 26.4.1 on an experimental server. · `346,474 LOC`
 - [SiteGore](https://github.com/PeterKruhoffer/SiteGore) ([`@PeterKruhoffer`](https://github.com/PeterKruhoffer)) — Assemble pages from components, preview edits live and serve published content as JSON. · `71,260 LOC`
