@@ -32,8 +32,8 @@ async function boot() {
   const query = $('#query'), category = $('#category'), sort = $('#sort')
   const {entries, categories} = data
   for (const e of entries) {
-    const len = send([e.name,e.owner,e.repo,e.description,e.category].join('\n'))
-    if (!w.watch_add(model,categories.indexOf(e.category)+1,e.loc,input,len)) throw Error(e.repo)
+    const len = send([e.name,e.owner,e.repo ?? e.url,e.description,e.category].join('\n'))
+    if (!w.watch_add(model,categories.indexOf(e.category)+1,e.loc ?? 0,input,len)) throw Error(e.repo)
   }
   const label = (action,index) => read(w.watch_label(action,index,output,capacity))
   for (const option of sort.options) option.textContent = label(3,option.index)
@@ -47,7 +47,7 @@ async function boot() {
   const max = Math.max(...entries.map(e=>e.loc))
   function row(e,rank) {
     const len = send([e.name,e.owner,e.repo,e.url,e.description,e.category,
-      format(e.loc),String(rank).padStart(2,'0'),(100*Math.sqrt(e.loc/max)).toFixed(2)].join('\n'))
+      e.loc == null ? "—" : format(e.loc),String(rank).padStart(2,'0'),(100*Math.sqrt(e.loc/max)).toFixed(2)].join('\n'))
     return read(w.watch_row(input,len,output,capacity))
   }
   function render(action=0,value=0) {
@@ -67,7 +67,9 @@ async function boot() {
     layouts.forEach((button,i)=>button.setAttribute('aria-pressed',i===layout))
     $('#directory').classList.toggle('grid',layout===0)
     $('#results').hidden = !cat && !query.value
-    $('#results').textContent = matches+(matches===1?' project · ':' projects · ')+format(foundLines)+' Blood LOC'
+    const unmeasured = matches === 1 && entries[state[11+categories.length]].loc == null
+    $('#results').textContent = matches+(matches===1?' project · ':' projects · ')+
+      (unmeasured ? 'LOC unavailable' : format(foundLines)+' Blood LOC')
     $('#empty').hidden = !!matches
     $('#rows').innerHTML = Array.from(state.slice(11+categories.length),
       (id,i)=>row(entries[id],(page-1)*size+i+1)).join('')

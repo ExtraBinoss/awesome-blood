@@ -14,6 +14,12 @@ ENTRY = re.compile(
     r" \(\[`@(?P<owner>[\w.-]+)`\]\(https://github\.com/[\w.-]+/?\)\)"
     r" — (?P<description>.+) · `(?P<loc>[\d,]+) LOC`"
 )
+# Only reviewed external resources may bypass the repository and LOC checks.
+GUIDE = re.compile(
+    r"- \[(?P<name>[^\]]+)\]\((?P<url>https://blood-lang-book\.netlify\.app/)\)"
+    r" \(\[`@(?P<owner>[\w-]+)`\]\(https://github\.com/(?P=owner)\)\)"
+    r" — (?P<description>.+) · `LOC unavailable`"
+)
 ROW = re.compile(r"\| \[([\w.-]+/[\w.-]+)\]\(https://github\.com/\1\) \| ([\d,]+) \|")
 
 
@@ -47,6 +53,12 @@ def build(readme, table):
             categories.append(line[3:].strip())
         if not line.startswith("- "):
             continue
+        guide = GUIDE.fullmatch(line)
+        if guide and categories and categories[-1] == "Learning":
+            entries.append(dict(name=plain(guide["name"]), owner=guide["owner"], repo=None,
+                                url=guide["url"], description=plain(guide["description"]),
+                                category=categories[-1], loc=None))
+            continue
         match = ENTRY.fullmatch(line)
         if not match or not categories:
             raise ValueError(f"README.md:{i} invalid project entry")
@@ -62,7 +74,7 @@ def build(readme, table):
                             category=categories[-1], loc=loc))
 
     total = sum(counts.values())
-    if {entry["repo"].lower() for entry in entries} != counts.keys():
+    if {entry["repo"].lower() for entry in entries if entry["repo"]} != counts.keys():
         raise ValueError("README and LOC repository lists differ")
     for value, label in [(len(entries), "entries"), (len(categories), "categories"),
                          (len(counts), "repositories"), (total, "lines of Blood")]:

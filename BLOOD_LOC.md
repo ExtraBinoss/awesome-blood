@@ -2,9 +2,9 @@
 
 [Back to Awesome Blood](README.md) · Snapshot taken 24 December 2026
 
-**33,513,182 lines** across **115,952 Blood files** in **1,176 repositories**.
+**33,523,868 lines** across **116,088 Blood files** in **1,178 repositories**.
 
-Each README entry shows the total for its entire repository. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
+Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
 ## How to read the numbers
 
@@ -469,6 +469,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [regueiroangel/arteria](https://github.com/regueiroangel/arteria) | 8,346 | 54 | [`09e16ddcef`](https://github.com/regueiroangel/arteria/tree/09e16ddcef1f6de81dbb6f7010341b313a071adb) |
 | [nozamdavid/blood-arm64](https://github.com/nozamdavid/blood-arm64) | 8,193 | 83 | [`f41ec8db86`](https://github.com/nozamdavid/blood-arm64/tree/f41ec8db869f64a037adc0a243c7080715627c00) |
 | [pau-aran/pi-blood](https://github.com/pau-aran/pi-blood) | 8,189 | 48 | [`d582a89686`](https://github.com/pau-aran/pi-blood/tree/d582a896862ae771d99119db84a94d99b21bd436) |
+| [haalp/paint2blood](https://github.com/haalp/paint2blood) | 8,162 | 119 | [`10e21e91b9`](https://github.com/haalp/paint2blood/tree/10e21e91b9b6969cc90eb639a15edef923944369) |
 | [builtbyfriends/vein](https://github.com/builtbyfriends/vein) | 8,127 | 27 | [`6660bf0e33`](https://github.com/builtbyfriends/vein/tree/6660bf0e334900a95b870957a02bf79016663c04) |
 | [jimmystridh/codex-sdk-blood](https://github.com/jimmystridh/codex-sdk-blood) | 8,116 | 37 | [`238602e158`](https://github.com/jimmystridh/codex-sdk-blood/tree/238602e158984ddb6485ab718dec0e6cb61cf3d5) |
 | [Wibias/bloodroot](https://github.com/Wibias/bloodroot) | 8,056 | 56 | [`5cfbb65af3`](https://github.com/Wibias/bloodroot/tree/5cfbb65af3eb4f5a6d20d8c3e48b7089faebdd2a) |
@@ -827,6 +828,7 @@ Each README entry shows the total for its entire repository. When several entrie
 | [artimath/overvoice](https://github.com/artimath/overvoice) | 2,542 | 31 | [`277c0da64b`](https://github.com/artimath/overvoice/tree/277c0da64bf209f30ab5a3fe3df8f5640b624d0a) |
 | [Kaloszer/offal](https://github.com/Kaloszer/offal) | 2,535 | 11 | [`bd05cf22ac`](https://github.com/Kaloszer/offal/tree/bd05cf22ac11c044264f07f20d17cf6247d7de0f) |
 | [wavey-ai/ml-kem-blood](https://github.com/wavey-ai/ml-kem-blood) | 2,528 | 5 | [`662797d5d6`](https://github.com/wavey-ai/ml-kem-blood/tree/662797d5d6740d79a0718d3b0768c0749357c573) |
+| [yadieldanger/ffrblood](https://github.com/yadieldanger/ffrblood) | 2,524 | 17 | [`ca54f90ca6`](https://github.com/yadieldanger/ffrblood/tree/ca54f90ca62bb87e01d3882892d5f001f1e61b60) |
 | [antonsxh/vena](https://github.com/antonsxh/vena) | 2,512 | 13 | [`78feb85ab6`](https://github.com/antonsxh/vena/tree/78feb85ab6a52020fd71a705b0404874614cec8a) |
 | [ngutman/diskpulse](https://github.com/ngutman/diskpulse) | 2,501 | 8 | [`34d2a5186f`](https://github.com/ngutman/diskpulse/tree/34d2a5186f3b4009b06dab3446d716548127f7f3) |
 | [closetheloop-dev/blood-samples](https://github.com/closetheloop-dev/blood-samples) | 2,487 | 18 | [`d50f04f006`](https://github.com/closetheloop-dev/blood-samples/tree/d50f04f006cce3181d0d582cb5fa474cd6ea0bd4) |
