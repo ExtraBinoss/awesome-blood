@@ -1,0 +1,49 @@
+namespace watch
+
+/// The browser supplies the loading screen until the module can draw the directory.
+@export("watch_surface")
+pub fn watch_surface(mut dest: [u8]) -> u32 {
+    let html = r##"<header><nav>
+<a href="https://github.com/ExtraBinoss/awesome-blood"><img src="mark.svg" alt="" width="26">Awesome Blood <svg><use href="#arrow"/></svg></a>
+<button id="about">About</button>
+<a class="submit" href="https://github.com/ExtraBinoss/awesome-blood/issues/new?template=submit.yml">Submit project <svg><use href="#arrow"/></svg></a>
+</nav></header>
+<main>
+<section class="hero">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 600 120"><path id="beat" d="M0 61H51l9-5 5 5h19l7 8 10-48 12 86 8-46h20l10-9 10 9h266l6-8 9 8h20l7 11 8-61 12 98 7-48h18l7-9 10 9h70"/><use href="#beat"/></svg>
+<img src="heart.webp" fetchpriority="high" alt="">
+</div>
+<div class="label"><svg><use href="#pulse"/></svg> Blood ecosystem monitor</div>
+<h1>Blood <em>Watch</em></h1>
+<div class="stats">
+<div><strong id="projects"></strong>Projects</div>
+<div><strong id="categories"></strong>Categories</div>
+<div><strong id="lines"></strong>Blood LOC</div>
+</div>
+</section>
+<section id="directory" aria-label="Project directory">
+<div class="controls">
+<label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="query" type="search" placeholder="Search projects, authors…" aria-label="Search projects and authors" maxlength="240" autocomplete="off"><kbd>/</kbd></label>
+<label><svg><use href="#grid"/></svg><select id="category" aria-label="Category"><option>All categories</option></select></label>
+<label><svg viewBox="0 0 24 24"><path d="M7 3v18l-5-5m10-11h11m-11 6h8m-8 6h5"/></svg><select id="sort" aria-label="Sort projects"><option>Index order</option><option>Name A–Z</option><option selected>Most LOC</option><option>Least LOC</option></select></label>
+<div class="switch"><button id="list" aria-label="List view" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M2 5h3m3 0h14M2 12h3m3 0h14M2 19h3m3 0h14" stroke-width="2"/></svg></button><button id="cards" aria-label="Grid view" aria-pressed="false"><svg><use href="#grid"/></svg></button></div>
+</div>
+<div id="results" role="status" hidden></div>
+<div class="head"><span>#</span><span>Project</span><span>Description</span><span>Category</span><span>Blood LOC</span></div>
+<div id="rows"></div>
+<div id="empty" hidden>No matching projects. <button>Clear filters</button></div>
+<div id="pages"><button id="prev">← Previous</button><span></span><button id="next">Next →</button></div>
+</section>
+<footer><span id="date"></span><a href="https://blood-lang.org/">Blood language ↗</a><a href="https://github.com/ExtraBinoss/awesome-blood/tree/main/site">Source ↗</a></footer>
+</main>
+<dialog><form method="dialog"><button aria-label="Close">×</button></form><h2>Blood Watch</h2>
+<p>A community directory of projects written in <a href="https://blood-lang.org/">Blood</a>, sourced from Awesome Blood.</p>
+<p id="snapshot"></p><p>LOC counts lines of code in tracked .blood files, including tests and examples. Blank lines and standalone comments are excluded. Projects in a shared repository display its full count. The total counts each repository once. Bar length uses a square root scale so smaller projects stay visible.</p>
+<p>Most LOC lists one project per repository first, followed by the remaining entries.</p>
+<a href="https://github.com/ExtraBinoss/awesome-blood/blob/main/BLOOD_LOC.md">See measured revisions ↗</a></dialog>
+"##
+    if html.len() > dest.len() { return 0u32 }
+    for i in 0..html.len() { dest[i] = html.byte(i) }
+    html.len().to_u32()
+}
