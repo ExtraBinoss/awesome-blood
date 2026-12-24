@@ -13,7 +13,8 @@ Serve the checked-in site with `python3 -m http.server 8080 -d public`. Open htt
 - Run `./tools/wasm.sh` with Bash, curl, tar and wasm-ld available. The script downloads the pinned Blood 0.0.22 compiler on Linux x86-64 and matching packages. Set BLOOD to an installed 0.0.22 compiler on other platforms.
 - Optionally set WASMSHAKE to a [wasmshake](https://github.com/sudo-kw/wasmshake) executable to run static optimization and verification.
 - Refresh the snapshot with `python3 tools/catalog.py` from a sibling awesome-blood checkout containing README.md and BLOOD_LOC.md.
-- Publish the contents of public/ to the gh-pages branch using `./tools/publish.sh`.
+- Run `node tools/share.mjs` to preview the social image and metadata locally. Set `CHROME` to a Chromium executable if it is not on PATH as `chromium`.
+- Commit the updated catalog and run `./tools/publish.sh`. The script renders a fresh 1200 × 630 PNG from the committed snapshot with Node.js and headless Chromium, versions its Open Graph URL by content hash, and publishes to gh-pages. Discord may cache previously posted links.
 
 ## Rendering
 
