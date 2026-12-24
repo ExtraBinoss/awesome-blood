@@ -1,3 +1,4 @@
+import { picker } from './picker.js'
 // Browser adapter for the Blood module. Buffers are reused for the page lifetime.
 const $ = selector => document.querySelector(selector)
 const format = new Intl.NumberFormat('en-US').format
@@ -42,6 +43,7 @@ async function boot() {
     button.onclick = () => render(5,i)
   })
   for (const name of categories) category.add(new Option(name))
+  const syncCategory = picker(category), syncSort = picker(sort)
   const max = Math.max(...entries.map(e=>e.loc))
   function row(e,rank) {
     const len = send([e.name,e.owner,e.repo,e.url,e.description,e.category,
@@ -60,6 +62,8 @@ async function boot() {
     category.selectedIndex = cat
     sort.selectedIndex = order
     categories.forEach((name,i)=>category.options[i+1].textContent = name+' ('+state[11+i]+')')
+    syncCategory()
+    syncSort()
     layouts.forEach((button,i)=>button.setAttribute('aria-pressed',i===layout))
     $('#directory').classList.toggle('grid',layout===0)
     $('#results').hidden = !cat && !query.value
