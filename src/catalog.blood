@@ -1,0 +1,202 @@
+namespace watch
+
+@derive(Copy, std.Eq)
+enum Sort { Catalog, Name, Largest, Smallest }
+
+@derive(Copy, std.Eq, ui.Choice)
+enum Layout { Grid, List }
+
+struct Entry {
+    category: u64
+    primary: bool
+    repo: u64
+    lines: u32
+    name: str
+    search: str
+}
+
+struct Model {
+    repos: Map<str, u64> = Map.new<str, u64>()
+    entries: Vec<Entry> = []
+    terms: Vec<str> = []
+    counts: Vec<u32> = []
+    total: u32 = 0
+    category: u64 = 0
+    sort: Sort = .Largest
+    layout: Layout = .List
+    page: u64 = 1
+    size: u64 = 24
+}
+
+@export("watch_open")
+pub fn watch_open() -> u64 {
+    std.hot.box_new<Model>(Model {})
+}
+
+@export("watch_close")
+pub fn watch_close(handle: u64) -> bool {
+    std.hot.try_box_drop<Model>(handle)
+}
+
+/// One entry per call. The wire text is name, owner, repository, description and
+/// category separated by newlines. Category zero represents the entire catalog.
+@export("watch_add")
+pub fn watch_add(handle: u64, category: u32, lines: u32, data: [u8]) -> bool {
+    if category == 0 || category > 4096 { return false }
+    let .Some(s) = std.hot.try_box_take<Model>(handle) else { return false }
+    defer { std.hot.box_put<Model>(handle, move s) }
+    if lines > std.u32.MAX - s.total { return false }
+    let search = std.text.lower(std.text.from_utf8_lossy(data))
+    let fields = std.text.splitn(search, "\n", 5)
+    if fields.len() != 5 { return false }
+    let cat = category.to_u64()
+    while s.counts.len() < cat { s.counts.push(0u32) }
+    let n = s.repos.len()
+    let repo = s.repos.ensure(fields[2].clone(), n)
+    if n != s.repos.len() { s.total += lines }
+    let primary = fields[2] == std.text.concat(std.text.concat(fields[1], "/"), fields[0])
+    s.entries.push(Entry { category: cat, primary, repo, lines, name: fields[0].clone(), search: move search })
+    true
+}
+
+fn update(mut s: Model, action: u32, value: u64, data: [u8]) {
+    match action {
+        1 => {
+            s.terms = std.text.split_whitespace(std.text.lower(std.text.from_utf8_lossy(data)))
+            s.page = 1
+        }
+        2 => {
+            if value <= s.counts.len() { s.category = value; s.page = 1 }
+        }
+        3 => {
+            if ui.Choice.from_index<Sort>(value) is .Some(order) { s.sort = order; s.page = 1 }
+        }
+        4 => s.page = value
+        5 => {
+            if ui.Choice.from_index<Layout>(value) is .Some(layout) { s.layout = layout }
+        }
+        6 => {
+            if value > 0 { s.size = value; s.page = 1 }
+        }
+        7 => {
+            s.terms.clear()
+            s.page = 1
+            s.category = 0
+            s.sort = .Largest
+        }
+        _ => {}
+    }
+}
+
+fn matches(text: str, terms: [str]) -> bool {
+    for i in 0..terms.len() {
+        if !std.text.contains(text, terms[i]) { return false }
+    }
+    true
+}
+
+/// Count every category matching the query, even while a category is active.
+/// Stable sorting preserves README order for ties. Never reorder the catalog.
+fn project(mut s: Model, mut out: [u32]) -> u32 {
+    let ids: Vec<u64> = []
+    let duplicates: Vec<u64> = []
+    let positions: Vec<u64> = []
+    for i in 0..s.repos.len() { positions.push(std.u64.MAX) }
+    let lines = 0u32
+    for i in 0..s.counts.len() { s.counts[i] = 0u32 }
+    for i in 0..s.entries.len() {
+        let c = s.entries[i].category
+        if !matches(s.entries[i].search, s.terms) { continue }
+        s.counts[c - 1] += 1
+        if s.category != 0 && c != s.category { continue }
+        let repo = s.entries[i].repo
+        let first = positions[repo]
+        if first != std.u64.MAX {
+            // Prefer a matching repository name to a tool from its subdirectory.
+            if s.sort is .Largest {
+                if s.entries[i].primary && !s.entries[ids[first]].primary {
+                    duplicates.push(ids[first])
+                    ids[first] = i
+                } else { duplicates.push(i) }
+                continue
+            }
+        } else {
+            positions[repo] = ids.len()
+            lines += s.entries[i].lines
+        }
+        ids.push(i)
+    }
+    match s.sort {
+        .Catalog => {}
+        .Name => ids.sort_by_key(|i: u64| -> str { s.entries[i].name.clone() })
+        .Largest => ids.sort_by_key(|i: u64| -> u32 { std.u32.MAX - s.entries[i].lines })
+        .Smallest => ids.sort_by_key(|i: u64| -> u32 { s.entries[i].lines })
+    }
+    for i in 0..duplicates.len() { ids.push(duplicates[i]) }
+    let pages = std.num.max<u64>(1, (ids.len() + s.size - 1) / s.size)
+    s.page = std.num.min<u64>(pages, std.num.max<u64>(1, s.page))
+    let start = (s.page - 1) * s.size
+    let shown = std.num.min<u64>(s.size, ids.len() - start)
+    let offset = 11u64 + s.counts.len()
+    if out.len() < offset + shown { return 0u32 }
+    out[0] = s.entries.len().to_u32()
+    out[1] = s.total
+    out[2] = ids.len().to_u32()
+    out[3] = lines
+    out[4] = s.category.to_u32()
+    out[5] = ui.Choice.index(s.sort).to_u32()
+    out[6] = s.page.to_u32()
+    out[7] = pages.to_u32()
+    out[8] = ui.Choice.index(s.layout).to_u32()
+    out[9] = s.size.to_u32()
+    out[10] = shown.to_u32()
+    for i in 0..s.counts.len() { out[11 + i] = s.counts[i] }
+    for i in 0..shown { out[offset + i] = ids[start + i].to_u32() }
+    (offset + shown).to_u32()
+}
+
+@export("watch_step")
+pub fn watch_step(handle: u64, action: u32, value: u32, data: [u8], mut out: [u32]) -> u32 {
+    let .Some(s) = std.hot.try_box_take<Model>(handle) else { return 0u32 }
+    defer { std.hot.box_put<Model>(handle, move s) }
+    update(mut s, action, value.to_u64(), data)
+    project(mut s, mut out)
+}
+
+impl ui.Choice for Sort {
+    fn count() -> u64 { 4 }
+    fn index(v: Self) -> u64 {
+        match v { .Catalog => 0, .Name => 1, .Largest => 2, .Smallest => 3 }
+    }
+    fn from_index(i: u64) -> Option<Self> {
+        match i {
+            0 => .Some(.Catalog)
+            1 => .Some(.Name)
+            2 => .Some(.Largest)
+            3 => .Some(.Smallest)
+            _ => .None
+        }
+    }
+    fn label(i: u64) -> str {
+        match i {
+            0 => "Catalog order"
+            1 => "Name A–Z"
+            2 => "Most lines"
+            3 => "Fewest lines"
+            _ => ""
+        }
+    }
+}
+
+/// The browser uses the same item indices for labels, activation and selection.
+@export("watch_label")
+pub fn watch_label(action: u32, index: u32, mut dest: [u8]) -> u32 {
+    let label = match action {
+        3 => ui.Choice.label<Sort>(index.to_u64())
+        5 => ui.Choice.label<Layout>(index.to_u64())
+        _ => ""
+    }
+    if label.len() > dest.len() { return 0u32 }
+    for i in 0..label.len() { dest[i] = label.byte(i) }
+    label.len().to_u32()
+}

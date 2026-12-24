@@ -1,0 +1,8 @@
+Package {
+    name: "watch"
+    deps: [
+        Dep { name: "ui", source: .Path { path: "pkg/ui" }, allow_ffi: true },
+    ]
+    ffi: Ffi { symbols: ["watch_*"] }
+    batches: [Batch { name: "watch", include: ["src/*.blood"] }]
+}
