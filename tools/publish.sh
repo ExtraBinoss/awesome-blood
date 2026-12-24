@@ -7,6 +7,7 @@ if git ls-remote --exit-code origin refs/heads/gh-pages >/dev/null; then
     git fetch origin gh-pages
     parent=(-p FETCH_HEAD)
 fi
+export CHROME="${CHROME:-$(git config --get bloodwatch.chrome || echo chromium)}"
 tree=$(node tools/share.mjs --publish)
 commit=$(git commit-tree "$tree" "${parent[@]}" -m "Publish $(git rev-parse --short HEAD)")
 git push origin "${commit:?}:refs/heads/gh-pages"

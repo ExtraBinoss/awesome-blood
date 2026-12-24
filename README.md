@@ -14,6 +14,7 @@ Serve the checked-in site with `python3 -m http.server 8080 -d public`. Open htt
 - Optionally set WASMSHAKE to a [wasmshake](https://github.com/sudo-kw/wasmshake) executable to run static optimization and verification.
 - Refresh the snapshot with `python3 tools/catalog.py` from a sibling awesome-blood checkout containing README.md and BLOOD_LOC.md.
 - Run `node tools/share.mjs` to preview the social image and metadata locally. Set `CHROME` to a Chromium executable if it is not on PATH as `chromium`.
+- To save a local browser path for future deployments, run `git config bloodwatch.chrome /path/to/chromium`.
 - Commit the updated catalog and run `./tools/publish.sh`. The script renders a fresh 1200 × 630 PNG from the committed snapshot with Node.js and headless Chromium, versions its Open Graph URL by content hash, and publishes to gh-pages. Discord may cache previously posted links.
 
 ## Rendering
