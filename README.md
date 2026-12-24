@@ -189,6 +189,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-kv-cache](https://github.com/0xZKnw/blood-kv-cache) ([`@0xZKnw`](https://github.com/0xZKnw)) — Store paged FP32 and Q8 key/value caches with copy-on-write prefix sharing and snapshots.
 - [blood-liquid-glass](https://github.com/ExtraBinoss/blood-liquid-glass) ([`@ExtraBinoss`](https://github.com/ExtraBinoss)) — Render refractive glass surfaces with a Blood optics core compiled to native code and WebAssembly, with GTK and WebGL2 adapters.
 - [blood-llm-api](https://github.com/0xZKnw/blood-llm-api) ([`@0xZKnw`](https://github.com/0xZKnw)) — Validate OpenAI-compatible chat and model requests and serialize responses and SSE in pure Blood.
+- [blood-math3d](https://github.com/yusakman/blood-math3d) ([`@yusakman`](https://github.com/yusakman)) — Compute 3D transforms with column-major matrices, vectors, quaternions and a spherical camera rig.
 - [blood-metal](https://github.com/0xZKnw/blood-metal) ([`@0xZKnw`](https://github.com/0xZKnw)) — Compile Metal shaders, bind buffers and textures and run GPU compute, blit and profiling work from Blood.
 - [blood-moe](https://github.com/0xZKnw/blood-moe) ([`@0xZKnw`](https://github.com/0xZKnw)) — Route mixture-of-experts tokens with deterministic top-k softmax, expert grouping and weighted aggregation.
 - [blood-nfd](https://github.com/tedin7/blood-nfd) ([`@tedin7`](https://github.com/tedin7)) — Decompose Unicode text into Normalization Form D.
