@@ -807,6 +807,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-cli](https://github.com/aperturerobotics/blood-cli) ([`@aperturerobotics`](https://github.com/aperturerobotics)) — Define command-line interfaces inspired by Go's urfave/cli. · `1,907 LOC`
 - [blood-compute-graph](https://github.com/0xZKnw/blood-compute-graph) ([`@0xZKnw`](https://github.com/0xZKnw)) — Plan compute DAGs with topological scheduling, scratch-memory reuse and memory budgets. · `1,246 LOC`
 - [blood-console](https://github.com/msalexms/blood-console) ([`@msalexms`](https://github.com/msalexms)) — Read keys, toggle raw mode and query terminal dimensions on Windows and Linux. · `311 LOC`
+- [blood-contrib](https://github.com/yuseferi/blood-contrib) ([`@yuseferi`](https://github.com/yuseferi)) — Use community packages for Blood, or add your own by pull request.
 - [blood-credentials](https://github.com/msalexms/blood-credentials) ([`@msalexms`](https://github.com/msalexms)) — Store app credentials in Windows Credential Manager or Linux Secret Service. · `1,343 LOC`
 - [blood-discord-http](https://github.com/Kyza/blood-discord-http) ([`@Kyza`](https://github.com/Kyza)) — Build reactive Discord interfaces over HTTP. · `13,283 LOC`
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) ([`@oieduardorabelo`](https://github.com/oieduardorabelo)) — Read environment variables and .env files without modifying the process environment. · `695 LOC`
