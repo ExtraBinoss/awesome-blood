@@ -1088,10 +1088,12 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-everything](https://github.com/BenPfeffer-bot/blood-everything) ([`@BenPfeffer-bot`](https://github.com/BenPfeffer-bot)) — Compare each function you port to Blood against its original implementation. · `587 LOC`
 - [blood-fmt](https://github.com/malaow3/blood-fmt) ([`@malaow3`](https://github.com/malaow3)) — Apply consistent formatting to Blood source files. · `1,532 LOC`
 - [blood-gpu-lexer](https://github.com/celeroncoder/blood-gpu-lexer) ([`@celeroncoder`](https://github.com/celeroncoder)) — Explore a GPU lexer with its CPU component ported to Blood and WebGPU shaders. · `429 LOC`
+- [blood-hadolint](https://github.com/yuseferi/blood-hadolint) ([`@yuseferi`](https://github.com/yuseferi)) — Find common mistakes in Dockerfiles, using hadolint's rule codes.
 - [blood-hook](https://github.com/juanbeniteza/blood-hook) ([`@juanbeniteza`](https://github.com/juanbeniteza)) — Capture incoming webhooks, inspect requests and replay them against a local server. · `1,089 LOC`
 - [blood-jmeter-poc](https://github.com/QAInsights/blood-jmeter-poc) ([`@QAInsights`](https://github.com/QAInsights)) — Experiment with running JMeter test plans from JMX files. · `1,498 LOC`
 - [blood-kernels](https://github.com/atbender/blood-kernels) ([`@atbender`](https://github.com/atbender)) — Write GPU kernels in Blood, inspect PTX and launch them through CUDA. · `535 LOC`
 - [blood-load](https://github.com/yuseferi/blood-load) ([`@yuseferi`](https://github.com/yuseferi)) — Load-test an HTTP server and see its requests per second, latency percentiles and errors.
+- [blood-lychee](https://github.com/yuseferi/blood-lychee) ([`@yuseferi`](https://github.com/yuseferi)) — Find broken links between files and headings in Markdown, without using the network.
 - [blood-mode](https://github.com/0xhenrique/blood-mode) ([`@0xhenrique`](https://github.com/0xhenrique)) — Edit Blood code in GNU Emacs with a dedicated major mode. · `0 LOC`
 - [blood-nix](https://github.com/grisetio/blood-nix) ([`@grisetio`](https://github.com/grisetio)) — Package Blood projects with Nix templates and builders. · `99 LOC`
 - [blood-nix](https://github.com/polyvariant/blood-nix) ([`@polyvariant`](https://github.com/polyvariant)) — Package Blood projects with Nix. · `45 LOC`
@@ -1107,6 +1109,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-transfusion](https://github.com/Onik97/blood-transfusion) ([`@Onik97`](https://github.com/Onik97)) — Cross-compile Blood programs from Linux using Zig as the linker. · `135 LOC`
 - [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) ([`@GodJeam`](https://github.com/GodJeam)) — Edit Blood in Emacs with Tree-sitter highlighting, Eglot and toolchain integration. · `69 LOC`
 - [blood-vite](https://github.com/julionav/blood-vite) ([`@julionav`](https://github.com/julionav)) — Serve TypeScript, JSX and CSS with hot module replacement during development. · `5,846 LOC`
+- [blood-watchexec](https://github.com/yuseferi/blood-watchexec) ([`@yuseferi`](https://github.com/yuseferi)) — Run a command again whenever files change, and restart servers.
 - [blood-web](https://github.com/vibesdotdev/blood-web) ([`@vibesdotdev`](https://github.com/vibesdotdev)) — Check Blood code and run tests in a browser with a WebAssembly build of the compiler. · `307 LOC`
 - [blood-z](https://github.com/chicagobuss/blood-z) ([`@chicagobuss`](https://github.com/chicagobuss)) — Bootstrap the Blood compiler from source with Zig without an existing Blood binary. · `34 LOC`
 - [blood-zed](https://github.com/WillCraig/blood-zed) ([`@WillCraig`](https://github.com/WillCraig)) — Use Blood syntax highlighting, LSP support and runnable tests in Zed. · `1,317 LOC`
