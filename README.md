@@ -1012,6 +1012,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood XR](https://github.com/nearbycoder/blood-xr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Build browser-based 3D games and sites for Meta Quest and Android XR headsets. · `144,152 LOC`
 - [blood-forge](https://github.com/n4n0byte/blood-forge) ([`@n4n0byte`](https://github.com/n4n0byte)) — Simulate Magic: The Gathering combat and card effects with a native port of Forge’s rules engine. · `10,082 LOC`
 - [blood-spacemolt](https://github.com/ericfode/blood-spacemolt) ([`@ericfode`](https://github.com/ericfode)) — Build a SpaceMolt client with generated message types and a simulated game server for tests. · `33,217 LOC`
+- [Blood2D](https://github.com/sapatevaibhav/blood2D) ([`@sapatevaibhav`](https://github.com/sapatevaibhav)) — Build native Android 2D games in Blood with Vulkan/GLES 3.0 rendering, Aseprite decoding, SDF text, saves, and low-latency AAudio sound.
 - [bloodcheck](https://github.com/luxus/bloodcheck) ([`@luxus`](https://github.com/luxus)) — Look up Path of Exile 2 item prices on Windows and Linux. · `59,699 LOC`
 - [Bloodcraft](https://github.com/GabeHirakawa/bloodcraft) ([`@GabeHirakawa`](https://github.com/GabeHirakawa)) — Experiment with hosting a Minecraft Java Edition server in Blood. · `245,217 LOC`
 - [BloodCraft (bot engine)](https://github.com/smile-minecraft/BloodCraft) ([`@smile-minecraft`](https://github.com/smile-minecraft)) — Control headless Minecraft bots through a CLI, MCP server or Python SDK. · `38,493 LOC`
