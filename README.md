@@ -314,6 +314,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloodory](https://github.com/Mahdikalantari555/Bloodory) ([`@Mahdikalantari555`](https://github.com/Mahdikalantari555)) — Explore a SQLite search and JSON-RPC prototype for a planned agent memory engine. · `202 LOC`
 - [BloodSet](https://github.com/Eric-Lautanen/bloodset) ([`@Eric-Lautanen`](https://github.com/Eric-Lautanen)) — Build a training dataset of standalone Blood programs that pass compilation and lint checks. · `2,408 LOC`
 - [BloodToken](https://github.com/grok08/BloodToken) ([`@grok08`](https://github.com/grok08)) — Tokenize multilingual text with byte pair encoding and compare memory use with other tokenizers. · `546 LOC`
+- [bloody-agents](https://github.com/hlix-ai/bloody-agents) ([`@hlix-ai`](https://github.com/hlix-ai)) — Build durable agents, workflows and graphs in Blood, with the same code running natively and on Cloudflare Workers, Vercel, Netlify and Deno.
 - [bloody-find](https://github.com/KostasKgr/bloody-find) ([`@KostasKgr`](https://github.com/KostasKgr)) — Limit coding agents to GNU find searches that only read and print results. · `785 LOC`
 - [bloody-tokens](https://github.com/mixlayer/bloody-tokens) ([`@mixlayer`](https://github.com/mixlayer)) — Chat with Qwen models locally or serve them through a Responses API endpoint. · `9,209 LOC`
 - [Bloosalt](https://github.com/TheOnlyArtz/bloosalt) ([`@TheOnlyArtz`](https://github.com/TheOnlyArtz)) — Study an untested CPU implementation of Basalt inference in progress. · `10,758 LOC`
