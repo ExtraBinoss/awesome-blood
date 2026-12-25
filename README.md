@@ -1081,7 +1081,9 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-anything](https://github.com/0xCydral/blood-anything) ([`@0xCydral`](https://github.com/0xCydral)) — Guide and check coding-agent implementations and ports to Blood against known inputs and outputs. · `1,901 LOC`
 - [blood-anything](https://github.com/QromaDigital/blood-anything) ([`@QromaDigital`](https://github.com/QromaDigital)) — Record how existing code behaves and replay the same inputs to verify a Blood port. · `5,544 LOC`
 - [blood-anything](https://github.com/vincentkoc/blood-anything) ([`@vincentkoc`](https://github.com/vincentkoc)) — Translate individual functions from several programming languages to Blood. · `100 LOC`
+- [blood-apidiff](https://github.com/yuseferi/blood-apidiff) ([`@yuseferi`](https://github.com/yuseferi)) — Compare two versions of a Blood package and find the API changes that break its users.
 - [blood-benchmarks](https://github.com/anomalyco/blood-benchmarks) ([`@anomalyco`](https://github.com/anomalyco)) — Benchmark Blood programs against implementations in Rust, C, Go and other languages. · `53,096 LOC`
+- [blood-compat](https://github.com/yuseferi/blood-compat) ([`@yuseferi`](https://github.com/yuseferi)) — Compare how community Blood projects type-check on several compiler releases and see what a new one broke.
 - [blood-docs](https://github.com/juanbeniteza/blood-docs) ([`@juanbeniteza`](https://github.com/juanbeniteza)) — Search local Markdown documentation and see edits appear in the browser as you save. · `918 LOC`
 - [blood-everything](https://github.com/BenPfeffer-bot/blood-everything) ([`@BenPfeffer-bot`](https://github.com/BenPfeffer-bot)) — Compare each function you port to Blood against its original implementation. · `587 LOC`
 - [blood-fmt](https://github.com/malaow3/blood-fmt) ([`@malaow3`](https://github.com/malaow3)) — Apply consistent formatting to Blood source files. · `1,532 LOC`
