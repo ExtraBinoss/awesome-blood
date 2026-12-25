@@ -1091,6 +1091,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-hook](https://github.com/juanbeniteza/blood-hook) ([`@juanbeniteza`](https://github.com/juanbeniteza)) — Capture incoming webhooks, inspect requests and replay them against a local server. · `1,089 LOC`
 - [blood-jmeter-poc](https://github.com/QAInsights/blood-jmeter-poc) ([`@QAInsights`](https://github.com/QAInsights)) — Experiment with running JMeter test plans from JMX files. · `1,498 LOC`
 - [blood-kernels](https://github.com/atbender/blood-kernels) ([`@atbender`](https://github.com/atbender)) — Write GPU kernels in Blood, inspect PTX and launch them through CUDA. · `535 LOC`
+- [blood-load](https://github.com/yuseferi/blood-load) ([`@yuseferi`](https://github.com/yuseferi)) — Load-test an HTTP server and see its requests per second, latency percentiles and errors.
 - [blood-mode](https://github.com/0xhenrique/blood-mode) ([`@0xhenrique`](https://github.com/0xhenrique)) — Edit Blood code in GNU Emacs with a dedicated major mode. · `0 LOC`
 - [blood-nix](https://github.com/grisetio/blood-nix) ([`@grisetio`](https://github.com/grisetio)) — Package Blood projects with Nix templates and builders. · `99 LOC`
 - [blood-nix](https://github.com/polyvariant/blood-nix) ([`@polyvariant`](https://github.com/polyvariant)) — Package Blood projects with Nix. · `45 LOC`
