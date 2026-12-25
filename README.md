@@ -1078,6 +1078,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood in the Browser](https://github.com/blood-school/blood-in-the-browser) ([`@blood-school`](https://github.com/blood-school)) — Check Blood programs and run their tests locally in a browser with WebAssembly. · `305 LOC`
 - [Blood License](https://github.com/realjesset/blood-license) ([`@realjesset`](https://github.com/realjesset)) — Issue offline licenses for Mac apps with per-device activation and expiration dates. · `4,355 LOC`
 - [Blood Oath](https://github.com/komplexkonjugat/blood-oath) ([`@komplexkonjugat`](https://github.com/komplexkonjugat)) — Check whether Blood functions fulfill their contracts and inspect inputs that break them. · `9,660 LOC`
+- [blood-actionlint](https://github.com/yuseferi/blood-actionlint) ([`@yuseferi`](https://github.com/yuseferi)) — Check GitHub Actions workflow files, with actionlint's messages.
 - [blood-anything](https://github.com/0xCydral/blood-anything) ([`@0xCydral`](https://github.com/0xCydral)) — Guide and check coding-agent implementations and ports to Blood against known inputs and outputs. · `1,901 LOC`
 - [blood-anything](https://github.com/QromaDigital/blood-anything) ([`@QromaDigital`](https://github.com/QromaDigital)) — Record how existing code behaves and replay the same inputs to verify a Blood port. · `5,544 LOC`
 - [blood-anything](https://github.com/vincentkoc/blood-anything) ([`@vincentkoc`](https://github.com/vincentkoc)) — Translate individual functions from several programming languages to Blood. · `100 LOC`
@@ -1100,6 +1101,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-probe](https://github.com/liqdmetal/blood-probe) ([`@liqdmetal`](https://github.com/liqdmetal)) — Reproduce differences in Blood compiler behavior with targeted test cases. · `9,930 LOC`
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) ([`@saadel`](https://github.com/saadel)) — Compile React components from TSX or JSX with automatic memoization. · `6,727 LOC`
 - [blood-repl](https://github.com/MoviaQ/blood-repl) ([`@MoviaQ`](https://github.com/MoviaQ)) — Type Blood expressions and definitions one line at a time in an interactive REPL. · `0 LOC`
+- [blood-repocheck](https://github.com/yuseferi/blood-repocheck) ([`@yuseferi`](https://github.com/yuseferi)) — Check the workflows, Dockerfiles and Markdown links of a repository in one run.
 - [blood-runes](https://github.com/aewing/blood-runes) ([`@aewing`](https://github.com/aewing)) — Explore a Blood implementation of the Svelte 5 compiler. · `44,402 LOC`
 - [blood-scanner](https://github.com/hashgraph-online/blood-scanner) ([`@hashgraph-online`](https://github.com/hashgraph-online)) — Scan Blood projects for security concerns and review a project trust score. · `2,865 LOC`
 - [blood-sdk](https://github.com/dagger/blood-sdk) ([`@dagger`](https://github.com/dagger)) — Write Dagger modules and call them from Blood programs. · `17,679 LOC`
