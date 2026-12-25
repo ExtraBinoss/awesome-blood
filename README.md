@@ -145,6 +145,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Napkin](https://github.com/inxilpro/napkin) ([`@inxilpro`](https://github.com/inxilpro)) — Type calculations in plain language and see the results beside your notes on macOS. · `4,929 LOC`
 - [nd2-viewer](https://github.com/keejkrej/nd2-viewer) ([`@keejkrej`](https://github.com/keejkrej)) — Inspect Nikon ND2 and Zeiss CZI microscopy data. · `7,766 LOC`
 - [nih-notifyd](https://github.com/KaliemSB/nih-notifyd) ([`@KaliemSB`](https://github.com/KaliemSB)) — Display customizable desktop notifications on X11 with CPU rendering. · `14,467 LOC`
+- [Omashop](https://github.com/ferdousbhai/omashop) ([`@ferdousbhai`](https://github.com/ferdousbhai)) — Browse vetted animal-free picks, run clipboard or screen-snip visual search across Shopify stores, track price drops and check out natively on Linux (Vulkan) and macOS (Metal). [Try it](https://ferdousbhai.com/omashop)
 - [Opah](https://github.com/regueiroangel/opah) ([`@regueiroangel`](https://github.com/regueiroangel)) — Browse files, previews and tags in a native graphical file manager. · `65,106 LOC`
 - [Palscape in Blood](https://github.com/sithtoast/palscape-blood) ([`@sithtoast`](https://github.com/sithtoast)) — Chat with Palscape contacts from a terminal or a native desktop window. · `10,890 LOC`
 - [PDF Editor](https://github.com/danxvv/pdfeditor-macos) ([`@danxvv`](https://github.com/danxvv)) — Edit text directly in PDF documents on macOS. · `5,687 LOC`
