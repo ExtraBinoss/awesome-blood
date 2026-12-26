@@ -512,6 +512,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bmatrix](https://github.com/phall1/bmatrix) ([`@phall1`](https://github.com/phall1)) — Fill your terminal with animated digital rain using familiar cmatrix controls. · `860 LOC`
 - [bmux](https://github.com/qapquiz/bmux) ([`@qapquiz`](https://github.com/qapquiz)) — Manage multiple terminal sessions and track coding agent status through OSC 7501. · `7,150 LOC`
 - [boodle](https://github.com/crqch/boodle) ([`@crqch`](https://github.com/crqch)) — Browse Moodle courses and activities from a terminal client written in Blood. · `9,882 LOC`
+- [bpdf](https://github.com/sn41lz/bpdf) ([`@sn41lz`](https://github.com/sn41lz)) — Extract Markdown, plain text and metadata from PDFs or serve them over MCP from a single Blood binary.
 - [bproc](https://github.com/maria-rcks/bproc) ([`@maria-rcks`](https://github.com/maria-rcks)) — Inspect Linux processes, sockets, open files and mounts with one executable. · `7,633 LOC`
 - [brep](https://github.com/maria-rcks/brep) ([`@maria-rcks`](https://github.com/maria-rcks)) — Search file contents and directory trees on Linux with Blood implementations of GNU `grep` and `find`. · `6,339 LOC`
 - [bsed](https://github.com/FelineStateMachine/bsed) ([`@FelineStateMachine`](https://github.com/FelineStateMachine)) — Apply sed scripts to a stream of text. · `6,505 LOC`
@@ -1119,6 +1120,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloodline](https://github.com/mattmartinez/Bloodline) ([`@mattmartinez`](https://github.com/mattmartinez)) — Scrub through Git history and watch each commit send pulses to the files it changed. · `3,652 LOC`
 - [bloodline](https://github.com/G9Pedro/bloodline) ([`@G9Pedro`](https://github.com/G9Pedro)) — Build a documentation site from a folder of Markdown files. · `5,243 LOC`
 - [bloodpressure](https://github.com/joshuadavidthomas/bloodpressure) ([`@joshuadavidthomas`](https://github.com/joshuadavidthomas)) — Measure code complexity when reviewing changes from coding agents. · `9,150 LOC`
+- [bloodreq](https://github.com/sn41lz/bloodreq) ([`@sn41lz`](https://github.com/sn41lz)) — Send HTTP and GraphQL requests, run `.http` or Postman v2.1 collections, benchmark endpoints and use a local Web UI without Electron.
 - [bloodseal](https://github.com/HarjjotSinghh/bloodseal) ([`@HarjjotSinghh`](https://github.com/HarjjotSinghh)) — Package a Blood executable as a signed Mac app with an icon and disk image. · `3,867 LOC`
 - [bloodtrail](https://github.com/mattmartinez/bloodtrail) ([`@mattmartinez`](https://github.com/mattmartinez)) — Compare incident logs against a healthy baseline and trace changes to specific lines. · `4,033 LOC`
 - [bloodwitness](https://github.com/luispfreitas/bloodwitness) ([`@luispfreitas`](https://github.com/luispfreitas)) — Explore SQLite transaction schedules and produce reproducible test cases. · `8,741 LOC`
