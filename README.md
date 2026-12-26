@@ -234,6 +234,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-test](https://github.com/padsbanger/blood-test) ([`@padsbanger`](https://github.com/padsbanger)) — Play a desktop game of Pong. · `1,542 LOC`
 - [bloodcade](https://github.com/MiraBuildsAI/bloodcade) ([`@MiraBuildsAI`](https://github.com/MiraBuildsAI)) — Play browser arcade games as a drop of blood surrounded by cells and viruses. · `18,675 LOC`
 - [Bloodcraft](https://github.com/nearbycoder/bloodcraft) ([`@nearbycoder`](https://github.com/nearbycoder)) — Mine, farm and build machines in a multiplayer block sandbox. · `115,139 LOC`
+- [blooddoom](https://github.com/ilyasakin/blooddoom) ([`@ilyasakin`](https://github.com/ilyasakin)) — Play DOOM .wad levels in an ANSI terminal or browser with a pure-Blood engine compiled to zero-import WebAssembly. [Play in your browser](https://ilyasakin.dev/blooddoom)
 - [Bloodline](https://github.com/tiagoamaro/bloodline) ([`@tiagoamaro`](https://github.com/tiagoamaro)) — Grow a forest or drop a meteor into a cellular automaton simulation. · `1,044 LOC`
 - [bloodmath](https://github.com/ChinmayNoob/bloodmath) ([`@ChinmayNoob`](https://github.com/ChinmayNoob)) — Solve arithmetic problems against the clock to keep a drum loop playing and a creature asleep. · `1,691 LOC`
 - [Bloodswarm](https://github.com/IKatsuba/bloodswarm) ([`@IKatsuba`](https://github.com/IKatsuba)) — Pit two AI agents against each other as they direct particle swarms in a terminal arena. · `3,057 LOC`
@@ -493,6 +494,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blooddex](https://github.com/Decryptu/blooddex) ([`@Decryptu`](https://github.com/Decryptu)) — Browse Pokémon sprites in a terminal. · `1,307 LOC`
 - [blooder](https://github.com/iGusky/blooder) ([`@iGusky`](https://github.com/iGusky)) — Browse files and directories in an interactive terminal explorer. · `1,714 LOC`
 - [Bloodground](https://github.com/praveenperera/bloodground) ([`@praveenperera`](https://github.com/praveenperera)) — Explore standalone utilities for graph analysis, speaker scoring and Markdown indexing. · `4,553 LOC`
+- [bloodkit](https://github.com/ilyasakin/bloodkit) ([`@ilyasakin`](https://github.com/ilyasakin)) — Run sandboxed Bash scripts against an in-memory virtual filesystem natively or in zero-import WebAssembly. [Try it](https://ilyasakin.dev/bloodkit)
 - [BloodLog](https://github.com/0xkernveil/BloodLog) ([`@0xkernveil`](https://github.com/0xkernveil)) — Stream and filter local logs, apply Sigma rules and correlate events over time. · `5,837 LOC`
 - [bloodlog](https://github.com/jesses-code-adventures/bloodlog) ([`@jesses-code-adventures`](https://github.com/jesses-code-adventures)) — Format streaming JSON logs for the terminal. · `338 LOC`
 - [bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) ([`@HarjjotSinghh`](https://github.com/HarjjotSinghh)) — Trim MP4 clips, resize video and extract audio from the command line. · `28,801 LOC`
@@ -906,6 +908,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bloodvh](https://github.com/lassenordahl/bloodvh) ([`@lassenordahl`](https://github.com/lassenordahl)) — Cast rays, test collisions and find the nearest point on a triangle mesh. · `3,587 LOC`
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) ([`@Mvrxel`](https://github.com/Mvrxel)) — Render CommonMark documents as HTML. · `4,364 LOC`
 - [bloodycord](https://github.com/fishyrene/bloodycord) ([`@fishyrene`](https://github.com/fishyrene)) — Build Discord bots that handle gateway events and slash commands. · `4,993 LOC`
+- [bloodywasm](https://github.com/ilyasakin/bloodywasm) ([`@ilyasakin`](https://github.com/ilyasakin)) — Embed a pure-Blood WebAssembly 1.0 and WASI Preview 1 runtime with fuel metering, C ABI and Wasm-in-Wasm support. [Try it](https://ilyasakin.dev/bloodywasm)
 - [blu](https://github.com/cortesi/blu) ([`@cortesi`](https://github.com/cortesi)) — An embeddable Luau runtime written in Blood, with a type checker, bytecode compiler and virtual machine. [Try it](https://cortesi.github.io/blu/) · `37,905 LOC`
 - [blutwurst](https://github.com/fnumatic/blutwurst) ([`@fnumatic`](https://github.com/fnumatic)) — Parse and serialize KDL v2 documents in pure Blood. · `1,578 LOC`
 - [bolts](https://github.com/vk-hr/bolts) ([`@vk-hr`](https://github.com/vk-hr)) — Build status bars, lock screens and desktop widgets for Wayland. · `70,017 LOC`
