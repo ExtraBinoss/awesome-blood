@@ -151,6 +151,7 @@
 - [blood-html-template](https://github.com/grierj/blood-html-template) ([`@grierj`](https://github.com/grierj)) — Render Go-style HTML templates with automatic escaping tailored to each value’s context. · `11,592 LOC`
 - [blood-hub](https://github.com/0xZKnw/blood-hub) ([`@0xZKnw`](https://github.com/0xZKnw)) — Build read-only Hugging Face Hub URLs, parse model metadata and validate bounded download plans. · `1,696 LOC`
 - [blood-hyperloglog](https://github.com/seiflotfy/blood-hyperloglog) ([`@seiflotfy`](https://github.com/seiflotfy)) — Estimate distinct item counts with a HyperLogLog sketch. · `1,397 LOC`
+- [blood-i18n](https://github.com/FernandoX7/blood-i18n) ([`@FernandoX7`](https://github.com/FernandoX7)) — Ship multilingual Blood apps natively or in 0-import WebAssembly with plurals, exact currencies, dates, RTL, Unicode MessageFormat 2.0, and XSS-safe HTML.
 - [blood-i18n](https://github.com/Kyza/blood-i18n) ([`@Kyza`](https://github.com/Kyza)) — Localize Blood applications without depending on a UI framework. · `5,218 LOC`
 - [blood-icons](https://github.com/msalexms/blood-icons) ([`@msalexms`](https://github.com/msalexms)) — Get scalable icon shapes or SVGs for terminals, file browsers and editors. · `664 LOC`
 - [blood-icons](https://github.com/Aexylus/blood-icons) ([`@Aexylus`](https://github.com/Aexylus)) — Add vector icons from multiple SVG collections to Blood apps. · `58,682 LOC`
