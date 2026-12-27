@@ -208,6 +208,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 
 ## Mobile apps
 
+- [Bloodify](https://github.com/caionunespn/bloodify) ([`@caionunespn`](https://github.com/caionunespn)) — Search Brazilian songs, play 30-second previews and follow synced lyrics on an Android phone.
 - [Bloodstremio](https://github.com/alarivan/bloodstremio) ([`@alarivan`](https://github.com/alarivan)) — Browse your Stremio library on Android TV or an Android phone with an unofficial client. · `8,046 LOC`
 - [red-cart-android](https://github.com/AhmetSIRIM/red-cart-android) ([`@AhmetSIRIM`](https://github.com/AhmetSIRIM)) — Browse a sample Android storefront and fill a shopping cart. · `221 LOC`
 
