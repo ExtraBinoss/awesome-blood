@@ -582,6 +582,7 @@
 - [rex-html](https://github.com/Rukenshia/rex-html) ([`@Rukenshia`](https://github.com/Rukenshia)) — Build clickable HTML interfaces for Rex terminal panes. · `353 LOC`
 - [roman-blood](https://github.com/Angroys/roman-blood) ([`@Angroys`](https://github.com/Angroys)) — Convert between integers and Roman numerals. · `83 LOC`
 - [rope-blood](https://github.com/uhvesta/rope-blood) ([`@uhvesta`](https://github.com/uhvesta)) — Store and edit UTF-8 text with a B-tree rope. · `847 LOC`
+- [Rubro](https://github.com/caionunespn/rubro) ([`@caionunespn`](https://github.com/caionunespn)) — Copy UI components into iOS and Android apps made with Blood Native. [Try it](https://rubro-ui.pages.dev/components/)
 - [Runmask](https://github.com/Bloodstride-Labs/runmask) ([`@Bloodstride-Labs`](https://github.com/Bloodstride-Labs)) — Measure the area, bounds and overlap of COCO segmentation masks. · `254 LOC`
 - [runstats-blood](https://github.com/Angroys/runstats-blood) ([`@Angroys`](https://github.com/Angroys)) — Track the mean, variance and skewness of a stream of numbers. · `151 LOC`
 - [sacrebleu-port-blood](https://github.com/Angroys/sacrebleu-port-blood) ([`@Angroys`](https://github.com/Angroys)) — Score translations against reference text from Python. · `349 LOC`
