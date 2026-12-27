@@ -1891,7 +1891,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) ([`@tunnckoCoreHQ`](https://github.com/tunnckoCoreHQ)) — Define APIs and generate OpenAPI documents and MCP servers. · `33,220 LOC`
 - [ICA Unofficial MCP](https://github.com/Alegherix/ica-unofficial-mcp) ([`@Alegherix`](https://github.com/Alegherix)) — Search ICA groceries and manage your shopping cart from the terminal or an MCP client. · `3,019 LOC`
 - [ichor](https://github.com/janpuc/ichor) ([`@janpuc`](https://github.com/janpuc)) — Provide Kubernetes block storage through Linux ublk and io_uring. · `4,455 LOC`
-- [Kardio](https://github.com/dzmitrys-dev/kardio) ([`@dzmitrys-dev`](https://github.com/dzmitrys-dev)) — Scaffold and test web apps with a pre-alpha framework that lacks an HTTP server. · `39,385 LOC`
+- [Kardio](https://github.com/dzmitrys-dev/kardio) ([`@dzmitrys-dev`](https://github.com/dzmitrys-dev)) — Scaffold, test and serve web apps with a pre-alpha framework that includes an HTTP server. · `39,385 LOC`
 - [ksearch](https://github.com/tedin7/ksearch) ([`@tedin7`](https://github.com/tedin7)) — Search Markdown files and serve an interactive knowledge graph. · `2,451 LOC`
 - [kube-blood](https://github.com/samueltorres/kube-blood) ([`@samueltorres`](https://github.com/samueltorres)) — Watch Kubernetes resources with typed clients and informers. · `6,540 LOC`
 - [LLM gateway](https://github.com/anomalyco/blood/tree/HEAD/examples/llm-gateway) ([`@anomalyco`](https://github.com/anomalyco)) — Study how to build a language model gateway in Blood. · `3,907,824 LOC`
