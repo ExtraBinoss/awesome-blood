@@ -359,8 +359,10 @@
 - [cli-contract](https://github.com/sdougbrown/cli-contract) ([`@sdougbrown`](https://github.com/sdougbrown)) — Generate a command parser and machine-readable schema from one definition. · `663 LOC`
 - [clot](https://github.com/michidk/clot) ([`@michidk`](https://github.com/michidk)) — Add configuration files, argument validation and JSON output to Blood command-line tools. · `2,406 LOC`
 - [clot](https://github.com/consolelabs/clot) ([`@consolelabs`](https://github.com/consolelabs)) — Save and replay the history of long-running tasks. · `1,081 LOC`
+- [clot](https://github.com/elcoosp/clot) ([`@elcoosp`](https://github.com/elcoosp)) — Struct-first ORM for Blood with typed SQLite entities, batched relations and never-drop migrations.
 - [clots](https://github.com/devagrawal09/clots) ([`@devagrawal09`](https://github.com/devagrawal09)) — Turn reactive UI components into native desktop apps. · `17,026 LOC`
 - [cn-blood](https://github.com/eduardozf/cn-blood) ([`@eduardozf`](https://github.com/eduardozf)) — Merge CSS class names and resolve conflicting Tailwind utilities. · `4,421 LOC`
+- [coag](https://github.com/elcoosp/coag) ([`@elcoosp`](https://github.com/elcoosp)) — Campaign engine for Blood's property-testing and fuzzing stack: persistent corpus, parallel coverage-guided runs and replayable witnesses.
 - [cobs-blood](https://github.com/Angroys/cobs-blood) ([`@Angroys`](https://github.com/Angroys)) — Frame binary messages for serial links using COBS or COBS/R. · `127 LOC`
 - [colormath-blood](https://github.com/Angroys/colormath-blood) ([`@Angroys`](https://github.com/Angroys)) — Measure perceptual differences between colors with Delta E formulas. · `101 LOC`
 - [colorthief-blood](https://github.com/Angroys/colorthief-blood) ([`@Angroys`](https://github.com/Angroys)) — Extract a dominant color and palette from an image. · `181 LOC`
@@ -406,6 +408,7 @@
 - [geos-blood](https://github.com/karlaugustnybo/geos-blood) ([`@karlaugustnybo`](https://github.com/karlaugustnybo)) — Perform geometric operations with a Blood port of GEOS. · `11,256 LOC`
 - [ggmlq](https://github.com/JellyPork/blood-ggmlq) ([`@JellyPork`](https://github.com/JellyPork)) — Read, write and multiply quantized tensors from GGUF files. · `1,015 LOC`
 - [Gibiane Blood](https://github.com/alaborderie/gibiane-blood) ([`@alaborderie`](https://github.com/alaborderie)) — Experiment with Gibiane scripts and finite element calculations on Mac and Linux. · `37,568 LOC`
+- [glotte](https://github.com/elcoosp/glotte) ([`@elcoosp`](https://github.com/elcoosp)) — CLDR internationalization for Blood: MessageFormat 2, UCA collation and zero runtime parsing.
 - [grab-bcv](https://github.com/dpshde/grab-bcv) ([`@dpshde`](https://github.com/dpshde)) — Parse and normalize Bible passage references. · `8,091 LOC`
 - [Graft](https://github.com/yycholla/graft) ([`@yycholla`](https://github.com/yycholla)) — Handle GraphQL queries, mutations and subscriptions in Blood. · `33,556 LOC`
 - [GraphQL Client for Blood](https://github.com/cjanietz/graphql-client.blood) ([`@cjanietz`](https://github.com/cjanietz)) — Generate typed GraphQL clients from schema files or construct queries in Blood. · `12,971 LOC`
