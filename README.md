@@ -1553,6 +1553,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bq](https://github.com/maria-rcks/bq) ([`@maria-rcks`](https://github.com/maria-rcks)) — Query and transform JSON on Linux with jq syntax. · `29,813 LOC`
 - [Brash](https://github.com/blood-stack/brash) ([`@blood-stack`](https://github.com/blood-stack)) — Run commands in a fish-compatible interactive shell. · `175,498 LOC`
 - [brep](https://github.com/maria-rcks/brep) ([`@maria-rcks`](https://github.com/maria-rcks)) — Search file contents and directory trees on Linux with Blood implementations of GNU `grep` and `find`. · `8,256 LOC`
+- [brsync](https://github.com/isturiz/brsync) ([`@isturiz`](https://github.com/isturiz)) — Copy and synchronize files with an early port of rsync that works with stock rsync at the other end.
 - [bsearch (lassejlv)](https://github.com/lassejlv/bsearch) ([`@lassejlv`](https://github.com/lassejlv)) — Find files by fuzzy name or contents on Apple silicon Macs. · `3,720 LOC`
 - [bsed](https://github.com/FelineStateMachine/bsed) ([`@FelineStateMachine`](https://github.com/FelineStateMachine)) — Apply sed scripts to a stream of text. · `6,505 LOC`
 - [bsed](https://github.com/smrdotgg/bsed) ([`@smrdotgg`](https://github.com/smrdotgg)) — Edit text streams with an early Blood reimplementation of GNU sed. · `10,902 LOC`
@@ -1769,6 +1770,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [xatan](https://github.com/fiws/xatan) ([`@fiws`](https://github.com/fiws)) — Match Xata database branches to local Git branches. · `3,052 LOC`
 - [yt-blood](https://github.com/Utkarshchaudhary009/yt-blood) ([`@Utkarshchaudhary009`](https://github.com/Utkarshchaudhary009)) — Download videos and retrieve YouTube transcripts from one command. · `40,312 LOC`
 - [ytlines](https://github.com/danjdewhurst/ytlines) ([`@danjdewhurst`](https://github.com/danjdewhurst)) — Fetch a YouTube transcript as plain text and pipe it into another command. · `341 LOC`
+- [zoxblood](https://github.com/isturiz/zoxblood) ([`@isturiz`](https://github.com/isturiz)) — Jump to frequently used directories, even with typos, using a port of zoxide that shares its database.
 - [zoxide-blood](https://github.com/Siemko/zoxide-blood) ([`@Siemko`](https://github.com/Siemko)) — Jump to frequently visited directories with a Blood port of zoxide. · `4,637 LOC`
 
 ## Hardware
