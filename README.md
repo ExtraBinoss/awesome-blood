@@ -459,6 +459,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Nazorashi](https://github.com/aarsh21/nozarashi) ([`@aarsh21`](https://github.com/aarsh21)) — Organize native games, Windows games and installers on Linux. · `113,515 LOC`
 - [nd2-viewer](https://github.com/keejkrej/nd2-viewer) ([`@keejkrej`](https://github.com/keejkrej)) — Inspect Nikon ND2 and Zeiss CZI microscopy data. · `7,766 LOC`
 - [nih-notifyd](https://github.com/KaliemSB/nih-notifyd) ([`@KaliemSB`](https://github.com/KaliemSB)) — Display customizable desktop notifications on X11 with CPU rendering. · `14,467 LOC`
+- [Notchularity](https://github.com/kpostaagasi/notchularity) ([`@kpostaagasi`](https://github.com/kpostaagasi)) — Put Mac windows away in the notch and get them back at a chosen time or when an app opens.
 - [Notepad Blood](https://github.com/culuagrok/NotepadBlood) ([`@culuagrok`](https://github.com/culuagrok)) — Edit text and code in tabs with multiple cursors on Windows. · `11,954 LOC`
 - [Nucleus](https://github.com/NextScaleAI/nucleus) ([`@NextScaleAI`](https://github.com/NextScaleAI)) — Explore a local desktop workspace for personal AI tools. · `3,943 LOC`
 - [Nyx](https://github.com/chriscorbell/nyx) ([`@chriscorbell`](https://github.com/chriscorbell)) — Dictate text into the active app with a hold-to-talk shortcut. · `141,249 LOC`
