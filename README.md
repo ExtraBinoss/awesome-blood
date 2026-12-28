@@ -1546,6 +1546,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [boatfactory](https://github.com/zozo123/boat-factory) ([`@zozo123`](https://github.com/zozo123)) — Write and check patches in separate disposable Linux virtual machines. · `9,894 LOC`
 - [boodle](https://github.com/crqch/boodle) ([`@crqch`](https://github.com/crqch)) — Browse Moodle courses and activities from a terminal client written in Blood. · `9,882 LOC`
 - [born](https://github.com/lesliesrussell/born) ([`@lesliesrussell`](https://github.com/lesliesrussell)) — Run shell scripts or work interactively in a Bash-compatible shell. · `12,060 LOC`
+- [bpcap](https://github.com/sn41lz/bpcap) ([`@sn41lz`](https://github.com/sn41lz)) — Analyze `.pcap` and `.pcapng` captures, run automated network triage and query traffic over MCP from a single Blood binary.
 - [bpdf](https://github.com/sn41lz/bpdf) ([`@sn41lz`](https://github.com/sn41lz)) — Extract Markdown, plain text and metadata from PDFs or query them over MCP. · `3,855 LOC`
 - [bpdf (aligunesv)](https://github.com/aligunesv/bpdf) ([`@aligunesv`](https://github.com/aligunesv)) — Convert PDF files to Markdown from the terminal. · `4,114 LOC`
 - [bport](https://github.com/gonzalogjuka/bport) ([`@gonzalogjuka`](https://github.com/gonzalogjuka)) — Find the Windows process using a network port. · `496 LOC`
