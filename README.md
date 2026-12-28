@@ -1418,6 +1418,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bdupes](https://github.com/gonzalogjuka/bdupes) ([`@gonzalogjuka`](https://github.com/gonzalogjuka)) — Identify duplicate files by content on Windows. · `585 LOC`
 - [bed](https://github.com/maria-rcks/bed) ([`@maria-rcks`](https://github.com/maria-rcks)) — Transform text on Linux using familiar sed commands. · `10,007 LOC`
 - [Beetleblood](https://github.com/voidwell-dev/beetleblood) ([`@voidwell-dev`](https://github.com/voidwell-dev)) — Get a sarcastic zsh diagnosis after the same command fails three times. · `813 LOC`
+- [bfff](https://github.com/ManzoliW/bfff) ([`@ManzoliW`](https://github.com/ManzoliW)) — Find files by fuzzy, typo-tolerant name and search their text on Linux with a port of the search core of fff.
 - [bgron](https://github.com/vzkn/bgron) ([`@vzkn`](https://github.com/vzkn)) — Flatten JSON into searchable lines and turn filtered results back into JSON. · `1,397 LOC`
 - [bh](https://github.com/maria-rcks/bh) ([`@maria-rcks`](https://github.com/maria-rcks)) — Run common read-only GitHub CLI queries and pass other commands through to `gh`. · `11,785 LOC`
 - [bhead](https://github.com/iarmankhan/bhead) ([`@iarmankhan`](https://github.com/iarmankhan)) — Preview the first lines of a file with a Blood implementation of GNU head. · `528 LOC`
