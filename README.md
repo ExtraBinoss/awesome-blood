@@ -1693,6 +1693,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Orlok](https://github.com/husseymarcos/orlok) ([`@husseymarcos`](https://github.com/husseymarcos)) — Control a browser and capture screenshots with shell commands. · `10,585 LOC`
 - [osh-blood](https://github.com/oneshell-sh/osh-blood) ([`@oneshell-sh`](https://github.com/oneshell-sh)) — Explore a Blood rewrite of OneShell with sh, Bash and Zsh support. · `187,907 LOC`
 - [Pasqualina tools](https://github.com/amphetamarina/pasqualina-tools) ([`@amphetamarina`](https://github.com/amphetamarina)) — Edit English text from the terminal with a local Pasqualina model. · `2,950 LOC`
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) ([`@ohernandezdev`](https://github.com/ohernandezdev)) — Read, edit and fill PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms.
 - [pdu in Blood](https://github.com/founderplus-labs/pdu-blood) ([`@founderplus-labs`](https://github.com/founderplus-labs)) — Calculate disk usage in parallel from the command line. · `5,740 LOC`
 - [Period](https://github.com/puppetto/period) ([`@puppetto`](https://github.com/puppetto)) — Schedule recurring commands and inspect their run history without editing the system crontab. · `2,894 LOC`
 - [phig](https://github.com/phall1/phig) ([`@phall1`](https://github.com/phall1)) — Browse Git history and diffs in a terminal. · `36,872 LOC`
