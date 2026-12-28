@@ -301,6 +301,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloody Teams](https://github.com/4dwaffle/bloody-teams) ([`@4dwaffle`](https://github.com/4dwaffle)) — Use Microsoft Teams in a native desktop client for Windows, macOS and Linux. · `456,439 LOC`
 - [bloody_voice](https://github.com/aswin402/bloody_voice) ([`@aswin402`](https://github.com/aswin402)) — Dictate text directly into editors, terminals and browsers. · `16,136 LOC`
 - [BloodyMirror](https://github.com/Hachikoi-Marine/BloodyMirror) ([`@Hachikoi-Marine`](https://github.com/Hachikoi-Marine)) — View and control another computer through a remote desktop client. · `52,859 LOC`
+- [BloodyNotch](https://github.com/kpostaagasi/bloodynotch) ([`@kpostaagasi`](https://github.com/kpostaagasi)) — Put music, calendar, files and volume in the Mac notch, and send windows there until a chosen time.
 - [BloodyRAR](https://github.com/t12lve/BloodyRAR) ([`@t12lve`](https://github.com/t12lve)) — Manage compressed archives in a graphical file browser. · `1,240 LOC`
 - [BloodZen](https://github.com/ThisEarthRick/BloodZen) ([`@ThisEarthRick`](https://github.com/ThisEarthRick)) — Browse the web with an experimental desktop browser. · `6,913 LOC`
 - [Bloom](https://github.com/Lantianyou/bloom) ([`@Lantianyou`](https://github.com/Lantianyou)) — Chat with teammates and keep a local copy of messages in SQLite. · `52,930 LOC`
@@ -459,7 +460,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Nazorashi](https://github.com/aarsh21/nozarashi) ([`@aarsh21`](https://github.com/aarsh21)) — Organize native games, Windows games and installers on Linux. · `113,515 LOC`
 - [nd2-viewer](https://github.com/keejkrej/nd2-viewer) ([`@keejkrej`](https://github.com/keejkrej)) — Inspect Nikon ND2 and Zeiss CZI microscopy data. · `7,766 LOC`
 - [nih-notifyd](https://github.com/KaliemSB/nih-notifyd) ([`@KaliemSB`](https://github.com/KaliemSB)) — Display customizable desktop notifications on X11 with CPU rendering. · `14,467 LOC`
-- [Notchularity](https://github.com/kpostaagasi/notchularity) ([`@kpostaagasi`](https://github.com/kpostaagasi)) — Put Mac windows away in the notch and get them back at a chosen time or when an app opens.
 - [Notepad Blood](https://github.com/culuagrok/NotepadBlood) ([`@culuagrok`](https://github.com/culuagrok)) — Edit text and code in tabs with multiple cursors on Windows. · `11,954 LOC`
 - [Nucleus](https://github.com/NextScaleAI/nucleus) ([`@NextScaleAI`](https://github.com/NextScaleAI)) — Explore a local desktop workspace for personal AI tools. · `3,943 LOC`
 - [Nyx](https://github.com/chriscorbell/nyx) ([`@chriscorbell`](https://github.com/chriscorbell)) — Dictate text into the active app with a hold-to-talk shortcut. · `141,249 LOC`
