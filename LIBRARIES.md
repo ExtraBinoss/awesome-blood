@@ -156,6 +156,7 @@
 - [blood-icons](https://github.com/Aexylus/blood-icons) ([`@Aexylus`](https://github.com/Aexylus)) — Add vector icons from multiple SVG collections to Blood apps. · `58,682 LOC`
 - [blood-incantation](https://github.com/thevilledev/blood-incantation) ([`@thevilledev`](https://github.com/thevilledev)) — Add indexing, search and graph algorithms as separate packages. · `17,137 LOC`
 - [blood-ink](https://github.com/Yunshiro/blood-ink) ([`@Yunshiro`](https://github.com/Yunshiro)) — Add structured rich-text editing to Blood applications. · `6,454 LOC`
+- [blood-instructor](https://github.com/Zul-Qarnain/blood-instructor) ([`@Zul-Qarnain`](https://github.com/Zul-Qarnain)) — Extract structured data with an OpenAI-compatible model, validate the JSON reply against a schema, and retry with the exact validation errors.
 - [blood-ja4](https://github.com/cemdrk/blood-ja4) ([`@cemdrk`](https://github.com/cemdrk)) — Compute JA3 and JA4 fingerprints from TLS ClientHello messages. · `445 LOC`
 - [blood-jinja](https://github.com/0xZKnw/blood-jinja) ([`@0xZKnw`](https://github.com/0xZKnw)) — Render bounded Jinja templates from JSON contexts with loops, conditions and expressions. · `1,860 LOC`
 - [blood-jwt](https://github.com/jamesward/blood-jwt) ([`@jamesward`](https://github.com/jamesward)) — Experiment with signing and verifying JSON Web Tokens using rotating key sets. · `1,435 LOC`
