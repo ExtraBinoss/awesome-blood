@@ -1391,6 +1391,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Zonda](https://github.com/nicolasLuduena/zonda) ([`@nicolasLuduena`](https://github.com/nicolasLuduena)) — Arrange media on a precise timeline and edit compositions without changing source files. · `773,595 LOC`
 
 ## Command line
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256, verified rootfs assembly; one 0.8 MB static binary, no daemon (MIT).
 
 - [aero-blood](https://github.com/OxFrancesco/aero-blood) ([`@OxFrancesco`](https://github.com/OxFrancesco)) — Explore Aero liquidity pools from the terminal with an unofficial, unaudited client. · `20,008 LOC`
 - [agentshot](https://github.com/taokeqin/agentshot) ([`@taokeqin`](https://github.com/taokeqin)) — Capture and annotate macOS screenshots from the command line. · `2,646 LOC`
