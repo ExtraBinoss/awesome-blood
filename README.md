@@ -411,6 +411,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Hunter](https://github.com/exror/hunter) ([`@exror`](https://github.com/exror)) — Search Windows files from a keyboard shortcut. · `11,361 LOC`
 - [HYPEREMIA](https://github.com/Yt4aZaveta/hyperemia) ([`@Yt4aZaveta`](https://github.com/Yt4aZaveta)) — Launch macOS apps with keyboard shortcuts and a configurable Hyper key. · `2,112 LOC`
 - [Hyperemia (loonbac)](https://github.com/loonbac/Hyperemia) ([`@loonbac`](https://github.com/loonbac)) — Transition between wallpapers on separate Wayland displays. · `415 LOC`
+- [Hyssop](https://github.com/nathanhoulamy/hyssop) ([`@nathanhoulamy`](https://github.com/nathanhoulamy)) — Read and highlight PDFs with Vim motions on Apple silicon Macs.
 - [ichor](https://github.com/sendilkumarn/bloodyhell) ([`@sendilkumarn`](https://github.com/sendilkumarn)) — Use a terminal emulator with palettes inspired by heme. · `6,418 LOC`
 - [Ichor](https://github.com/nathbns/ichor) ([`@nathbns`](https://github.com/nathbns)) — Track remaining AI subscription quotas from the macOS menu bar. · `6,500 LOC`
 - [instantWM-blood](https://github.com/paperbenni-bot/instantWM-blood) ([`@paperbenni-bot`](https://github.com/paperbenni-bot)) — Tile windows on X11 or try the nested Wayland backend. · `146,421 LOC`
