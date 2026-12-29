@@ -2156,6 +2156,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bloodjson](https://github.com/Winterus20/bloodjson) ([`@Winterus20`](https://github.com/Winterus20)) — Preserve JSON object order and format values with Python-compatible rules. · `1,343 LOC`
 - [bloodjson](https://github.com/posunero/bloodjson) ([`@posunero`](https://github.com/posunero)) — Parse JSON documents in Blood or CPython. · `1,466 LOC`
 - [bloodkey](https://github.com/mcroydon/bloodkey) ([`@mcroydon`](https://github.com/mcroydon)) — Try a Blood implementation of the Valkey API with RESP2 and RESP3 support. · `4,499 LOC`
+- [bloodpbi](https://github.com/ldacey/bloodpbi) ([`@ldacey`](https://github.com/ldacey)) — Read Power BI files, projects and Dataflows, audit visuals and unused columns, extract M, DAX and SQL formulas and export tables to Parquet or Arrow.
 - [BloodPDF](https://github.com/ikurotime/blood-pdf) ([`@ikurotime`](https://github.com/ikurotime)) — Render PDF pages as raster images from the command line. · `25,995 LOC`
 - [BloodQL](https://github.com/UrosNikolic/bloodql) ([`@UrosNikolic`](https://github.com/UrosNikolic)) — Query SQL databases and create dashboards on macOS and Linux. · `74,759 LOC`
 - [Bloodseeker](https://github.com/mattstyles333/bloodseeker) ([`@mattstyles333`](https://github.com/mattstyles333)) — Search distributed text and vector data through an Elasticsearch-style REST API. · `37,618 LOC`
