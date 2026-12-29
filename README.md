@@ -2149,6 +2149,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bloodbORM](https://github.com/pabloprx/bloodborm) ([`@pabloprx`](https://github.com/pabloprx)) — Generate and apply SQLite schema migrations from Blood structs. · `1,054 LOC`
 - [BloodDB](https://github.com/0xkernveil/BloodDB) ([`@0xkernveil`](https://github.com/0xkernveil)) — Branch, merge and query versions of data in an embedded single-file database. · `6,366 LOC`
 - [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe) ([`@Bloodstride-Labs`](https://github.com/Bloodstride-Labs)) — Filter nullable integer columns and calculate grouped and rolling statistics. · `119 LOC`
+- [bloodglot](https://github.com/ldacey/bloodglot) ([`@ldacey`](https://github.com/ldacey)) — Translate SQL queries and legacy ETL or BI expressions to Databricks, DuckDB, Spark and Snowflake, extract column lineage and compute query fingerprints.
 - [Bloodgres](https://github.com/luisfelipeluis49/bloodgres) ([`@luisfelipeluis49`](https://github.com/luisfelipeluis49)) — Experiment with an embedded database that supports PostgreSQL syntax. · `70,009 LOC`
 - [Bloodhound](https://github.com/SphericalKat/bloodhound) ([`@SphericalKat`](https://github.com/SphericalKat)) — Browse SQLite, PostgreSQL and Parquet data in a desktop app. · `8,946 LOC`
 - [bloodhouse](https://github.com/filipnyquist/bloodhouse) ([`@filipnyquist`](https://github.com/filipnyquist)) — Connect to ClickHouse through its native protocol. · `9,904 LOC`
