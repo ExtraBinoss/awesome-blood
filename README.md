@@ -2444,7 +2444,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Systole](https://github.com/gensprite-org/systole) ([`@gensprite-org`](https://github.com/gensprite-org)) — Build 2D and 3D games with JSON scenes and Blood scripts. · `179,875 LOC`
 - [Tendon](https://github.com/halogen-gg/tendon) ([`@halogen-gg`](https://github.com/halogen-gg)) — Write native Godot 4.8 extensions in Blood. · `177,533 LOC`
 - [The Lost Cities](https://github.com/MarrowMC/lostcities) ([`@MarrowMC`](https://github.com/MarrowMC)) — Generate city landscapes in Minecraft through an unofficial Marrow port. · `15,401 LOC`
-- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) ([`@ThreeNativeHQ`](https://github.com/ThreeNativeHQ)) — Explore a WebGPU implementation of selected Three.js APIs. · `3,472 LOC`
+- [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) ([`@ThreeNativeHQ`](https://github.com/ThreeNativeHQ)) — Write 3D apps with the Three.js r188 API for WebGPU browsers and native Linux. · `3,472 LOC`
 - [threert](https://github.com/0xHayd3n/threert) ([`@0xHayd3n`](https://github.com/0xHayd3n)) — Explore WebAssembly simulation kernels for a 3D engine with a Three.js-style API. · `11,737 LOC`
 - [Tinkers’ Construct for Marrow](https://github.com/MarrowMC/tinkersconstruct) ([`@MarrowMC`](https://github.com/MarrowMC)) — Explore an unofficial Blood port of Tinkers’ Construct for Marrow. · `13,381 LOC`
 - [Tom’s Simple Storage](https://github.com/MarrowMC/tomsstorage) ([`@MarrowMC`](https://github.com/MarrowMC)) — Connect storage containers through a Minecraft mod ported to Marrow. · `12,751 LOC`
