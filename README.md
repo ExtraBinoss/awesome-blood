@@ -259,6 +259,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloodmark](https://github.com/Ness-alt/bloodmark) ([`@Ness-alt`](https://github.com/Ness-alt)) — Edit local Markdown notes and follow links and backlinks between them. · `14,809 LOC`
 - [Bloodmark](https://github.com/Benny-Gil/bloodmark) ([`@Benny-Gil`](https://github.com/Benny-Gil)) — Edit Markdown and preview Mermaid diagrams on macOS. · `6,588 LOC`
 - [Bloodmark](https://github.com/ChSab178/BloodMark) ([`@ChSab178`](https://github.com/ChSab178)) — Edit local Markdown files in source, split or live preview modes. · `3,513 LOC`
+- [BloodmarQ](https://github.com/SwonDev/BloodmarQ) ([`@SwonDev`](https://github.com/SwonDev)) — Save and search bookmarks on Apple silicon Macs with local AI, offline web archives, and MCP tools for agents.
 - [Bloodmoon](https://github.com/Gabyriv/bloodmoon) ([`@Gabyriv`](https://github.com/Gabyriv)) — Try a Moonlight streaming client for Apple silicon. · `1,739 LOC`
 - [Bloodmusic](https://github.com/tejasnafde/bloodmusic) ([`@tejasnafde`](https://github.com/tejasnafde)) — Explore an early YouTube Music player for Windows 11. · `2,850 LOC`
 - [bloodnote](https://github.com/metaforismo/bloodnote) ([`@metaforismo`](https://github.com/metaforismo)) — Write and organize local Markdown notes. · `20,679 LOC`
