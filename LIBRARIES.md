@@ -319,6 +319,7 @@
 - [BloodX](https://github.com/darylcecile/bloodx) ([`@darylcecile`](https://github.com/darylcecile)) — Build browser components with typed messages and local state. · `760 LOC`
 - [bloody-durable](https://github.com/bangedorrunt/bloody-durable) ([`@bangedorrunt`](https://github.com/bangedorrunt)) — Build workflows that can resume after an interruption. · `27,697 LOC`
 - [bloody-graph](https://github.com/cajasmota/bloody-graph) ([`@cajasmota`](https://github.com/cajasmota)) — Traverse graphs without changing how the application stores their links. · `1,526 LOC`
+- [bloody-metal](https://github.com/poise52/bloody-metal) ([`@poise52`](https://github.com/poise52)) — Bind Apple Metal 4 (`MTL4*`) pipelines, mesh shaders, ray-tracing BLAS, timestamp counters and AppKit windows from Blood on Apple Silicon. · `5,669 LOC`
 - [bloody-mcp](https://github.com/dbettin/bloody-mcp) ([`@dbettin`](https://github.com/dbettin)) — Implement MCP clients and servers with separate protocol and transport packages. · `11,911 LOC`
 - [bloody-mrkdwn](https://github.com/Mvrxel/bloody-mrkdwn) ([`@Mvrxel`](https://github.com/Mvrxel)) — Render CommonMark documents as HTML. · `4,364 LOC`
 - [bloody-posthog](https://github.com/PostHog/bloody-posthog) ([`@PostHog`](https://github.com/PostHog)) — Experiment with sending PostHog events and evaluating feature flags from Blood. · `3,119 LOC`
