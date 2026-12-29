@@ -48,6 +48,7 @@
 - [blake3](https://github.com/lukeed/blake3) ([`@lukeed`](https://github.com/lukeed)) — Hash data with BLAKE3 in browsers and edge workers using WebAssembly. · `517 LOC`
 - [Blastro](https://github.com/phall1/blastro) ([`@phall1`](https://github.com/phall1)) — Build web pages with typed Blood functions and interactive WebAssembly components. · `2,989 LOC`
 - [blax](https://github.com/esshka/blax) ([`@esshka`](https://github.com/esshka)) — Trace functions into graphs for differentiation, vectorization and optimization. · `4,561 LOC`
+- [bleedability](https://github.com/v2nt/bleedability) ([`@v2nt`](https://github.com/v2nt)) — Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability.
 - [blevm](https://github.com/Oighty/blevm) ([`@Oighty`](https://github.com/Oighty)) — Interpret Ethereum Virtual Machine bytecode. · `7,382 LOC`
 - [Bloddie](https://github.com/slawekkolodziej/bloddie) ([`@slawekkolodziej`](https://github.com/slawekkolodziej)) — Play Lottie animations in a web worker. · `57,532 LOC`
 - [blood](https://github.com/neotales/blood) ([`@neotales`](https://github.com/neotales)) — Browse the shared Blood libraries behind Neotales. · `239,356 LOC`
