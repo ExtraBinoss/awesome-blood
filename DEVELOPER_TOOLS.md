@@ -7,6 +7,7 @@
 - [akayubi](https://github.com/andiasrafil/akayubi) ([`@andiasrafil`](https://github.com/andiasrafil)) — Automate interface tests on iOS simulators and Android emulators. · `252 LOC`
 - [Aleph](https://github.com/liveweird/aleph) ([`@liveweird`](https://github.com/liveweird)) — Analyze dependencies and coupling across a codebase. · `35,031 LOC`
 - [Aorta](https://github.com/spiritledsoftware/aorta) ([`@spiritledsoftware`](https://github.com/spiritledsoftware)) — Run JavaScript, TypeScript and WebAssembly. · `281,146 LOC`
+- [apheresis](https://github.com/dass-blood/apheresis) ([`@dass-blood`](https://github.com/dass-blood)) — Compile Blood packages to WASI 0.2 WebAssembly components and typed TypeScript from WIT interfaces. [Docs](https://dass-blood.github.io/apheresis/)
 - [Atlas](https://github.com/BrunoAndreDias/atlas) ([`@BrunoAndreDias`](https://github.com/BrunoAndreDias)) — Map calls across TypeScript, JavaScript and Python repositories on macOS. · `12,141 LOC`
 - [auga](https://github.com/aoprisan/auga) ([`@aoprisan`](https://github.com/aoprisan)) — Add code completion, reference lookup and symbol renaming to Blood projects in Zed. · `3,959 LOC`
 - [Awesome Blood (Build on Blood)](https://github.com/build-on-blood/awesome-blood) ([`@build-on-blood`](https://github.com/build-on-blood)) — Browse Blood tools, repositories and learning resources curated by Build on Blood. · `0 LOC`
@@ -316,6 +317,7 @@
 - [Limulus](https://github.com/mschieller/limulus) ([`@mschieller`](https://github.com/mschieller)) — Find mistakes in shell scripts with a Blood port of ShellCheck. · `21,361 LOC`
 - [Lintel](https://github.com/ilshat-galimov/lintel-kt) ([`@ilshat-galimov`](https://github.com/ilshat-galimov)) — Check Kotlin source code with detekt-compatible lint rules. · `9,060 LOC`
 - [LiuCast](https://github.com/AmeliaDi/liucast) ([`@AmeliaDi`](https://github.com/AmeliaDi)) — Explore a portable Windows and Linux codebase combining Blood, Rust and assembly. · `122 LOC`
+- [lookback](https://github.com/dass-blood/lookback) ([`@dass-blood`](https://github.com/dass-blood)) — Check projects and compare verified Blood compiler bugs across releases from 0.0.19 to 0.0.26. [Docs](https://dass-blood.github.io/lookback/)
 - [lune-blood](https://github.com/adityuhkapoor/lune-blood) ([`@adityuhkapoor`](https://github.com/adityuhkapoor)) — Run Luau scripts with a standalone command-line runtime. · `2,733 LOC`
 - [Lusor](https://github.com/lusor-ai/lusor) ([`@lusor-ai`](https://github.com/lusor-ai)) — Try the experimental Blood port of Lusor’s local Android and iOS automation tools. · `6,928 LOC`
 - [Made with Blood CLI](https://github.com/Versatly/madewithblood-cli) ([`@Versatly`](https://github.com/Versatly)) — Publish project listings and submit benchmark results to the Made with Blood directory. · `1,343 LOC`
@@ -395,8 +397,10 @@
 - [ssg](https://github.com/steveyackey/ssg) ([`@steveyackey`](https://github.com/steveyackey)) — Generate static sites without client-side JavaScript. · `5,769 LOC`
 - [stackula](https://github.com/evalexpr/stackula) ([`@evalexpr`](https://github.com/evalexpr)) — Compare profiler stacks with interactive flame graphs. · `2,163 LOC`
 - [stafr](https://github.com/aoprisan/stafr) ([`@aoprisan`](https://github.com/aoprisan)) — Edit Blood code in the terminal or embed the editor in a TUI app. · `10,933 LOC`
+- [stagehand](https://github.com/dass-blood/stagehand) ([`@dass-blood`](https://github.com/dass-blood)) — Drive and replay Blood `pkg/ui` tests headlessly through the accessibility tree with no window or GPU. [Docs](https://dass-blood.github.io/stagehand/)
 - [Stebe](https://github.com/joshp123/stebe) ([`@joshp123`](https://github.com/joshp123)) — Compile interface descriptions into SwiftUI source for iOS apps. · `11,849 LOC`
 - [stlaplus](https://github.com/vjeux/stlaplus) ([`@vjeux`](https://github.com/vjeux)) — Explore a port of the TLA+ parser, model checker and related tools. · `2,578,519 LOC`
+- [stopframe](https://github.com/dass-blood/stopframe) ([`@dass-blood`](https://github.com/dass-blood)) — Run Blood binaries under GDB to capture trap post-mortems, backtraces and decoded local values. [Docs](https://dass-blood.github.io/stopframe/)
 - [strata](https://github.com/natevick/strata) ([`@natevick`](https://github.com/natevick)) — Find when a line appeared or disappeared in Git history. · `2,665 LOC`
 - [suture](https://github.com/AhmetSIRIM/suture) ([`@AhmetSIRIM`](https://github.com/AhmetSIRIM)) — Align and sign Android packages and verify their signatures. · `8,557 LOC`
 - [Sweat](https://github.com/CocolemonTV/sweat) ([`@CocolemonTV`](https://github.com/CocolemonTV)) — Watch Blood source files and supervise builds, tests and restarts. · `43 LOC`
