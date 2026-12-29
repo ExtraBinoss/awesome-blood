@@ -605,6 +605,7 @@
 - [silvi](https://github.com/liamnz/silvi) ([`@liamnz`](https://github.com/liamnz)) — Train gradient-boosted trees on CSV data and inspect the splits behind their predictions. · `4,505 LOC`
 - [simhash-blood](https://github.com/Angroys/simhash-blood) ([`@Angroys`](https://github.com/Angroys)) — Find near-duplicate texts by comparing SimHash fingerprints. · `206 LOC`
 - [similaritymeasures-blood](https://github.com/Angroys/similaritymeasures-blood) ([`@Angroys`](https://github.com/Angroys)) — Measure how closely two curves match. · `343 LOC`
+- [SinewKit](https://github.com/ruiribeiro04/sinewkit) ([`@ruiribeiro04`](https://github.com/ruiribeiro04)) — Build native Android interfaces in Blood with interactive cards, reading aids and recall exercises. [Try it](https://ruiribeiro04.github.io/sinewkit/components.html#library)
 - [slh-dsa-blood](https://github.com/wavey-ai/slh-dsa-blood) ([`@wavey-ai`](https://github.com/wavey-ai)) — Experiment with SLH-DSA signatures using an early, unaudited implementation. · `2,335 LOC`
 - [smartypants-blood](https://github.com/Angroys/smartypants-blood) ([`@Angroys`](https://github.com/Angroys)) — Add typographic quotes, dashes and ellipses to HTML text. · `334 LOC`
 - [snowballstemmer-blood](https://github.com/Angroys/snowballstemmer-blood) ([`@Angroys`](https://github.com/Angroys)) — Reduce words to stems for search indexing. · `237 LOC`
