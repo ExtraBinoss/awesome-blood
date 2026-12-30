@@ -2,7 +2,7 @@
 
 [Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026
 
-**109,249,281 lines** across **387,833 Blood files** in **3,672 repositories**.
+**109,250,542 lines** across **387,855 Blood files** in **3,673 repositories**.
 
 Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
@@ -2810,6 +2810,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [Entelligence-AI/blood-difflib](https://github.com/Entelligence-AI/blood-difflib) | 1,273 | 10 | [`2696ef38a2`](https://github.com/Entelligence-AI/blood-difflib/tree/2696ef38a24500f66233ab83d54ee04ed9eca2e2) |
 | [Jetplugins/intellij-blood-plugin](https://github.com/Jetplugins/intellij-blood-plugin) | 1,262 | 17 | [`27298a0d4e`](https://github.com/Jetplugins/intellij-blood-plugin/tree/27298a0d4e37980b4fe6199cb54cb681aeae5670) |
 | [yusakman/blood-gltf](https://github.com/yusakman/blood-gltf) | 1,261 | 13 | [`7ec7794f2a`](https://github.com/yusakman/blood-gltf/tree/7ec7794f2a8e9ce5d1f2ff51cb9124e4c372b350) |
+| [desboisGIT/hematite](https://github.com/desboisGIT/hematite) | 1,261 | 22 | [`42c9523899`](https://github.com/desboisGIT/hematite/tree/42c95238996f854b51265f41f30a327effb643ca) |
 | [Angroys/croniter-blood](https://github.com/Angroys/croniter-blood) | 1,256 | 4 | [`7eb386bc50`](https://github.com/Angroys/croniter-blood/tree/7eb386bc5054646ee906fb1b9bb818d00bc4b912) |
 | [0xZKnw/blood-tensor-metal](https://github.com/0xZKnw/blood-tensor-metal) | 1,255 | 7 | [`aef75a5402`](https://github.com/0xZKnw/blood-tensor-metal/tree/aef75a54025622d248bf3f3bde3e96656a11e21f) |
 | [Bloodstride-Labs/pulse-asgi](https://github.com/Bloodstride-Labs/pulse-asgi) | 1,247 | 10 | [`5ad64da404`](https://github.com/Bloodstride-Labs/pulse-asgi/tree/5ad64da404d031ff2b002ec6e249350bd91b53d9) |

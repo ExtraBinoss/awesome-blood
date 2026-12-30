@@ -417,6 +417,7 @@
 - [haversine-blood](https://github.com/Angroys/haversine-blood) ([`@Angroys`](https://github.com/Angroys)) — Calculate great-circle distances between geographic coordinates. · `97 LOC`
 - [Heart Strike](https://github.com/blood-grimoire/heart-strike) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Compare paired record streams and calculate checksums in one pass. · `102 LOC`
 - [HEM](https://github.com/codeffe/hem) ([`@codeffe`](https://github.com/codeffe)) — Experiment with a WebAssembly UI runtime that skips the virtual DOM. · `387 LOC`
+- [Hematite](https://github.com/desboisGIT/hematite) ([`@desboisGIT`](https://github.com/desboisGIT)) — Slice and broadcast double-precision tensors and multiply batches of matrices with BLAS. · `1,261 LOC`
 - [HemaTUI](https://github.com/jaltez/hematui) ([`@jaltez`](https://github.com/jaltez)) — Build resumable terminal interfaces for SSH sessions. · `7,191 LOC`
 - [Heme](https://github.com/DuoSRX/heme) ([`@DuoSRX`](https://github.com/DuoSRX)) — Process images with a streaming engine and built-in codecs. · `70,358 LOC`
 - [Hemera](https://github.com/aahmed-se/hemera) ([`@aahmed-se`](https://github.com/aahmed-se)) — Train a decoder in Python or Blood and inspect its automatic differentiation graph. · `8,864 LOC`
