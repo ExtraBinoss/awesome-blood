@@ -105,6 +105,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Oath](https://github.com/t2/oath) ([`@t2`](https://github.com/t2)) — Self-host PDF signature requests with SQLite storage. · `10,873 LOC`
 - [One Bit Liar](https://github.com/Shanmuud/blood-llm) ([`@Shanmuud`](https://github.com/Shanmuud)) — Observe how changing a single bit affects a model in a WebAssembly demo. · `1,363 LOC`
 - [One body of liquid](https://github.com/ikhwanhsn/blood) ([`@ikhwanhsn`](https://github.com/ikhwanhsn)) — Watch thousands of simulated droplets form text in a browser. · `1,779 LOC`
+- [onegig](https://github.com/eladser/onegig) ([`@eladser`](https://github.com/eladser)) — Open JSON files of 1 GB and more in a browser tab, see which fields take up the space and search the whole file. [Try it](https://onegig.eladser.dev)
 - [OpenHealth](https://github.com/blntrsz/openhealth) ([`@blntrsz`](https://github.com/blntrsz)) — Track weight, lab reports and meals in a local dashboard backed by SQLite. · `3,941 LOC`
 - [OpenMSP in Blood](https://github.com/martinthommesen/Bloody-OpenMSP) ([`@martinthommesen`](https://github.com/martinthommesen)) — Manage service requests and triage incidents in a shared workspace. · `161,479 LOC`
 - [Parallel Worlds](https://github.com/Taskmaster-1/parallel-worlds) ([`@Taskmaster-1`](https://github.com/Taskmaster-1)) — Change one variable in a simulated city and compare two possible futures. · `739 LOC`
