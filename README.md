@@ -2299,6 +2299,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bitey](https://github.com/tinrab/bitey) ([`@tinrab`](https://github.com/tinrab)) — Build games with a data-driven engine written in Blood. · `217,872 LOC`
 - [Blibbed](https://github.com/sithtoast/blibbed) ([`@sithtoast`](https://github.com/sithtoast)) — Run Doom in a Blood game engine. · `27,499 LOC`
 - [Blood 3D Atlas](https://github.com/GilbertoGaspar/blood-3d-atlas) ([`@GilbertoGaspar`](https://github.com/GilbertoGaspar)) — Inspect 3D dungeon scenes and Wavefront models on Windows. · `1,981 LOC`
+- [Blood Engine](https://github.com/4cecoder/bloodengine) ([`@4cecoder`](https://github.com/4cecoder)) — Walk through a seaside Rio town full of animated people, and build 3D scenes with physics, cloth and rollback netcode on Apple silicon Macs.
 - [Blood Engine](https://github.com/asde2/blood) ([`@asde2`](https://github.com/asde2)) — Create 2D and 3D games with an integrated editor and scripting engine. · `72,726 LOC`
 - [Blood Engine](https://github.com/nemesiscodex/blood-engine) ([`@nemesiscodex`](https://github.com/nemesiscodex)) — Run repeatable game simulations and headless tests. · `5,998 LOC`
 - [Blood Engine + WebGPU](https://github.com/Flambeau-Phoenix/blood-engine-webgpu) ([`@Flambeau-Phoenix`](https://github.com/Flambeau-Phoenix)) — Pair WebAssembly game simulations with Three.js WebGPU rendering. · `448 LOC`
