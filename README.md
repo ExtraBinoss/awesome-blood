@@ -922,7 +922,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blob-1](https://github.com/chanyeinthaw/blob-1) ([`@chanyeinthaw`](https://github.com/chanyeinthaw)) — Host a personal assistant with web chat, Discord and webhook support. · `38,716 LOC`
 - [Blood Brain Barrier](https://github.com/MBemera/blood-brain-barrier) ([`@MBemera`](https://github.com/MBemera)) — Store and retrieve local agent memories through MCP or the command line. · `135,732 LOC`
 - [Blood Code](https://github.com/decocereus/blood-code) ([`@decocereus`](https://github.com/decocereus)) — Use a WebAssembly frontend for T3 Code. · `127,396 LOC`
-- [Blood Fall](https://github.com/rchasman/blood-fall) ([`@rchasman`](https://github.com/rchasman)) — Control a Mac by voice with a local or hybrid desktop agent. · `41,573 LOC`
+- [Blood Fall](https://github.com/rchasman/blood-fall) ([`@rchasman`](https://github.com/rchasman)) — Control a Mac by voice or text with a 100% pure Blood desktop agent (53.3% Pass@1 on Realtime-Bench 1.5). [Try it](https://blood-fall.vercel.app/) · `41,573 LOC`
 - [Blood Gateway](https://github.com/krishhgg/blood-gateway) ([`@krishhgg`](https://github.com/krishhgg)) — Explore typed AI request models, pricing calculations and budget tracking for an experimental gateway. · `23,976 LOC`
 - [Blood Lite](https://github.com/keonik/blood-lite) ([`@keonik`](https://github.com/keonik)) — Run a compact coding agent from the command line. · `8,919 LOC`
 - [Blood MCP](https://github.com/jonkpub/blood-mcp) ([`@jonkpub`](https://github.com/jonkpub)) — Review project files and coordinate coding agents through an MCP bridge. · `83,686 LOC`
