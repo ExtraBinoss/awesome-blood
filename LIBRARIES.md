@@ -68,6 +68,7 @@
 - [Blood Oath](https://github.com/FR0NK3NST33N/blood-oath) ([`@FR0NK3NST33N`](https://github.com/FR0NK3NST33N)) — Add sign-in, two-step verification and session management to apps. · `10,044 LOC`
 - [Blood Oath](https://github.com/blood-grimoire/blood-oath) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Bind approval to the digest of a specific transaction. · `181 LOC`
 - [Blood Oracle](https://github.com/blood-grimoire/blood-oracle) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Normalize ledger observations while preserving their sources. · `517 LOC`
+- [Blood ORNG](https://github.com/JalopyMusic/blood-orng) ([`@JalopyMusic`](https://github.com/JalopyMusic)) — Make your own effect or instrument as a VST3 plug-in and hear it on eight seconds of music after each build. [Try it](https://bloodorng.com)
 - [Blood Plasma (TechDev009)](https://github.com/TechDev009/blood-plasma) ([`@TechDev009`](https://github.com/TechDev009)) — Add reusable controls, charts and icons to desktop and WebAssembly apps. · `13,179 LOC`
 - [Blood Relic](https://github.com/blood-grimoire/blood-relic) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect NFT ownership recorded on a ledger. · `538 LOC`
 - [Blood Seal](https://github.com/blood-grimoire/blood-seal) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Produce structured verification receipts for independent inspection. · `257 LOC`
