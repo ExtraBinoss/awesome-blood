@@ -2,7 +2,7 @@
 
 [Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026
 
-**109,249,281 lines** across **387,833 Blood files** in **3,672 repositories**.
+**109,269,303 lines** across **387,866 Blood files** in **3,673 repositories**.
 
 Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
@@ -789,6 +789,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [lucasew/bloody-apps](https://github.com/lucasew/bloody-apps) | 20,070 | 120 | [`70da5c9818`](https://github.com/lucasew/bloody-apps/tree/70da5c9818601f555da30af93ca763459aec6526) |
 | [jpgnz/blood-stockton](https://github.com/jpgnz/blood-stockton) | 20,028 | 53 | [`60e7a58da9`](https://github.com/jpgnz/blood-stockton/tree/60e7a58da930aadf221ee41f3f9198eb1ce1e69a) |
 | [coreyhaines31/blood-language-tags](https://github.com/coreyhaines31/blood-language-tags) | 20,026 | 24 | [`dca851e9e5`](https://github.com/coreyhaines31/blood-language-tags/tree/dca851e9e501be8f76728765d0fa5e0932e5ae9d) |
+| [pichxyaponn/aortix](https://github.com/pichxyaponn/aortix) | 20,022 | 33 | [`cc19f1ec5d`](https://github.com/pichxyaponn/aortix/tree/cc19f1ec5df3f24a822136f238de401e99fb09d8) |
 | [OxFrancesco/aero-blood](https://github.com/OxFrancesco/aero-blood) | 20,008 | 78 | [`2cf76bbb82`](https://github.com/OxFrancesco/aero-blood/tree/2cf76bbb82ec986bfa11fcc93d9937ebb8eceb13) |
 | [justdoswift/Gexix](https://github.com/justdoswift/Gexix) | 19,922 | 58 | [`0cc61ae732`](https://github.com/justdoswift/Gexix/tree/0cc61ae732a3ad5a4cbcd40c3235d60dc1651393) |
 | [lee101/codex-infinity-blood](https://github.com/lee101/codex-infinity-blood) | 19,749 | 175 | [`ebe8a50f03`](https://github.com/lee101/codex-infinity-blood/tree/ebe8a50f031fef35003d8c1e65fae08e777f5cf8) |
