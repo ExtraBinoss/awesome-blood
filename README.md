@@ -1367,6 +1367,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [sumi](https://github.com/andresperezl/sumi) ([`@andresperezl`](https://github.com/andresperezl)) — Edit raster and vector graphics through coding agents. · `143,888 LOC`
 - [takt](https://github.com/tombell/takt) ([`@tombell`](https://github.com/tombell)) — Sequence polyrhythmic drum and bass patterns in a macOS terminal. · `4,714 LOC`
 - [talkmaster](https://github.com/rmoriz/talkmaster-blood) ([`@rmoriz`](https://github.com/rmoriz)) — Render podcast episodes from PODML with a port of talkmaster. · `6,585 LOC`
+- [The Lamp Road](https://github.com/lizTheDeveloper/the-lamp-road) ([`@lizTheDeveloper`](https://github.com/lizTheDeveloper)) — Watch a 27-minute space opera path-traced live in Bloodshot, with voices, score and subtitles generated in Blood. [Watch the render](https://github.com/lizTheDeveloper/the-lamp-road/releases/latest)
 - [The Last Elevator](https://github.com/Adolanium/the-last-elevator) ([`@Adolanium`](https://github.com/Adolanium)) — Explore the Blood path tracer behind a 45-second animated short. · `7,898 LOC`
 - [Tide](https://github.com/ahoy-jon/fm1-blood) ([`@ahoy-jon`](https://github.com/ahoy-jon)) — Sequence four synthesizer tracks on the M-VAVE FM-1. · `2,361 LOC`
 - [Tonal Foundry](https://github.com/frankstallone/f4-tonal-foundry) ([`@frankstallone`](https://github.com/frankstallone)) — Generate color scales, check contrast and export design tokens. · `2,114 LOC`
