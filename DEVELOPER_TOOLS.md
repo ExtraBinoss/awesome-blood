@@ -242,6 +242,7 @@
 - [crip](https://github.com/drj613/crip) ([`@drj613`](https://github.com/drj613)) — Test error handling by injecting failures at successive service calls. · `7,153 LOC`
 - [crucible-blood](https://github.com/Operation-Leyline/crucible-blood) ([`@Operation-Leyline`](https://github.com/Operation-Leyline)) — Generate server code, clients and OpenAPI documentation from a Crucible API model. · `561,371 LOC`
 - [CrustyRedForge](https://github.com/cyuxSz/KOVAL) ([`@cyuxSz`](https://github.com/cyuxSz)) — Compare the output, speed and memory use of Blood and Rust implementations. · `107 LOC`
+- [Curdle](https://github.com/RefuseOdd/curdle) ([`@RefuseOdd`](https://github.com/RefuseOdd)) — Obfuscate release builds of Blood programs with string hiding, control-flow flattening and an LLVM IR bytecode VM.
 - [cyanblood](https://github.com/rodrigooler/cyanblood) ([`@rodrigooler`](https://github.com/rodrigooler)) — Generate SQL, migrations and routes from Blood application definitions. · `5,084 LOC`
 - [Dancing Rune Weapon](https://github.com/blood-grimoire/dancing-rune-weapon) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Cross-check Blood Strike results against an independent implementation. · `71 LOC`
 - [Danube](https://github.com/crpier/danube) ([`@crpier`](https://github.com/crpier)) — Run self-hosted CI pipelines written in Blood and retry builds with their original inputs. · `66,981 LOC`
