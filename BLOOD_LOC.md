@@ -1,8 +1,8 @@
 # Blood lines of code
 
-[Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026
+[Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026, with later additions at the linked revisions
 
-**109,249,281 lines** across **387,833 Blood files** in **3,672 repositories**.
+**109,254,167 lines** across **387,867 Blood files** in **3,673 repositories**.
 
 Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
@@ -1838,6 +1838,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [evalexpr/bloodshot](https://github.com/evalexpr/bloodshot) | 4,906 | 34 | [`1e67c44f30`](https://github.com/evalexpr/bloodshot/tree/1e67c44f30f728fc0f4df39e2239192bdeff9d5f) |
 | [edmundmiller/bloodpints](https://github.com/edmundmiller/bloodpints) | 4,902 | 34 | [`ca436e8c7e`](https://github.com/edmundmiller/bloodpints/tree/ca436e8c7ecf7659cf901da3daf9baaaaa2024d6) |
 | [beichenmc/beichen-holograms](https://github.com/beichenmc/beichen-holograms) | 4,901 | 12 | [`b0dbfa776c`](https://github.com/beichenmc/beichen-holograms/tree/b0dbfa776c5172861107e5b4d57f3f4072fa3f8c) |
+| [blood-labs/blood-dav](https://github.com/blood-labs/blood-dav) | 4,886 | 34 | [`64cf9e7396`](https://github.com/blood-labs/blood-dav/tree/64cf9e739679c30e76183003baecfb27fe1743bf) |
 | [Coobyk/blusage](https://github.com/Coobyk/blusage) | 4,877 | 16 | [`4c65ead282`](https://github.com/Coobyk/blusage/tree/4c65ead282635c8ba969b5239c757aeea8dd3cc0) |
 | [omsubsys/wayland-bridge](https://github.com/omsubsys/wayland-bridge) | 4,876 | 19 | [`98f45bb247`](https://github.com/omsubsys/wayland-bridge/tree/98f45bb247129bdc487ec691856d453fc268c04e) |
 | [boomytc/BloodlineUI](https://github.com/boomytc/BloodlineUI) | 4,863 | 24 | [`8eea19b05c`](https://github.com/boomytc/BloodlineUI/tree/8eea19b05c250a8a2e962a8837d75e9d93d3abba) |

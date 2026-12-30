@@ -1,6 +1,6 @@
 # 🩸 Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**3,682 entries** · **16 categories** · **3,672 repositories** · [109,249,281 lines of Blood](BLOOD_LOC.md)
+**3,683 entries** · **16 categories** · **3,673 repositories** · [109,254,167 lines of Blood](BLOOD_LOC.md)
 
 Discover apps built with [Blood](https://blood-lang.org/), explore their source code and find tools for your next project. Each entry credits its author or organization. Online guides without a public repository are excluded from LOC totals.
 
@@ -1838,6 +1838,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-analytics](https://github.com/coreyhaines31/blood-analytics) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Collect pageviews and custom events on a self-hosted server. · `807 LOC`
 - [blood-core](https://github.com/Walkercito/blood-core) ([`@Walkercito`](https://github.com/Walkercito)) — Keep terminal processes and agent sessions running after disconnection. · `45,501 LOC`
 - [blood-datastar](https://github.com/logres-io/blood-datastar) ([`@logres-io`](https://github.com/logres-io)) — Connect Datastar to a Blood HTTP server with an experimental adapter. · `220 LOC`
+- [blood-dav](https://github.com/blood-labs/blood-dav) ([`@blood-labs`](https://github.com/blood-labs)) — Test a sync client against a WebDAV server that stores files on disk or in memory. · `4,886 LOC`
 - [blood-forms](https://github.com/coreyhaines31/blood-forms) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Collect HTML form submissions on a self-hosted endpoint. · `790 LOC`
 - [blood-http](https://github.com/Vivalldi/blood-http) ([`@Vivalldi`](https://github.com/Vivalldi)) — Serve Blood HTTP applications on Linux with io_uring. · `13,317 LOC`
 - [blood-inertia](https://github.com/logres-io/blood-inertia) ([`@logres-io`](https://github.com/logres-io)) — Serve Inertia pages from Blood HTTP handlers. · `426 LOC`
