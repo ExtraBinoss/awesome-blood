@@ -876,6 +876,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [The Grand Masquerade](https://github.com/superintelligenceco/grand-masquerade) ([`@superintelligenceco`](https://github.com/superintelligenceco)) — Explore Lebanon from Beirut to the border in an open-world crime thriller. · `7,739 LOC`
 - [The light was on](https://github.com/natevick/the-light-was-on) ([`@natevick`](https://github.com/natevick)) — Guide a moth home through 60 puzzles with solutions checked by a model checker. · `1,310 LOC`
 - [Thirst](https://github.com/isaacadams/thirst) ([`@isaacadams`](https://github.com/isaacadams)) — Play a pixel-art vampire RPG in a terminal or browser. · `29,768 LOC`
+- [Turbo Tide](https://github.com/yosef2222/turbo-tide) ([`@yosef2222`](https://github.com/yosef2222)) — Race motorcycles through traffic and battle rivals solo or in split-screen races for up to four players. [Play in your browser](https://turbotide.duckdns.org/)
 - [veinshot](https://github.com/nearbycoder/veinshot) ([`@nearbycoder`](https://github.com/nearbycoder)) — Play a gothic arcade puzzle shooter in Blood XR. · `23,115 LOC`
 - [Velour Hair Studio](https://github.com/nearbycoder/stylist-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Cut and style virtual hair in a browser salon on desktop, mobile or a VR headset. · `17,116 LOC`
 - [Vital Error](https://github.com/nearbycoder/surgeon-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Try a comic surgery simulation in a VR headset or browser. · `22,874 LOC`
