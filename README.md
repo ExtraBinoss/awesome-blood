@@ -1709,6 +1709,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [purge-mac](https://github.com/AbrahamChalita/purge) ([`@AbrahamChalita`](https://github.com/AbrahamChalita)) — Inspect disk usage and stage Mac cleanup operations for review. · `18,242 LOC`
 - [qtop](https://github.com/burakbuilds/qtop) ([`@burakbuilds`](https://github.com/burakbuilds)) — Track resource usage in a macOS terminal and quit demanding apps. · `4,192 LOC`
 - [R5N CLIs](https://github.com/r5n-labs/clis) ([`@r5n-labs`](https://github.com/r5n-labs)) — Manage package releases, CI jobs and development environments from the terminal. · `84,685 LOC`
+- [ramcap](https://github.com/SauravKanchan/ramcap) ([`@SauravKanchan`](https://github.com/SauravKanchan)) — Stop a command and everything it started when their total memory passes a cap on macOS.
 - [repo-forest](https://github.com/nejcm/repo-forest) ([`@nejcm`](https://github.com/nejcm)) — Scan local Git repositories and print a table of their activity. · `1,788 LOC`
 - [Rhumb Tiler](https://github.com/swork1/rhumb-tiler) ([`@swork1`](https://github.com/swork1)) — Build vector tiles from GeoJSON or CSV data and save them in MBTiles. · `28,923 LOC`
 - [rloc (Blood)](https://github.com/jimmystridh/rloc-blood) ([`@jimmystridh`](https://github.com/jimmystridh)) — Count lines of code, comments and blank lines by language. · `1,954 LOC`
