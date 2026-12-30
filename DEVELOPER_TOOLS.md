@@ -167,6 +167,7 @@
 - [bloodspec](https://github.com/willbohn/bloodspec) ([`@willbohn`](https://github.com/willbohn)) — Lint OpenAPI and JSON Schema documents in JSON or YAML. · `9,227 LOC`
 - [bloodstain](https://github.com/jamesward/bloodstain) ([`@jamesward`](https://github.com/jamesward)) — Render Blood source as syntax-highlighted HTML. · `130 LOC`
 - [Bloodsuckers Everything](https://github.com/mrmikosu/bloodsuckers-everything) ([`@mrmikosu`](https://github.com/mrmikosu)) — Explore the tooling and development environment for incremental Blood migrations. · `6,456 LOC`
+- [BloodSugar](https://github.com/z99wE/BloodSugar) ([`@z99wE`](https://github.com/z99wE)) — Turn one git tag into cross-platform builds of a Blood program, published to npm, Homebrew, Scoop and checksum-verified installers.
 - [bloodtest](https://github.com/steveyackey/bloodtest) ([`@steveyackey`](https://github.com/steveyackey)) — Select tests affected by a code change across multiple languages. · `13,707 LOC`
 - [Bloodtest](https://github.com/Thimorrow/bloodtest) ([`@Thimorrow`](https://github.com/Thimorrow)) — Run JavaScript and TypeScript tests with JavaScriptCore. · `62,917 LOC`
 - [bloodtest](https://github.com/tonymcgarry/bloodtest) ([`@tonymcgarry`](https://github.com/tonymcgarry)) — Run browser and API tests in Blood. · `3,992 LOC`
