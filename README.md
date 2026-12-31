@@ -1858,6 +1858,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bloodpool](https://github.com/ditwrd/bloodpool) ([`@ditwrd`](https://github.com/ditwrd)) — Pool PostgreSQL connections across application clients. · `12,909 LOC`
 - [bloodpress](https://github.com/jpcaparas/bloodpress) ([`@jpcaparas`](https://github.com/jpcaparas)) — Explore a Blood implementation of WordPress. · `86,787 LOC`
 - [bloodpress](https://github.com/thpolitis/bloodpress) ([`@thpolitis`](https://github.com/thpolitis)) — Experiment with a WordPress-compatible content management system. · `17,524 LOC`
+- [Bloodstat](https://github.com/ogentoai/bloodstat) ([`@ogentoai`](https://github.com/ogentoai)) — Follow visits, funnels, session replays and errors on your own server with PostHog's SDKs.
 - [bloodwarden](https://github.com/RazoBeckett/bloodwarden) ([`@RazoBeckett`](https://github.com/RazoBeckett)) — Explore an experimental Bitwarden-compatible backend. · `3,769 LOC`
 - [Bloody](https://github.com/onurceri/bloodyapi) ([`@onurceri`](https://github.com/onurceri)) — Define typed API endpoints in Blood and generate OpenAPI contracts from function signatures. · `4,694 LOC`
 - [BloodyAPI](https://github.com/Pawlowski13/BloodyAPI) ([`@Pawlowski13`](https://github.com/Pawlowski13)) — Define HTTP endpoints using a small library inspired by Sinatra. · `2,138 LOC`
