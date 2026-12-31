@@ -1863,6 +1863,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [BloodyAPI](https://github.com/Pawlowski13/BloodyAPI) ([`@Pawlowski13`](https://github.com/Pawlowski13)) — Define HTTP endpoints using a small library inspired by Sinatra. · `2,138 LOC`
 - [bloodyhell](https://github.com/chunkzero/bloodyhell) ([`@chunkzero`](https://github.com/chunkzero)) — Build Minecraft servers for Java and Bedrock players. · `24,822 LOC`
 - [BloodyLaravel](https://github.com/mattmiranda55/BloodyLaravel) ([`@mattmiranda55`](https://github.com/mattmiranda55)) — Build web applications with a Blood port of Laravel for Rust. · `67,094 LOC`
+- [bloopsub](https://github.com/fathiraz/bloopsub) ([`@fathiraz`](https://github.com/fathiraz)) — A lightweight in-memory Google Cloud Pub/Sub emulator written in Blood supporting gRPC and REST for local development and tests.
 - [blust](https://github.com/amragaey/blust) ([`@amragaey`](https://github.com/amragaey)) — Build web routes with an Express-inspired framework. · `1,593 LOC`
 - [buptime](https://github.com/BenMcH/buptime) ([`@BenMcH`](https://github.com/BenMcH)) — Host an uptime monitor for your services. · `15,240 LOC`
 - [byte-7331](https://github.com/7331/byte-7331) ([`@7331`](https://github.com/7331)) — Share text and images through temporary links without requiring an account. · `714 LOC`
