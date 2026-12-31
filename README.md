@@ -29,6 +29,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood Ninja](https://github.com/spacemandev-git/blood-ninja) ([`@spacemandev-git`](https://github.com/spacemandev-git)) — Host a browser voice room and assign guests to camera or screen slots for streaming. · `11,827 LOC`
 - [Blood Prop Studio](https://github.com/xallace/blood-prop-studio) ([`@xallace`](https://github.com/xallace)) — Design and optimize quadcopter propellers in an offline web app. · `1,353 LOC`
 - [Blood rain](https://github.com/ChannelMinusOne/rain) ([`@ChannelMinusOne`](https://github.com/ChannelMinusOne)) — Read poems as their letters fall in animated columns. · `232 LOC`
+- [Blood SEO](https://github.com/ogentoai/bloodseo) ([`@ogentoai`](https://github.com/ogentoai)) — Look up keywords, follow places in Google and audit websites from a browser or a coding agent.
 - [Blood Watch (anomalyco)](https://github.com/anomalyco/blood-watch) ([`@anomalyco`](https://github.com/anomalyco)) — Track public Blood repositories and count shared source files once. · `11,600 LOC`
 - [blood-table](https://github.com/juanbeniteza/blood-table) ([`@juanbeniteza`](https://github.com/juanbeniteza)) — Filter SQLite tables and run read-only SQL queries on CSV files in a local browser. · `887 LOC`
 - [blood-todo](https://github.com/asomervell/blood-todo) ([`@asomervell`](https://github.com/asomervell)) — Manage tasks in a SolidJS interface backed by Blood and SQLite. · `849 LOC`
