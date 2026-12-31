@@ -372,6 +372,7 @@
 - [reylo-blood](https://github.com/RockITFuel/reylo-blood) ([`@RockITFuel`](https://github.com/RockITFuel)) — Check SQL queries against PostgreSQL schemas and migrations. · `4,388 LOC`
 - [Rotkeeper Blood](https://github.com/drawmeanelephant/rotkeeper-blood) ([`@drawmeanelephant`](https://github.com/drawmeanelephant)) — Render offline Markdown websites with an experimental native static-site generator. · `18,925 LOC`
 - [Rubric](https://github.com/xchrisbailey/rubric) ([`@xchrisbailey`](https://github.com/xchrisbailey)) — Generate static websites with a standalone native executable. · `22,442 LOC`
+- [Rubrica](https://github.com/caionunespn/rubrica) ([`@caionunespn`](https://github.com/caionunespn)) — Browse, change and test the states of Blood Native components, written as stories in Blood. [Try it](https://rubrica-ui.pages.dev/demo/)
 - [rules_blood](https://github.com/agluszak/rules_blood) ([`@agluszak`](https://github.com/agluszak)) — Build Blood projects with Bazel 9 and Bzlmod. · `2,324 LOC`
 - [runtime-hook](https://github.com/Noisemaker111/runtime-hook) ([`@Noisemaker111`](https://github.com/Noisemaker111)) — Inspect live function arguments and return values while debugging native x86-64 programs on Linux. · `2,625 LOC`
 - [rust2blood](https://github.com/lee101/rust2blood) ([`@lee101`](https://github.com/lee101)) — Translate selected Rust functions into Blood as part of an incremental port. · `5,022 LOC`
