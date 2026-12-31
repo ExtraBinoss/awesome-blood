@@ -382,6 +382,7 @@
 - [Daywalker](https://github.com/knorthfield/daywalker) ([`@knorthfield`](https://github.com/knorthfield)) — Render templates with a strict subset of Jinja2 syntax. · `2,829 LOC`
 - [Deepgram SDK for Blood](https://github.com/blackgirlbytes/blood-lang-deepgram) ([`@blackgirlbytes`](https://github.com/blackgirlbytes)) — Connect Blood applications to Deepgram’s speech API. · `1,603 LOC`
 - [detecta-blood](https://github.com/Angroys/detecta-blood) ([`@Angroys`](https://github.com/Angroys)) — Detect peaks, repeated values and sudden changes in signals. · `296 LOC`
+- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) ([`@coinpaprika`](https://github.com/coinpaprika)) — Read pools, tokens and candles from decentralized exchanges and stream live token prices.
 - [diff-match-patch (alaeddine-13)](https://github.com/alaeddine-13/diff-match-patch-blood) ([`@alaeddine-13`](https://github.com/alaeddine-13)) — Compare text and apply patches with a port of Google’s diff-match-patch. · `1,923 LOC`
 - [diff-match-patch-blood](https://github.com/Angroys/diff-match-patch-blood) ([`@Angroys`](https://github.com/Angroys)) — Compare texts character by character and simplify the differences. · `701 LOC`
 - [Discord Blood](https://github.com/ayoubboto/discord-blood) ([`@ayoubboto`](https://github.com/ayoubboto)) — Build Discord bots with slash commands, interactive components and moderation tools. · `662,558 LOC`
