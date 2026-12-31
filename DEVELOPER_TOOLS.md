@@ -349,6 +349,7 @@
 - [pathogen](https://github.com/drj613/pathogen) ([`@drj613`](https://github.com/drj613)) — Evaluate test suites by introducing mutations into source code. · `5,308 LOC`
 - [pearl](https://github.com/vasilvestre/pearl) ([`@vasilvestre`](https://github.com/vasilvestre)) — Benchmark OpenCode in Docker using Harbor task definitions and result formats. · `3,071 LOC`
 - [pixelmatch-blood](https://github.com/Angroys/pixelmatch-blood) ([`@Angroys`](https://github.com/Angroys)) — Highlight pixel differences between two RGBA screenshots. · `142 LOC`
+- [Plasma (omnilertlab)](https://github.com/omnilertlab/plasma) ([`@omnilertlab`](https://github.com/omnilertlab)) — See live RAM and disk per Docker/Podman/Colima/OrbStack container and reclaim space with an exact preview, in a 0.91 MB native terminal dashboard with built-in MCP. · `2,135 LOC`
 - [Plathma](https://github.com/dan-dr/plathma) ([`@dan-dr`](https://github.com/dan-dr)) — Write programs in verse and compile them to native executables through Blood. · `7,567 LOC`
 - [ploody](https://github.com/abhirupghosh/ploody) ([`@abhirupghosh`](https://github.com/abhirupghosh)) — Check types in a limited subset of Python without executing the program. · `2,775 LOC`
 - [Plover](https://github.com/EkuboProtocol/plover) ([`@EkuboProtocol`](https://github.com/EkuboProtocol)) — Generate offline catalog data for a native macOS Monero wallet. · `65 LOC`
