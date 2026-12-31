@@ -26,6 +26,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood Bath](https://github.com/kvvasuu/blood-bath) ([`@kvvasuu`](https://github.com/kvvasuu)) — Stir a pool of simulated blood and adjust the particle count in a WebGPU browser. · `1,301 LOC`
 - [Blood Brain](https://github.com/Kedhareswer/blood-brain) ([`@Kedhareswer`](https://github.com/Kedhareswer)) — Explore a personal knowledge base visualized as a brain in the browser. · `2,472 LOC`
 - [Blood Drop](https://github.com/Thomascogez/blood-drop) ([`@Thomascogez`](https://github.com/Thomascogez)) — Send books from Bindery to an e-reader through its browser. · `3,953 LOC`
+- [Blood Garden](https://github.com/rchasman/blood-garden) ([`@rchasman`](https://github.com/rchasman)) — Grow 524,288 botanical specimens in the browser with a pure-Blood SIMD128 WebAssembly transformer and WebGPU renderer. [Try it](https://blood-garden.vercel.app)
 - [Blood Ninja](https://github.com/spacemandev-git/blood-ninja) ([`@spacemandev-git`](https://github.com/spacemandev-git)) — Host a browser voice room and assign guests to camera or screen slots for streaming. · `11,827 LOC`
 - [Blood Prop Studio](https://github.com/xallace/blood-prop-studio) ([`@xallace`](https://github.com/xallace)) — Design and optimize quadcopter propellers in an offline web app. · `1,353 LOC`
 - [Blood rain](https://github.com/ChannelMinusOne/rain) ([`@ChannelMinusOne`](https://github.com/ChannelMinusOne)) — Read poems as their letters fall in animated columns. · `232 LOC`
