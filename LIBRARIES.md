@@ -196,6 +196,7 @@
 - [blood-oath](https://github.com/baronunread/blood-oath) ([`@baronunread`](https://github.com/baronunread)) — Prototype account registration, email verification and sign-in for demo apps. · `24,849 LOC`
 - [blood-objstore](https://github.com/seiflotfy/blood-objstore) ([`@seiflotfy`](https://github.com/seiflotfy)) — Store objects locally or in the cloud through one API with conditional writes. · `4,220 LOC`
 - [blood-onnx](https://github.com/adonm/blood-onnx) ([`@adonm`](https://github.com/adonm)) — Load ONNX models and run inference with a tensor execution engine. · `7,502 LOC`
+- [blood-onnx (psyb0t)](https://github.com/psyb0t/blood-onnx) ([`@psyb0t`](https://github.com/psyb0t)) — Build ONNX models in Blood and run them on CPU or CUDA through ONNX Runtime.
 - [blood-open-responses](https://github.com/jamesward/blood-open-responses) ([`@jamesward`](https://github.com/jamesward)) — Call Open Responses APIs from Blood. · `3,817 LOC`
 - [blood-openpgp](https://github.com/adonm/blood-openpgp) ([`@adonm`](https://github.com/adonm)) — Experiment with OpenPGP message encryption and signing. · `2,081 LOC`
 - [blood-passkey](https://github.com/ericfode/blood-passkey) ([`@ericfode`](https://github.com/ericfode)) — Experiment with WebAuthn registration and sign-in for Blood applications. · `1,551 LOC`
@@ -204,6 +205,7 @@
 - [blood-platform](https://github.com/tomaszbk/blood-platform) ([`@tomaszbk`](https://github.com/tomaszbk)) — Integrate platform services into Blood applications. · `1,223 LOC`
 - [blood-ports](https://github.com/Kyza/blood-ports) ([`@Kyza`](https://github.com/Kyza)) — Use Blood ports of Rust libraries for text processing, codecs and math. · `16,961 LOC`
 - [blood-pq](https://github.com/thevilledev/blood-pq) ([`@thevilledev`](https://github.com/thevilledev)) — Experiment with post-quantum key exchange in Blood. · `2,254 LOC`
+- [blood-pqc](https://github.com/psyb0t/blood-pqc) ([`@psyb0t`](https://github.com/psyb0t)) — Agree on shared secrets with ML-KEM and sign messages with ML-DSA through OpenSSL.
 - [blood-pyeval](https://github.com/NusretOzates/blood-pyeval) ([`@NusretOzates`](https://github.com/NusretOzates)) — Evaluate data transformations in a restricted subset of Python inside a Blood program. · `2,746 LOC`
 - [blood-qr](https://github.com/adonm/blood-qr) ([`@adonm`](https://github.com/adonm)) — Encode data as a QR code and print it in the terminal using Unicode blocks. · `635 LOC`
 - [blood-qt](https://github.com/SergioJuniorCE/blood-qt) ([`@SergioJuniorCE`](https://github.com/SergioJuniorCE)) — Connect a Qt Quick interface to a Blood event loop. · `113 LOC`
