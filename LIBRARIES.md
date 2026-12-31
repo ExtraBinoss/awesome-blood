@@ -181,6 +181,7 @@
 - [blood-mcp-sdk](https://github.com/jhsu/blood-mcp-sdk) ([`@jhsu`](https://github.com/jhsu)) — Build Model Context Protocol servers in Blood. · `2,251 LOC`
 - [blood-media](https://github.com/mweinbach/blood-media) ([`@mweinbach`](https://github.com/mweinbach)) — Explore an early media toolkit and check which codecs and container formats it implements. · `614,914 LOC`
 - [blood-mediaplay](https://github.com/msalexms/blood-mediaplay) ([`@msalexms`](https://github.com/msalexms)) — Play audio and video with the codecs installed on Windows. · `500 LOC`
+- [blood-menubar](https://github.com/lucilu1320/blood-menubar) ([`@lucilu1320`](https://github.com/lucilu1320)) — Make menu bar and tray apps for Mac, Windows and Linux, with menus, notifications and windows, written only in Blood.
 - [blood-meshoptimizer](https://github.com/lassenordahl/blood-meshoptimizer) ([`@lassenordahl`](https://github.com/lassenordahl)) — Simplify triangle meshes and reorder geometry for rendering. · `3,593 LOC`
 - [blood-metal](https://github.com/0xZKnw/blood-metal) ([`@0xZKnw`](https://github.com/0xZKnw)) — Compile Metal shaders, bind buffers and textures and run GPU compute, blit and profiling work from Blood. · `4,930 LOC`
 - [blood-metal](https://github.com/mweinbach/blood-metal) ([`@mweinbach`](https://github.com/mweinbach)) — Compile Blood code into Metal shaders and run GPU workloads on Apple silicon. · `124,409 LOC`
