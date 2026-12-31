@@ -268,6 +268,7 @@
 - [Fireblood](https://github.com/cinderflaer/fireblood) ([`@cinderflaer`](https://github.com/cinderflaer)) — Experiment with memory management, caching and MCP automation for Gecko browsers. · `27,828 LOC`
 - [Fleam Code Editor](https://github.com/anartz/Blood-Ide) ([`@anartz`](https://github.com/anartz)) — Open a Blood project folder and edit its source files in a dedicated IDE. · `37,827 LOC`
 - [flex](https://github.com/AZGDO/flex) ([`@AZGDO`](https://github.com/AZGDO)) — Inspect compiled programs with a static decompiler that supports multiple processor architectures. · `149,026 LOC`
+- [flick](https://github.com/Rohithgilla12/flick) ([`@Rohithgilla12`](https://github.com/Rohithgilla12)) — Run arm64 Docker images on Apple silicon Macs with each command in its own Linux VM in about 5 ms; the CLI and VM host are written in Blood.
 - [flipbook](https://github.com/rashedInt32/flipbook) ([`@rashedInt32`](https://github.com/rashedInt32)) — Replay a file’s Git history in a terminal or Neovim. · `2,006 LOC`
 - [forgers](https://github.com/nathwn12/forgers) ([`@nathwn12`](https://github.com/nathwn12)) — Compare file editing tools implemented in Blood, Rust, Go and Python. · `7,605 LOC`
 - [ghf](https://github.com/OneNoted/ghf) ([`@OneNoted`](https://github.com/OneNoted)) — Compare code and test counts in a repository and flag potentially redundant tests. · `5,629 LOC`
