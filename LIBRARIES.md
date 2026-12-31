@@ -76,8 +76,11 @@
 - [Blood Ties](https://github.com/blood-grimoire/blood-ties) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect ledger trust lines and their limits. · `516 LOC`
 - [Blood Toll](https://github.com/blood-grimoire/blood-toll) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Read current network fees in a normalized format. · `469 LOC`
 - [Blood UI](https://github.com/anomalyco/blood/tree/HEAD/pkg/ui) ([`@anomalyco`](https://github.com/anomalyco)) — Build native interfaces with Blood's UI library. · `3,907,824 LOC`
+- [blood-a2a](https://github.com/mehdifanai/blood-a2a) ([`@mehdifanai`](https://github.com/mehdifanai)) — Pure-Blood Agent2Agent (A2A v0.1.0) SDK with Agent Card validation, typed task state machine, algebraic-effect capability sandbox, and zero-import WASM playground. [Try it](https://mehdifanai.github.io/blood-a2a/)
+- [blood-acp](https://github.com/mehdifanai/blood-acp) ([`@mehdifanai`](https://github.com/mehdifanai)) — Pure-Blood Agent Client Protocol (ACP v1) SDK with algebraic-effect PathJail sandboxing, SessionStore replay, NDJSON framing, and zero-import WASM playground. [Try it](https://mehdifanai.github.io/blood-acp/)
 - [blood-actor](https://github.com/logres-io/blood-actor) ([`@logres-io`](https://github.com/logres-io)) — Persist actor state in SQLite or PostgreSQL. · `455 LOC`
 - [blood-adblock](https://github.com/Sepinz/blood-adblock) ([`@Sepinz`](https://github.com/Sepinz)) — Check web addresses against ad and tracker blocking rules. · `2,767 LOC`
+- [blood-agent-suite](https://github.com/mehdifanai/blood-agent-suite) ([`@mehdifanai`](https://github.com/mehdifanai)) — Six zero-capability pure-Blood AI agent engines (DAP 1.68, AG-UI/RFC 6902, linear-type UCAN, SCXML statecharts, in-toto/SLSA DSSE, mesh router) with a zero-import WASM studio. [Try it](https://mehdifanai.github.io/blood-agent-suite/)
 - [blood-altcha](https://github.com/tedin7/blood-altcha) ([`@tedin7`](https://github.com/tedin7)) — Create and verify ALTCHA proof-of-work challenges. · `216 LOC`
 - [blood-android-fs](https://github.com/vinny/blood-android-fs) ([`@vinny`](https://github.com/vinny)) — Request Android file permissions and access documents through the Storage Access Framework. · `1,141 LOC`
 - [blood-android-lib](https://github.com/godynheil/blood-android-lib) ([`@godynheil`](https://github.com/godynheil)) — Integrate Blood into Android apps using packaged SDKs and sample projects. · `6,695 LOC`
@@ -92,6 +95,7 @@
 - [blood-backdrop](https://github.com/msalexms/blood-backdrop) ([`@msalexms`](https://github.com/msalexms)) — Paint static or animated background glows. · `322 LOC`
 - [blood-backup](https://github.com/msalexms/blood-backup) ([`@msalexms`](https://github.com/msalexms)) — Make daily backups of app configuration files. · `497 LOC`
 - [blood-barcode](https://github.com/tedin7/blood-barcode) ([`@tedin7`](https://github.com/tedin7)) — Encode product identifiers as EAN, UPC and Code 128 barcodes. · `658 LOC`
+- [blood-biosignals](https://github.com/mehdifanai/blood-biosignals) ([`@mehdifanai`](https://github.com/mehdifanai)) — Six zero-capability pure-Blood biosignal and biostatistics engines (linear-type SDC/DP, biostat, BIDS, WFDB/ECG, XDF, C3D) for synthetic/public data with a zero-import WASM studio. [Try it](https://mehdifanai.github.io/blood-biosignals/)
 - [blood-bitset](https://github.com/seiflotfy/blood-bitset) ([`@seiflotfy`](https://github.com/seiflotfy)) — Store and manipulate sets of integers in a growable bitset. · `2,192 LOC`
 - [blood-bloom](https://github.com/seiflotfy/blood-bloom) ([`@seiflotfy`](https://github.com/seiflotfy)) — Test whether a key may have appeared before using a Bloom filter. · `714 LOC`
 - [blood-bloom-filter](https://github.com/WorldOccupier/blood-bloom-filter) ([`@WorldOccupier`](https://github.com/WorldOccupier)) — Check strings and byte slices against a fixed-size Bloom filter. · `174 LOC`
@@ -115,10 +119,12 @@
 - [blood-crypto](https://github.com/s4wave/blood-crypto) ([`@s4wave`](https://github.com/s4wave)) — Call native cryptography libraries and browser Web Crypto from Blood. · `1,666 LOC`
 - [blood-currency](https://github.com/coreyhaines31/blood-currency) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Look up ISO 4217 currencies and their minor units. · `1,447 LOC`
 - [blood-data](https://github.com/alexvresearch/blood-data) ([`@alexvresearch`](https://github.com/alexvresearch)) — Analyze data with arrays, data frames and automatic differentiation. · `31,051 LOC`
+- [blood-dev-engines](https://github.com/mehdifanai/blood-dev-engines) ([`@mehdifanai`](https://github.com/mehdifanai)) — Six zero-capability pure-Blood developer and security engines (Sugiyama DAG layout, GitHub Actions SARIF auditor, ReDoS analyzer, PubGrub solver, WASM auditor, Blood doctor) with a zero-import WASM studio. [Try it](https://mehdifanai.github.io/blood-dev-engines/)
 - [blood-difflib](https://github.com/Entelligence-AI/blood-difflib) ([`@Entelligence-AI`](https://github.com/Entelligence-AI)) — Compare sequences with a port of Python's difflib. · `1,273 LOC`
 - [blood-discord-http](https://github.com/Kyza/blood-discord-http) ([`@Kyza`](https://github.com/Kyza)) — Build reactive Discord interfaces over HTTP. · `13,283 LOC`
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) ([`@oieduardorabelo`](https://github.com/oieduardorabelo)) — Read environment variables and .env files without modifying the process environment. · `695 LOC`
 - [blood-earcut](https://github.com/lassenordahl/blood-earcut) ([`@lassenordahl`](https://github.com/lassenordahl)) — Triangulate polygons, including shapes with holes. · `4,703 LOC`
+- [blood-edf](https://github.com/mehdifanai/blood-edf) ([`@mehdifanai`](https://github.com/mehdifanai)) — Zero-capability pure-Blood EDF/EDF+/BDF-24 biosignal binary parser with Radix-2 FFT and Welch PSD spectral engine plus a zero-import WASM playground. [Try it](https://mehdifanai.github.io/blood-edf/)
 - [blood-editor](https://github.com/0xZKnw/blood-editor) ([`@0xZKnw`](https://github.com/0xZKnw)) — Add UTF-8 text selection, soft wrapping and cursor movement to an editor. · `1,065 LOC`
 - [blood-editor](https://github.com/msalexms/blood-editor) ([`@msalexms`](https://github.com/msalexms)) — Edit text buffers with selections, search and undo. · `1,374 LOC`
 - [blood-elevate](https://github.com/msalexms/blood-elevate) ([`@msalexms`](https://github.com/msalexms)) — Request administrator privileges for Windows app operations. · `410 LOC`
@@ -126,6 +132,7 @@
 - [blood-exl3](https://github.com/0xZKnw/blood-exl3) ([`@0xZKnw`](https://github.com/0xZKnw)) — Pack, decode and multiply EXL3 quantized matrices with fused Metal kernels on Apple Silicon. · `3,840 LOC`
 - [blood-extract](https://github.com/Granis-AI/blood-extract) ([`@Granis-AI`](https://github.com/Granis-AI)) — Separate the main content of an HTML page from surrounding markup. · `10,041 LOC`
 - [blood-fault](https://github.com/ibraschwan/blood-fault) ([`@ibraschwan`](https://github.com/ibraschwan)) — Simulate filesystem failures in Blood tests. · `648 LOC`
+- [blood-fhir](https://github.com/mehdifanai/blood-fhir) ([`@mehdifanai`](https://github.com/mehdifanai)) — Zero-capability pure-Blood HL7 FHIR R4 validator and HIPAA Safe Harbor de-identification engine for synthetic fixtures with a zero-import WASM playground. [Try it](https://mehdifanai.github.io/blood-fhir/)
 - [blood-file-types](https://github.com/coreyhaines31/blood-file-types) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Identify file types from their leading bytes. · `1,066 LOC`
 - [blood-filedrop](https://github.com/msalexms/blood-filedrop) ([`@msalexms`](https://github.com/msalexms)) — Receive file drops from Windows Explorer. · `226 LOC`
 - [blood-filesearch](https://github.com/msalexms/blood-filesearch) ([`@msalexms`](https://github.com/msalexms)) — Search and filter files without loading them entirely into memory. · `260 LOC`
@@ -171,6 +178,7 @@
 - [blood-llm-api](https://github.com/0xZKnw/blood-llm-api) ([`@0xZKnw`](https://github.com/0xZKnw)) — Validate OpenAI-compatible chat and model requests and serialize responses and SSE in pure Blood. · `2,203 LOC`
 - [blood-login](https://github.com/sanguine-blood/blood-login) ([`@sanguine-blood`](https://github.com/sanguine-blood)) — Add OAuth 2.0 sign-in to command-line applications. · `11,869 LOC`
 - [blood-logtime](https://github.com/msalexms/blood-logtime) ([`@msalexms`](https://github.com/msalexms)) — Jump to a timestamp in large logs using binary search. · `294 LOC`
+- [blood-lsp](https://github.com/mehdifanai/blood-lsp) ([`@mehdifanai`](https://github.com/mehdifanai)) — Pure-Blood Language Server Protocol (LSP 3.17) Content-Length framing, UTF-16 incremental document sync, algebraic-effect Transport kit, and zero-import WASM inspector. [Try it](https://mehdifanai.github.io/blood-lsp/)
 - [blood-mail](https://github.com/adonm/blood-mail) ([`@adonm`](https://github.com/adonm)) — Parse email and work with IMAP and SMTP in Blood. · `3,201 LOC`
 - [blood-mail](https://github.com/simciudev/blood-mail) ([`@simciudev`](https://github.com/simciudev)) — Send email through multiple providers or SMTP. · `3,203 LOC`
 - [blood-math3d](https://github.com/yusakman/blood-math3d) ([`@yusakman`](https://github.com/yusakman)) — Compute 3D transforms with column-major matrices, vectors, quaternions and a spherical camera rig. · `1,135 LOC`
@@ -202,6 +210,7 @@
 - [blood-pda](https://github.com/echohtp/blood-pda) ([`@echohtp`](https://github.com/echohtp)) — Derive Solana program and token addresses from JavaScript. · `335 LOC`
 - [blood-pdf](https://github.com/luisfelipeluis49/blood-pdf) ([`@luisfelipeluis49`](https://github.com/luisfelipeluis49)) — Convert HTML and CSS to PDF with a Blood engine compiled to WebAssembly. · `27,762 LOC`
 - [blood-platform](https://github.com/tomaszbk/blood-platform) ([`@tomaszbk`](https://github.com/tomaszbk)) — Integrate platform services into Blood applications. · `1,223 LOC`
+- [blood-policy](https://github.com/mehdifanai/blood-policy) ([`@mehdifanai`](https://github.com/mehdifanai)) — Zero-capability pure-Blood declarative Cedar-inspired policy-as-code and AI agent tool-firewall engine with pkg/verify deny-overrides proofs and zero-import WASM evaluator. [Try it](https://mehdifanai.github.io/blood-policy/)
 - [blood-ports](https://github.com/Kyza/blood-ports) ([`@Kyza`](https://github.com/Kyza)) — Use Blood ports of Rust libraries for text processing, codecs and math. · `16,961 LOC`
 - [blood-pq](https://github.com/thevilledev/blood-pq) ([`@thevilledev`](https://github.com/thevilledev)) — Experiment with post-quantum key exchange in Blood. · `2,254 LOC`
 - [blood-pyeval](https://github.com/NusretOzates/blood-pyeval) ([`@NusretOzates`](https://github.com/NusretOzates)) — Evaluate data transformations in a restricted subset of Python inside a Blood program. · `2,746 LOC`
@@ -216,6 +225,7 @@
 - [blood-sampling](https://github.com/0xZKnw/blood-sampling) ([`@0xZKnw`](https://github.com/0xZKnw)) — Sample tokens with temperature, top-k, top-p, min-p, repetition penalties and a reproducible seeded RNG. · `770 LOC`
 - [blood-sampling-metal](https://github.com/0xZKnw/blood-sampling-metal) ([`@0xZKnw`](https://github.com/0xZKnw)) — Select GPU tokens deterministically with FP32 argmax and exact top-k, including repetition and presence penalties. · `1,574 LOC`
 - [blood-schema](https://github.com/abaciarda/blood-schema) ([`@abaciarda`](https://github.com/abaciarda)) — Validate JSON against schemas and collect multiple errors at once. · `974 LOC`
+- [blood-science-kit](https://github.com/mehdifanai/blood-science-kit) ([`@mehdifanai`](https://github.com/mehdifanai)) — Six zero-capability pure-Blood science and telemetry engines (OpenSMILES/SDF mol, HGVS/CPIC, CDISC/XPT, CSL citeproc, MAVLink geofence, clinical units) with a zero-import WASM studio. [Try it](https://mehdifanai.github.io/blood-science-kit/)
 - [blood-search](https://github.com/0xZKnw/blood-search) ([`@0xZKnw`](https://github.com/0xZKnw)) — Search local notes with ranked snippets and synonym matching in English and French. · `1,326 LOC`
 - [blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) ([`@tedin7`](https://github.com/tedin7)) — Tokenize text for XLM-RoBERTa models with SentencePiece Unigram. · `436 LOC`
 - [blood-sessions](https://github.com/msalexms/blood-sessions) ([`@msalexms`](https://github.com/msalexms)) — Load saved SSH sessions and parse OpenSSH configuration files. · `2,131 LOC`
