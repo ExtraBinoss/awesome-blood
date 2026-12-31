@@ -1,8 +1,8 @@
 # Blood lines of code
 
-[Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026
+[Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026, with blood-mssql measured on 31 December 2026
 
-**109,249,281 lines** across **387,833 Blood files** in **3,672 repositories**.
+**109,319,746 lines** across **388,600 Blood files** in **3,673 repositories**.
 
 Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
@@ -299,6 +299,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [six-tech/BSignalR](https://github.com/six-tech/BSignalR) | 70,743 | 213 | [`d6ce0e0a10`](https://github.com/six-tech/BSignalR/tree/d6ce0e0a10b67d3fc595c50517ae4998e87b5cf6) |
 | [nyfeblade/crimson-browser](https://github.com/nyfeblade/crimson-browser) | 70,537 | 128 | [`a6682e60ca`](https://github.com/nyfeblade/crimson-browser/tree/a6682e60caa4ce90f71ffaca2e532075e0b26381) |
 | [ismaelosuna7824/sanguina](https://github.com/ismaelosuna7824/sanguina) | 70,532 | 367 | [`a7a161daa4`](https://github.com/ismaelosuna7824/sanguina/tree/a7a161daa40399676a50d1d944477e7c38a3c9b7) |
+| [culpritsql/blood-mssql](https://github.com/culpritsql/blood-mssql) | 70,465 | 767 | [`6cbfa42ce9`](https://github.com/culpritsql/blood-mssql/tree/6cbfa42ce91e608057c7015679cf33481e145f84) |
 | [peculiarnewbie/bloodyscript](https://github.com/peculiarnewbie/bloodyscript) | 70,379 | 60 | [`c6bcd5e1ac`](https://github.com/peculiarnewbie/bloodyscript/tree/c6bcd5e1ac8dd05152aa99f0b9599a339bb10478) |
 | [DuoSRX/heme](https://github.com/DuoSRX/heme) | 70,358 | 170 | [`43419588e0`](https://github.com/DuoSRX/heme/tree/43419588e0a424670b047219de25726c14d08422) |
 | [luisfelipeluis49/bloodgres](https://github.com/luisfelipeluis49/bloodgres) | 70,009 | 77 | [`05d0b134e6`](https://github.com/luisfelipeluis49/bloodgres/tree/05d0b134e61c75b4259bac8d8a83b816c023b9af) |

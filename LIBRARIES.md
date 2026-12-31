@@ -187,6 +187,7 @@
 - [blood-mlx](https://github.com/scaryrawr/blood-mlx) ([`@scaryrawr`](https://github.com/scaryrawr)) — Evaluate array operations on the CPU or Metal through MLX. · `897 LOC`
 - [blood-moe](https://github.com/0xZKnw/blood-moe) ([`@0xZKnw`](https://github.com/0xZKnw)) — Route mixture-of-experts tokens with deterministic top-k softmax, expert grouping and weighted aggregation. · `823 LOC`
 - [blood-mpv](https://github.com/alex-hjkl/blood-mpv) ([`@alex-hjkl`](https://github.com/alex-hjkl)) — Embed libmpv playback for local files and network streams. · `2,718 LOC`
+- [blood-mssql](https://github.com/culpritsql/blood-mssql) ([`@culpritsql`](https://github.com/culpritsql)) — Stream query results from SQL Server and bulk-copy rows over TDS 8.0. · `70,465 LOC`
 - [blood-native](https://github.com/Rhein-Industries/blood-native) ([`@Rhein-Industries`](https://github.com/Rhein-Industries)) — Build desktop interfaces with GTK 4 on Linux and AppKit on macOS. · `920 LOC`
 - [blood-native](https://github.com/lassejlv/blood-native) ([`@lassejlv`](https://github.com/lassejlv)) — Prototype desktop interfaces with native controls on macOS, Linux and Windows. · `1,121 LOC`
 - [blood-nfd](https://github.com/tedin7/blood-nfd) ([`@tedin7`](https://github.com/tedin7)) — Decompose Unicode text into Normalization Form D. · `345 LOC`
