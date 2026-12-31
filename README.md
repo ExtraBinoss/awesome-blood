@@ -288,6 +288,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloodstream](https://github.com/LukasFB/bloodstream) ([`@LukasFB`](https://github.com/LukasFB)) — Arrange and restyle keys across multiple Stream Decks on a Mac. · `23,851 LOC`
 - [Bloodstream](https://github.com/erik-kroon/bloodstream) ([`@erik-kroon`](https://github.com/erik-kroon)) — Watch films and shows as they download on macOS. · `33,370 LOC`
 - [BloodTB](https://github.com/Jan-GJ/bloodtb) ([`@Jan-GJ`](https://github.com/Jan-GJ)) — Make the Windows 11 taskbar transparent across all connected displays. · `803 LOC`
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) ([`@PranshuBasak`](https://github.com/PranshuBasak)) — Record the screen, download videos, edit media and use a phone as a touchpad from the Windows system tray. · `26,132 LOC`
 - [Bloodtty](https://github.com/zaghloulme/bloodtty) ([`@zaghloulme`](https://github.com/zaghloulme)) — Run terminal sessions in tabs and split panes on macOS. · `114,215 LOC`
 - [BloodTV](https://github.com/isbkch/bloodtv) ([`@isbkch`](https://github.com/isbkch)) — Watch IPTV streams in a native macOS player. · `4,197 LOC`
 - [bloodtype](https://github.com/leyscore/bloodtype) ([`@leyscore`](https://github.com/leyscore)) — Dictate text into the active app by holding a key on macOS, Windows or Linux. · `67,297 LOC`
@@ -587,7 +588,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Tracer](https://github.com/rayanical/Tracer) ([`@rayanical`](https://github.com/rayanical)) — Query local data with DuckDB and turn results into charts in a native desktop app. · `18,982 LOC`
 - [Trama](https://github.com/waner11/trama) ([`@waner11`](https://github.com/waner11)) — Organize terminal sessions with tab groups and split panes. · `3,228 LOC`
 - [Transfuse](https://github.com/DuoSRX/transfuse) ([`@DuoSRX`](https://github.com/DuoSRX)) — Monitor BitTorrent downloads and stream media as it arrives. · `21,803 LOC`
-- [Traylit](https://github.com/PranshuBasak/Traylit) ([`@PranshuBasak`](https://github.com/PranshuBasak)) — Edit images, convert media and clean up text from the Windows system tray. · `26,132 LOC`
 - [TsuruPDF](https://github.com/claudiumio/tsurupdf-blood) ([`@claudiumio`](https://github.com/claudiumio)) — Search PDFs, add notes and print annotated copies. · `30,871 LOC`
 - [ttrpg-gm-campaign-manager](https://github.com/ricky-yosh/ttrpg-gm-campaign-manager) ([`@ricky-yosh`](https://github.com/ricky-yosh)) — Organize tabletop role-playing campaigns. · `38,130 LOC`
 - [Twig](https://github.com/suhasdarsi/grove) ([`@suhasdarsi`](https://github.com/suhasdarsi)) — Organize daily notes in a linked outliner on macOS. · `22,247 LOC`
