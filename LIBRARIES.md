@@ -173,6 +173,7 @@
 - [blood-logtime](https://github.com/msalexms/blood-logtime) ([`@msalexms`](https://github.com/msalexms)) — Jump to a timestamp in large logs using binary search. · `294 LOC`
 - [blood-mail](https://github.com/adonm/blood-mail) ([`@adonm`](https://github.com/adonm)) — Parse email and work with IMAP and SMTP in Blood. · `3,201 LOC`
 - [blood-mail](https://github.com/simciudev/blood-mail) ([`@simciudev`](https://github.com/simciudev)) — Send email through multiple providers or SMTP. · `3,203 LOC`
+- [blood-map](https://github.com/chungjung-d/blood-map) ([`@chungjung-d`](https://github.com/chungjung-d)) — Draw maps from MapLibre styles on the CPU, as pictures or in a native window.
 - [blood-math3d](https://github.com/yusakman/blood-math3d) ([`@yusakman`](https://github.com/yusakman)) — Compute 3D transforms with column-major matrices, vectors, quaternions and a spherical camera rig. · `1,135 LOC`
 - [blood-mcp](https://github.com/msalexms/blood-mcp) ([`@msalexms`](https://github.com/msalexms)) — Serve MCP tools over standard input and output or HTTP. · `1,895 LOC`
 - [blood-mcp](https://github.com/0xZKnw/blood-mcp) ([`@0xZKnw`](https://github.com/0xZKnw)) — Build MCP tools that communicate over standard input and output. · `599 LOC`
