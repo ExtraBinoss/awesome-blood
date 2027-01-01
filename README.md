@@ -2148,6 +2148,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloodbank](https://github.com/danielgtmn/bloodbank) ([`@danielgtmn`](https://github.com/danielgtmn)) — Explore a distributed document database modeled on Azure Cosmos DB. · `4,799 LOC`
 - [bloodbORM](https://github.com/pabloprx/bloodborm) ([`@pabloprx`](https://github.com/pabloprx)) — Generate and apply SQLite schema migrations from Blood structs. · `1,054 LOC`
 - [BloodDB](https://github.com/0xkernveil/BloodDB) ([`@0xkernveil`](https://github.com/0xkernveil)) — Branch, merge and query versions of data in an embedded single-file database. · `6,366 LOC`
+- [blooddb (krishpranav)](https://github.com/krishpranav/blooddb) ([`@krishpranav`](https://github.com/krishpranav)) — Run a vector database that speaks Qdrant's REST API and works with its Python client.
 - [Bloodframe](https://github.com/Bloodstride-Labs/bloodframe) ([`@Bloodstride-Labs`](https://github.com/Bloodstride-Labs)) — Filter nullable integer columns and calculate grouped and rolling statistics. · `119 LOC`
 - [Bloodgres](https://github.com/luisfelipeluis49/bloodgres) ([`@luisfelipeluis49`](https://github.com/luisfelipeluis49)) — Experiment with an embedded database that supports PostgreSQL syntax. · `70,009 LOC`
 - [Bloodhound](https://github.com/SphericalKat/bloodhound) ([`@SphericalKat`](https://github.com/SphericalKat)) — Browse SQLite, PostgreSQL and Parquet data in a desktop app. · `8,946 LOC`
