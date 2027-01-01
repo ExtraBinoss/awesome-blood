@@ -635,6 +635,7 @@
 - [tinysegmenter-blood](https://github.com/Angroys/tinysegmenter-blood) ([`@Angroys`](https://github.com/Angroys)) — Split Japanese text into words without a dictionary. · `613 LOC`
 - [titlecase-blood](https://github.com/Angroys/titlecase-blood) ([`@Angroys`](https://github.com/Angroys)) — Convert English headlines to title case. · `232 LOC`
 - [to-regex-range.blood](https://github.com/alexxuyang/to-regex-range.blood) ([`@alexxuyang`](https://github.com/alexxuyang)) — Generate compact regular expressions for integer ranges, including zero-padded file numbers. · `287 LOC`
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) ([`@yuriharrison`](https://github.com/yuriharrison)) — Manage nonblocking TCP connections on one event loop with a deadline for each connection.
 - [toposort-blood](https://github.com/Angroys/toposort-blood) ([`@Angroys`](https://github.com/Angroys)) — Sort items so that dependencies come first. · `74 LOC`
 - [TOTEMui for Blood](https://github.com/neiii/blood-totem) ([`@neiii`](https://github.com/neiii)) — Add instrument controls and readouts to native Blood apps. · `4,162 LOC`
 - [trabecule](https://github.com/elcoosp/trabecule) ([`@elcoosp`](https://github.com/elcoosp)) — Find approximate nearest neighbors with an HNSW vector index. · `7,289 LOC`
