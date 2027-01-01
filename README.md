@@ -1,6 +1,6 @@
 # 🩸 Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**3,683 entries** · **16 categories** · **3,673 repositories** · [109,269,303 lines of Blood](BLOOD_LOC.md)
+**3,683 entries** · **16 categories** · **3,673 repositories** · [109,271,682 lines of Blood](BLOOD_LOC.md)
 
 Discover apps built with [Blood](https://blood-lang.org/), explore their source code and find tools for your next project. Each entry credits its author or organization. Online guides without a public repository are excluded from LOC totals.
 

@@ -11,7 +11,7 @@
 - [Angiogram](https://github.com/sithtoast/angiogram) ([`@sithtoast`](https://github.com/sithtoast)) — Decode, deinterlace and encode video in Blood. · `5,392 LOC`
 - [Aorta (Yoggan)](https://github.com/Yoggan/aorta) ([`@Yoggan`](https://github.com/Yoggan)) — Add automatic updates from GitHub releases to Blood applications. · `353 LOC`
 - [aorte](https://github.com/elcoosp/aorte) ([`@elcoosp`](https://github.com/elcoosp)) — Build command-line interfaces with shell completions and configuration diagnostics. · `3,545 LOC`
-- [aortix](https://github.com/pichxyaponn/aortix) ([`@pichxyaponn`](https://github.com/pichxyaponn)) — Build zero-dependency HTTP/1.1 APIs, SSE streams and RFC 6455 WebSockets in Blood with AOT static dispatch, OpenAPI 3.1, Scalar docs and 422 validation. · `20,022 LOC`
+- [aortix](https://github.com/pichxyaponn/aortix) ([`@pichxyaponn`](https://github.com/pichxyaponn)) — Build zero-dependency HTTP/1.1 APIs, SSE streams and RFC 6455 WebSockets in Blood with `@derive(ToSchema)` 422 validation, OpenAPI 3.1, Scalar docs and zero-alloc hot paths. · `22,401 LOC`
 - [area-blood](https://github.com/Angroys/area-blood) ([`@Angroys`](https://github.com/Angroys)) — Calculate the surface area of GeoJSON polygons on a globe. · `55 LOC`
 - [argmini](https://github.com/ZICKOr/argmini-blood) ([`@ZICKOr`](https://github.com/ZICKOr)) — Parse command-line arguments in Blood programs. · `146 LOC`
 - [asciichartpy-blood](https://github.com/Angroys/asciichartpy-blood) ([`@Angroys`](https://github.com/Angroys)) — Plot line charts in the terminal using text characters. · `160 LOC`
