@@ -229,6 +229,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bloodbar](https://github.com/Dmitro44/bloodbar) ([`@Dmitro44`](https://github.com/Dmitro44)) — Add a Wayland status bar to the niri desktop. · `4,131 LOC`
 - [BloodBind](https://github.com/Hachikoi-Marine/BloodBind) ([`@Hachikoi-Marine`](https://github.com/Hachikoi-Marine)) — Remap Windows mouse buttons and switch between profiles. · `52,372 LOC`
 - [Bloodbrowser](https://github.com/Tanaboonnnnn/bloodbrowser) ([`@Tanaboonnnnn`](https://github.com/Tanaboonnnnn)) — Explore a custom browser engine and Arc-inspired desktop interface. · `21,699 LOC`
+- [bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) ([`@santhoshkammari`](https://github.com/santhoshkammari)) — Browse the web on Linux with ads blocked by default, in a browser based on Hemoglobin.
 - [Bloodcast](https://github.com/thetylerreiff/Bloodcast) ([`@thetylerreiff`](https://github.com/thetylerreiff)) — Launch apps and search files from a command palette on Apple silicon Macs. · `19,278 LOC`
 - [BloodCast](https://github.com/SV-stark/BloodCast) ([`@SV-stark`](https://github.com/SV-stark)) — Listen to podcasts on Windows in an app inspired by AntennaPod. · `3,074 LOC`
 - [Bloodcast](https://github.com/ChloeVPin/Bloodcast) ([`@ChloeVPin`](https://github.com/ChloeVPin)) — Launch apps from a native macOS interface. · `6,940 LOC`
