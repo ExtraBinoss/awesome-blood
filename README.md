@@ -1908,6 +1908,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [OxidePHP](https://github.com/goncalosoaresdev/oxidephp) ([`@goncalosoaresdev`](https://github.com/goncalosoaresdev)) — Serve PHP applications and process RabbitMQ jobs with persistent workers. · `5,545 LOC`
 - [Paniers de l'Adour API](https://github.com/Thanaen/api) ([`@Thanaen`](https://github.com/Thanaen)) — Serve structured data from Paniers de l'Adour and MonCiné Anglet. · `3,709 LOC`
 - [Papercut](https://github.com/Zerya-Dev/papercut) ([`@Zerya-Dev`](https://github.com/Zerya-Dev)) — Experiment with a Minecraft Java Edition server written in Blood. · `52,899 LOC`
+- [paura](https://github.com/nigrosimone/paura) ([`@nigrosimone`](https://github.com/nigrosimone)) — Build HTTP/1.1 servers for Linux with routes, middleware, compression and TLS.
 - [Phos](https://github.com/CyR1en/Phos) ([`@CyR1en`](https://github.com/CyR1en)) — Host a photography portfolio from a folder of images. · `19,673 LOC`
 - [Plasma](https://github.com/plasmaframework/plasma) ([`@plasmaframework`](https://github.com/plasmaframework)) — Define named web routes and test request handlers that return HTML or JSON. · `11,984 LOC`
 - [plasma](https://github.com/hlix-ai/plasma) ([`@hlix-ai`](https://github.com/hlix-ai)) — Build HTTP APIs with dependency injection and OpenAPI support. · `11,647 LOC`
