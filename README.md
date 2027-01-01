@@ -1250,6 +1250,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Borcaslicer](https://github.com/Timmy6942025/Borcaslicer) ([`@Timmy6942025`](https://github.com/Timmy6942025)) — Slice 3D models in a browser with a WebAssembly port of the OrcaSlicer backend. · `77,631 LOC`
 - [braki](https://github.com/kbrock84/braki) ([`@kbrock84`](https://github.com/kbrock84)) — Turn bracketed text into diagrams. · `11,111 LOC`
 - [bvid](https://github.com/blood-stack/bvid) ([`@blood-stack`](https://github.com/blood-stack)) — Play video on Linux with GPU acceleration and terminal controls. · `3,147 LOC`
+- [Cadaver](https://github.com/Archee-Studio/cadaver) ([`@Archee-Studio`](https://github.com/Archee-Studio)) — Read, edit and convert DWG and DXF drawings and render PNG previews from the command line.
 - [Cadence](https://github.com/wblazer/cadence) ([`@wblazer`](https://github.com/wblazer)) — Record audio, arrange MIDI and mix tracks on Linux. · `61,420 LOC`
 - [Cinema](https://github.com/AksharP5/cinema) ([`@AksharP5`](https://github.com/AksharP5)) — Record a web application as layers and render cinematic camera movements offline. · `7,925 LOC`
 - [claude-paint in Blood](https://github.com/aliceisjustplaying/claude-paint-blood) ([`@aliceisjustplaying`](https://github.com/aliceisjustplaying)) — Explore a paint engine with a Lua interpreter and the easel application. · `83,774 LOC`
@@ -1381,7 +1382,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Vein](https://github.com/newbie2019-hub/vein-screen-recorder) ([`@newbie2019-hub`](https://github.com/newbie2019-hub)) — Record your Mac screen and add zoom effects after capture. · `6,867 LOC`
 - [Vein](https://github.com/AidenGeunGeun/Vein) ([`@AidenGeunGeun`](https://github.com/AidenGeunGeun)) — Transcribe recordings into searchable Markdown and listen along. · `18,294 LOC`
 - [Veinwave](https://github.com/anshuishere/veinwave) ([`@anshuishere`](https://github.com/anshuishere)) — Arrange and render music from scripts with a command-line production engine. · `11,033 LOC`
-- [Vellum](https://github.com/Archee-Studio/vellum) ([`@Archee-Studio`](https://github.com/Archee-Studio)) — Audit DWG drawings, render PNG previews and export DXF from the Linux command line. · `261,977 LOC`
 - [VICE-86](https://github.com/FarhanH141/vice-86) ([`@FarhanH141`](https://github.com/FarhanH141)) — Play a virtual polyphonic synthesizer and program drum patterns in the browser. · `4,313 LOC`
 - [Voxel](https://github.com/rushlightlab/voxel) ([`@rushlightlab`](https://github.com/rushlightlab)) — Explore and render Minecraft Java and Bedrock worlds on Windows. · `64,458 LOC`
 - [VẦN](https://github.com/thekivashyn/van-blood) ([`@thekivashyn`](https://github.com/thekivashyn)) — Draft Vietnamese rap lyrics in a Windows notebook. · `4,829 LOC`
