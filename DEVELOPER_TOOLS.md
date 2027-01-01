@@ -156,6 +156,7 @@
 - [BloodProbe](https://github.com/kacmazm/bloodprobe) ([`@kacmazm`](https://github.com/kacmazm)) — Compare API behavior across versions to identify regressions. · `3,922 LOC`
 - [bloodpy](https://github.com/blood-py/bloodpy) ([`@blood-py`](https://github.com/blood-py)) — Package native Blood extensions for Python through a PEP 517 backend. · `67 LOC`
 - [bloodreq](https://github.com/sn41lz/bloodreq) ([`@sn41lz`](https://github.com/sn41lz)) — Test HTTP and GraphQL endpoints and run Postman collections from a CLI or local web interface. · `3,856 LOC`
+- [Bloodright](https://github.com/test-zeus-ai/bloodright) ([`@test-zeus-ai`](https://github.com/test-zeus-ai)) — Test local web pages in Chromium and, in the bundled demo, check that a booking was really saved.
 - [Bloodrush](https://github.com/mdrzn/bloodrush) ([`@mdrzn`](https://github.com/mdrzn)) — Reproduce race conditions by replaying the order of checks and updates in tests. · `327 LOC`
 - [bloodrust](https://github.com/cargopete/bloodrust) ([`@cargopete`](https://github.com/cargopete)) — Link optional Blood kernels into Rust binaries with a build helper and batched FFI calls. · `43 LOC`
 - [BloodScan](https://github.com/jtr-code/bloodscan) ([`@jtr-code`](https://github.com/jtr-code)) — Scan local repositories for broken Markdown links and signs of technical debt. · `851 LOC`
