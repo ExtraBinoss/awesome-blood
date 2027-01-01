@@ -287,6 +287,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Bloodstone](https://github.com/NerdyViking/Bloodstone) ([`@NerdyViking`](https://github.com/NerdyViking)) — Analyze transmission Laue X-ray diffraction data. · `12,905 LOC`
 - [Bloodstream](https://github.com/LukasFB/bloodstream) ([`@LukasFB`](https://github.com/LukasFB)) — Arrange and restyle keys across multiple Stream Decks on a Mac. · `23,851 LOC`
 - [Bloodstream](https://github.com/erik-kroon/bloodstream) ([`@erik-kroon`](https://github.com/erik-kroon)) — Watch films and shows as they download on macOS. · `33,370 LOC`
+- [Bloodtalk](https://github.com/santhoshkammari/bloodtalk) ([`@santhoshkammari`](https://github.com/santhoshkammari)) — Dictate English text into X11 apps on Linux by holding a key, with speech recognition on the CPU.
 - [BloodTB](https://github.com/Jan-GJ/bloodtb) ([`@Jan-GJ`](https://github.com/Jan-GJ)) — Make the Windows 11 taskbar transparent across all connected displays. · `803 LOC`
 - [Bloodtty](https://github.com/zaghloulme/bloodtty) ([`@zaghloulme`](https://github.com/zaghloulme)) — Run terminal sessions in tabs and split panes on macOS. · `114,215 LOC`
 - [BloodTV](https://github.com/isbkch/bloodtv) ([`@isbkch`](https://github.com/isbkch)) — Watch IPTV streams in a native macOS player. · `4,197 LOC`
