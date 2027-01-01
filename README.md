@@ -75,6 +75,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Fulcrum](https://github.com/OneNoted/blood-fulcrum) ([`@OneNoted`](https://github.com/OneNoted)) — Build mechanical assemblies and replay their motion in a 2D physics simulator. · `8,401 LOC`
 - [Geretsried Blood](https://github.com/alexanderop/geretsried-blood) ([`@alexanderop`](https://github.com/alexanderop)) — Explore Geretsried in a 3D WebGL browser map. · `3,958 LOC`
 - [gh0sting.dev](https://github.com/Gh0st2222/gh0sting.dev) ([`@Gh0st2222`](https://github.com/Gh0st2222)) — Explore a personal website with animated handwriting and a rainy cityscape. · `2,743 LOC`
+- [GPUVista](https://github.com/madewithblood/gpuvista-oss) ([`@madewithblood`](https://github.com/madewithblood)) — Track and compare listed GPU cloud prices and availability across 87 providers from a self-hosted Blood web dashboard and API. · `19,738 LOC`
 - [GridPuzzle](https://github.com/senegrom/GridPuzzle) ([`@senegrom`](https://github.com/senegrom)) — Scan and solve Sudoku and other grid puzzles in a browser. · `8,422 LOC`
 - [HEMOCOSM](https://github.com/mohit-dayma/blood-demo) ([`@mohit-dayma`](https://github.com/mohit-dayma)) — Watch light bend around black holes and stars orbit in a WebAssembly simulation. · `1,603 LOC`
 - [Hinge Studio](https://github.com/ninjarogue/hinge-studio) ([`@ninjarogue`](https://github.com/ninjarogue)) — Design pop-up menus with browser-based geometry and physics controls. · `876 LOC`
