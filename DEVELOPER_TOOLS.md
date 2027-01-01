@@ -364,6 +364,7 @@
 - [RaceCheck](https://github.com/ejoliet/racecheck) ([`@ejoliet`](https://github.com/ejoliet)) — Check GitHub Actions workflows for deployment races. · `28,194 LOC`
 - [reanimator](https://github.com/AhmetSIRIM/reanimator) ([`@AhmetSIRIM`](https://github.com/AhmetSIRIM)) — Study an Android DEX runtime that cannot yet run programs. · `5,691 LOC`
 - [Redline](https://github.com/drewradcliff/redline) ([`@drewradcliff`](https://github.com/drewradcliff)) — Benchmark machine performance on coding agent workloads. · `5,112 LOC`
+- [Relapse](https://github.com/lordr-dev/relapse) ([`@lordr-dev`](https://github.com/lordr-dev)) — See whether older Blood projects still compile on the newest release, and how to fix the ones that don't. [Try it](https://lordr-dev.github.io/relapse/)
 - [Repo Lens](https://github.com/jah2488/repo-lens) ([`@jah2488`](https://github.com/jah2488)) — Browse codebase metrics and test results through a local website. · `13,495 LOC`
 - [Rete](https://github.com/maxffarrell/rete) ([`@maxffarrell`](https://github.com/maxffarrell)) — Experiment with Git object hashing in Blood. · `100 LOC`
 - [Review for OpenCode Desktop](https://github.com/andrefelipe18/blood-review-opencode-desktop) ([`@andrefelipe18`](https://github.com/andrefelipe18)) — Review Git changes within OpenCode Desktop. · `977 LOC`
