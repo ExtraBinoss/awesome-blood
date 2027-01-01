@@ -419,6 +419,7 @@
 - [HEM](https://github.com/codeffe/hem) ([`@codeffe`](https://github.com/codeffe)) — Experiment with a WebAssembly UI runtime that skips the virtual DOM. · `387 LOC`
 - [HemaTUI](https://github.com/jaltez/hematui) ([`@jaltez`](https://github.com/jaltez)) — Build resumable terminal interfaces for SSH sessions. · `7,191 LOC`
 - [Heme](https://github.com/DuoSRX/heme) ([`@DuoSRX`](https://github.com/DuoSRX)) — Process images with a streaming engine and built-in codecs. · `70,358 LOC`
+- [heme (MuhammadSadiyev)](https://github.com/MuhammadSadiyev/heme) ([`@MuhammadSadiyev`](https://github.com/MuhammadSadiyev)) — Build full-stack Blood applications with 30 zero-FFI Wasm-ready packages, auth, admin exports, SSE live patches, SQL queues, and a CLI. [Try it](https://muhammadsadiyev.github.io/heme/kuma.html)
 - [Hemera](https://github.com/aahmed-se/hemera) ([`@aahmed-se`](https://github.com/aahmed-se)) — Train a decoder in Python or Blood and inspect its automatic differentiation graph. · `8,864 LOC`
 - [hemlock](https://github.com/lpturmel/hemlock) ([`@lpturmel`](https://github.com/lpturmel)) — Build native interfaces or embed Blood widgets through a C API. · `5,220 LOC`
 - [hemo](https://github.com/syamilAbdillah/hemo) ([`@syamilAbdillah`](https://github.com/syamilAbdillah)) — Build event-sourced applications with persistent aggregates and policies. · `7,683 LOC`
