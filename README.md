@@ -209,9 +209,11 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood Letter](https://github.com/rselbach/bloodletter) ([`@rselbach`](https://github.com/rselbach)) — Read and edit Markdown documents on macOS and Linux. · `8,893 LOC`
 - [Blood Lightning](https://github.com/xberenguer/blood-lightning) ([`@xberenguer`](https://github.com/xberenguer)) — Display a moving ASCII thunderstorm as wallpaper on Wayland. · `2,201 LOC`
 - [Blood Messages](https://github.com/peterpme/blood-messages) ([`@peterpme`](https://github.com/peterpme)) — Explore demo conversations in a native Mac recreation of the Messages app. · `1,675 LOC`
+- [Blood Navigator](https://github.com/osblood/blood_navigator) ([`@osblood`](https://github.com/osblood)) - Launch apps, manage files, read Books, and browse in a native GPU desktop shell written in Blood.
 - [Blood Notes](https://github.com/pmkwilliams/blood-notes) ([`@pmkwilliams`](https://github.com/pmkwilliams)) — Write notes and checklists locally and sync them between macOS and Android. · `3,739 LOC`
 - [Blood of Jesus](https://github.com/ProfArcanex01/blood-of-jesus) ([`@ProfArcanex01`](https://github.com/ProfArcanex01)) — Monitor CPU activity and memory pressure from the menu bar on Apple silicon Macs. · `596 LOC`
 - [Blood Office](https://github.com/saboorsarem/Blood-Office) ([`@saboorsarem`](https://github.com/saboorsarem)) — Edit documents, spreadsheets and slide decks on the desktop. · `10,217 LOC`
+- [Blood Office (osblood)](https://github.com/osblood/blood_office) ([`@osblood`](https://github.com/osblood)) - Edit documents, spreadsheets, presentations, and PDFs in a native Blood office suite.
 - [Blood Paste](https://github.com/LukasFB/blood-paste) ([`@LukasFB`](https://github.com/LukasFB)) — Type clipboard text into the active field with a Stream Deck key. · `108 LOC`
 - [Blood Player](https://github.com/phenomen/blood-player) ([`@phenomen`](https://github.com/phenomen)) — Play music and manage playlists on Windows, Linux and the web. · `56,451 LOC`
 - [Blood Pressure](https://github.com/aclarkk/blood-pressure) ([`@aclarkk`](https://github.com/aclarkk)) — Keep a Mac awake from a menu bar control or widget. · `852 LOC`
@@ -929,6 +931,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood Rain](https://github.com/leviathofnoesia/blood-rain) ([`@leviathofnoesia`](https://github.com/leviathofnoesia)) — Give a Windows assistant screen access to interact with desktop apps. · `10,766 LOC`
 - [Blood Roam](https://github.com/dinhtungdu/blood-roam) ([`@dinhtungdu`](https://github.com/dinhtungdu)) — Try a port of Pi Roam for macOS and Linux. · `24,271 LOC`
 - [Blood Transfusion](https://github.com/monabji/blood-transfusion) ([`@monabji`](https://github.com/monabji)) — Route language model requests through a local proxy that tracks prompt caching. · `23,596 LOC`
+- [Blood Voice](https://github.com/osblood/blood_voice) ([`@osblood`](https://github.com/osblood)) - Run offline speech-to-text and text-to-speech inference on CPU in pure Blood.
 - [blood-agent](https://github.com/msalexms/blood-agent) ([`@msalexms`](https://github.com/msalexms)) — Let AI tools open shells, run commands and read terminal output through a local HTTP API. · `2,904 LOC`
 - [blood-agent](https://github.com/monikalnbo/blood-agent) ([`@monikalnbo`](https://github.com/monikalnbo)) — Assemble agents from modules for tools, memory, retrieval and workflows. · `1,839 LOC`
 - [blood-agent-skill](https://github.com/Alyhnte/blood-agent-skill) ([`@Alyhnte`](https://github.com/Alyhnte)) — Teach coding agents Blood development workflows with compiler-checked examples. · `176 LOC`
@@ -2096,6 +2099,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Haema](https://github.com/mel0k1/Haema) ([`@mel0k1`](https://github.com/mel0k1)) — Explore a 64-bit microkernel operating system with user programs written in Blood. · `1,384 LOC`
 - [Hemlin](https://github.com/PylotLight/hemlin) ([`@PylotLight`](https://github.com/PylotLight)) — Run containers in a lightweight Linux appliance hosted on macOS. · `2,013 LOC`
 - [Hemlin OS](https://github.com/PylotLight/hemlin-os) ([`@PylotLight`](https://github.com/PylotLight)) — Explore a Buildroot Linux appliance for virtual machines and network storage hardware. · `665 LOC`
+- [Hero Blood OS](https://github.com/osblood/blood_release) ([`@osblood`](https://github.com/osblood)) - Run a self-contained local desktop workspace of 19 Blood applications on Linux and macOS.
 - [lysis](https://github.com/Timmy6942025/lysis) ([`@Timmy6942025`](https://github.com/Timmy6942025)) — Experiment with running x86-64 Linux and Windows binaries on ARM64 through dynamic translation. · `73,368 LOC`
 - [Mitosis](https://github.com/jackoregankenny/mitosis) ([`@jackoregankenny`](https://github.com/jackoregankenny)) — Experiment with forking running Linux guests on Apple silicon. · `17,565 LOC`
 - [omarchy-wizard-blood](https://github.com/hegjon/wizard-blood) ([`@hegjon`](https://github.com/hegjon)) — Explore a port of the Omarchy installer’s interactive setup prompts. · `2,893 LOC`
