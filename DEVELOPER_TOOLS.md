@@ -440,6 +440,7 @@
 - [Vein](https://github.com/Rizzbase/Vein) ([`@Rizzbase`](https://github.com/Rizzbase)) — Explore a prototype browser engine with a Blood core. · `262 LOC`
 - [Vein](https://github.com/207studio-oss/vein) ([`@207studio-oss`](https://github.com/207studio-oss)) — Reuse compiled Blood build artifacts through a content-addressed cache. · `21,533 LOC`
 - [Vein (TypeScript compiler)](https://github.com/celados/vein) ([`@celados`](https://github.com/celados)) — Compile TypeScript to native binaries or link it into C, C++ and Rust programs. · `89,292 LOC`
+- [veinsearch](https://github.com/manav4u/veinsearch) ([`@manav4u`](https://github.com/manav4u)) — Search the web locally, query an offline Context7 docs vault, run cited deep research, and extract structured data for AI agents.
 - [Vena](https://github.com/goldibb/vena) ([`@goldibb`](https://github.com/goldibb)) — Trace code relationships in a local worktree and share the index with agents over MCP. · `5,505 LOC`
 - [Venalab](https://github.com/YoouC1/venalab) ([`@YoouC1`](https://github.com/YoouC1)) — Test Blood systems with deterministic simulations and repeatable fault scenarios. · `7,242 LOC`
 - [Vial](https://github.com/mattmartinez/Vial) ([`@mattmartinez`](https://github.com/mattmartinez)) — Run Docker in local Linux virtual machines on macOS and Linux. · `16,791 LOC`
