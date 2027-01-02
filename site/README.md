@@ -12,7 +12,7 @@ From `site/`, serve the checked-in site with `python3 -m http.server 8080 -d pub
 
 - Run `./tools/wasm.sh` with Bash, curl, tar and wasm-ld available. The script downloads the pinned Blood 0.0.22 compiler on Linux x86-64 and matching packages. Set BLOOD to an installed 0.0.22 compiler on other platforms.
 - Optionally set WASMSHAKE to a [wasmshake](https://github.com/sudo-kw/wasmshake) executable to run static optimization and verification.
-- Refresh the snapshot with `python3 tools/catalog.py` from the site directory after updating the root README.md, LIBRARIES.md, DEVELOPER_TOOLS.md and BLOOD_LOC.md.
+- Refresh the snapshot with `python3 tools/catalog.py` from the site directory after updating the root README.md, the linked category files and both BLOOD_LOC tables.
 - Run `node tools/share.mjs` to preview the social image and metadata locally. Set `CHROME` to a Chromium executable if it is not on PATH as `chromium`.
 - The Pages workflow builds the site on pull requests and publishes it after a merge to main. It regenerates the directory, WebAssembly and versioned social card. Discord may cache previously posted links.
 

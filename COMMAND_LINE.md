@@ -1,0 +1,554 @@
+# Command line
+
+[Back to Awesome Blood](README.md) · [Browse on Blood Watch](https://extrabinoss.github.io/awesome-blood/)
+
+- [3draft-nexus](https://github.com/Pengeszikra/3draft-nexus) ([`@Pengeszikra`](https://github.com/Pengeszikra)) — The editor draws in a hidden window and Nexus shows its frames, about 30 a second. · `3,435 LOC`
+- [adrenaline](https://github.com/bojanstef/adrenaline) ([`@bojanstef`](https://github.com/bojanstef)) — Keep-awake daemon, CLI, and Switchblade WebAssembly plugin. · `6,299 LOC`
+- [aero-blood](https://github.com/OxFrancesco/aero-blood) ([`@OxFrancesco`](https://github.com/OxFrancesco)) — Explore Aero liquidity pools from the terminal with an unofficial, unaudited client. · `20,008 LOC`
+- [agentshot](https://github.com/taokeqin/agentshot) ([`@taokeqin`](https://github.com/taokeqin)) — Capture and annotate macOS screenshots from the command line. · `2,646 LOC`
+- [amberblood](https://github.com/fiechtor/amberblood) ([`@fiechtor`](https://github.com/fiechtor)) — Write Rex terminal blocks in the Blood language, where every UI action is also an API. · `5,925 LOC`
+- [ampoule](https://github.com/MemerGamer/ampoule) ([`@MemerGamer`](https://github.com/MemerGamer)) — Ampoule is a small command-line tool that encrypts files. · `2,630 LOC`
+- [andcross open library](https://github.com/future-church-company/open-library) ([`@future-church-company`](https://github.com/future-church-company)) — Download, verify and read openly licensed Bible translations from the terminal. · `13,625 LOC`
+- [argghh](https://github.com/jagrat7/argghh) ([`@jagrat7`](https://github.com/jagrat7)) — Manage Arch User Repository packages from the terminal. · `9,568 LOC`
+- [aria2-blood](https://github.com/Coobyk/aria2-blood) ([`@Coobyk`](https://github.com/Coobyk)) — Download files in segments over HTTP or HTTPS with a port of aria2. · `2,440 LOC`
+- [arteriole](https://github.com/CRAG666/arteriole) ([`@CRAG666`](https://github.com/CRAG666)) — Small, fast terminal for Wayland with kitty images. · `55,117 LOC`
+- [aurora-hud](https://github.com/AxxzyWasTaken/aurora-hud) ([`@AxxzyWasTaken`](https://github.com/AxxzyWasTaken)) — Monitor battery status and power usage in a terminal on Apple silicon. · `2,368 LOC`
+- [aurora-power](https://github.com/AxxzyWasTaken/aurora-power) ([`@AxxzyWasTaken`](https://github.com/AxxzyWasTaken)) — Profile power rails and battery usage on Linux running on Apple silicon. · `2,257 LOC`
+- [b4b](https://github.com/lesliesrussell/b4b) ([`@lesliesrussell`](https://github.com/lesliesrussell)) — The compatibility reference is fzf 0.74.5. · `10,544 LOC`
+- [banger](https://github.com/blood-stack/banger) ([`@blood-stack`](https://github.com/blood-stack)) — Browse files in three columns with familiar ranger key bindings. · `20,245 LOC`
+- [baoc](https://github.com/WillCraig/baoc) ([`@WillCraig`](https://github.com/WillCraig)) — Work through Advent of Code puzzles from the terminal. · `1,744 LOC`
+- [baria2](https://github.com/wdiasvargas/baria2) ([`@wdiasvargas`](https://github.com/wdiasvargas)) — Download files over multiple HTTP connections or BitTorrent. · `18,030 LOC`
+- [batuin](https://github.com/minpeter/batuin) ([`@minpeter`](https://github.com/minpeter)) — Search shell history in a fuzzy terminal interface and sync with Atuin. · `48,695 LOC`
+- [baws](https://github.com/rgodha24/baws) ([`@rgodha24`](https://github.com/rgodha24)) — The AWS CLI v2 as one native binary. · `31,282 LOC`
+- [bb](https://github.com/davidmaniliuc/bb) ([`@davidmaniliuc`](https://github.com/davidmaniliuc)) — Manage Bitbucket Cloud with commands modeled on GitHub CLI. · `15,011 LOC`
+- [bcloc](https://github.com/caspiano/blood-cloc) ([`@caspiano`](https://github.com/caspiano)) — Count lines of code, comments and blank lines by programming language. · `7,315 LOC`
+- [bclones](https://github.com/MohibShaikh/bclones) ([`@MohibShaikh`](https://github.com/MohibShaikh)) — Find duplicate files on Linux and reclaim space from repeated node_modules files with an undo option. · `5,996 LOC`
+- [bcore](https://github.com/maria-rcks/bcore) ([`@maria-rcks`](https://github.com/maria-rcks)) — Copy files, concatenate text and sort lines with Blood versions of core shell utilities. · `40,519 LOC`
+- [bcsv](https://github.com/anomalyco/blood/tree/HEAD/apps/bcsv) ([`@anomalyco`](https://github.com/anomalyco)) — Filter columns, compute statistics and convert CSV or TSV files. · `5,298,862 LOC`
+- [bdiff](https://github.com/smrdotgg/bdiff) ([`@smrdotgg`](https://github.com/smrdotgg)) — Compare files and directories with a Blood reimplementation of GNU diff. · `7,885 LOC`
+- [bdiff](https://github.com/maria-rcks/bdiff) ([`@maria-rcks`](https://github.com/maria-rcks)) — Compare files on Linux with a tool that falls back to GNU diff for unsupported cases. · `9,615 LOC`
+- [bdlp](https://github.com/extoci/bdlp) ([`@extoci`](https://github.com/extoci)) — Download YouTube videos, playlists and subtitles from a terminal. · `10,535 LOC`
+- [bdock](https://github.com/lilre11/bdock) ([`@lilre11`](https://github.com/lilre11)) — Manage Docker from a Windows terminal without Docker Desktop. · `6,293 LOC`
+- [bdragon](https://github.com/blood-stack/bdragon) ([`@blood-stack`](https://github.com/blood-stack)) — Drag files from a Linux X11 terminal with the full picture in view, not a 96-pixel thumbnail. · `1,044 LOC`
+- [bdu](https://github.com/anomalyco/blood/tree/HEAD/apps/bdu) ([`@anomalyco`](https://github.com/anomalyco)) — Inspect disk usage interactively or from a script. · `5,298,862 LOC`
+- [bdupes](https://github.com/gonzalogjuka/bdupes) ([`@gonzalogjuka`](https://github.com/gonzalogjuka)) — Identify duplicate files by content on Windows. · `585 LOC`
+- [bed](https://github.com/maria-rcks/bed) ([`@maria-rcks`](https://github.com/maria-rcks)) — Transform text on Linux using familiar sed commands. · `16,579 LOC`
+- [Beetleblood](https://github.com/voidwell-dev/beetleblood) ([`@voidwell-dev`](https://github.com/voidwell-dev)) — Get a sarcastic zsh diagnosis after the same command fails three times. · `813 LOC`
+- [beth](https://github.com/rade-nugroho/beth) ([`@rade-nugroho`](https://github.com/rade-nugroho)) — Blood build beth.cli.main -o beth. · `19,244 LOC`
+- [bff](https://github.com/arnnvv/bff) ([`@arnnvv`](https://github.com/arnnvv)) — A fuzzy finder in Blood. · `18,692 LOC`
+- [bfff](https://github.com/ManzoliW/bfff) ([`@ManzoliW`](https://github.com/ManzoliW)) — Find files by fuzzy, typo-tolerant name and search their text on Linux with a port of the search core of fff. · `7,324 LOC`
+- [bffmpeg](https://github.com/ChargingTrex/bffmpeg) ([`@ChargingTrex`](https://github.com/ChargingTrex)) — Probe, filter, and transcode WAV/PCM audio, ISO BMFF/MP4 files, and images in pure Blood with zero FFI. · `1,568 LOC`
+- [bgit](https://github.com/AzrielTheHellrazor/bgit) ([`@AzrielTheHellrazor`](https://github.com/AzrielTheHellrazor)) — A minimal, fast terminal Git UI. · `588 LOC`
+- [bgron](https://github.com/vzkn/bgron) ([`@vzkn`](https://github.com/vzkn)) — Flatten JSON into searchable lines and turn filtered results back into JSON. · `1,397 LOC`
+- [bgzip](https://github.com/ChargingTrex/bgzip) ([`@ChargingTrex`](https://github.com/ChargingTrex)) — Compress, decompress, verify, and inspect RFC 1952 gzip archives in pure Blood with GNU gzip interoperability. · `1,921 LOC`
+- [bh](https://github.com/maria-rcks/bh) ([`@maria-rcks`](https://github.com/maria-rcks)) — Run common read-only GitHub CLI queries and pass other commands through to `gh`. · `12,126 LOC`
+- [bhead](https://github.com/iarmankhan/bhead) ([`@iarmankhan`](https://github.com/iarmankhan)) — Preview the first lines of a file with a Blood implementation of GNU head. · `528 LOC`
+- [bhex](https://github.com/iarmankhan/bhex) ([`@iarmankhan`](https://github.com/iarmankhan)) — Inspect bytes from a file or pipe in a streaming hexadecimal view. · `568 LOC`
+- [bhexyl](https://github.com/sharifhsn/bhexyl) ([`@sharifhsn`](https://github.com/sharifhsn)) — Inspect files in hexadecimal and compare performance with Rust hexyl. · `2,456 LOC`
+- [bigjson](https://github.com/blazee5/bigjson) ([`@blazee5`](https://github.com/blazee5)) — Browse large JSON files in a terminal without loading them entirely into memory. · `1,065 LOC`
+- [binary-decompile](https://github.com/Noisemaker111/binary-decompile) ([`@Noisemaker111`](https://github.com/Noisemaker111)) — Inspect symbols, structure layouts and decompiled C from x86-64 PE and ELF files. · `9,524 LOC`
+- [bird](https://github.com/bangedorrunt/bloody-bird) ([`@bangedorrunt`](https://github.com/bangedorrunt)) — Access X from the terminal with a Blood port of bird. · `39,783 LOC`
+- [bit](https://github.com/maria-rcks/bit) ([`@maria-rcks`](https://github.com/maria-rcks)) — Run common Git commands on Linux and fall back to Git for network operations. · `63,523 LOC`
+- [bite](https://github.com/weskor/bite) ([`@weskor`](https://github.com/weskor)) — Fuzzy-search files or piped lists and pass your selection to another command. · `3,002 LOC`
+- [bj](https://github.com/wvvb/bj) ([`@wvvb`](https://github.com/wvvb)) — Drop-in jq replacement written in Blood. · `133,691 LOC`
+- [blab](https://github.com/JoeIaquinto/blab) ([`@JoeIaquinto`](https://github.com/JoeIaquinto)) — Manage GitLab projects from the terminal with a Blood port of glab. · `32,186 LOC`
+- [bledout](https://github.com/ChaoticNebula5/bledout) ([`@ChaoticNebula5`](https://github.com/ChaoticNebula5)) — Investigate overnight battery drain using existing Linux laptop logs. · `1,859 LOC`
+- [bleed](https://github.com/adri-cry/bleed) ([`@adri-cry`](https://github.com/adri-cry)) — Analyze where AI coding agents spend tokens. · `3,277 LOC`
+- [bleedhix](https://github.com/kulmicas/bleedhix) ([`@kulmicas`](https://github.com/kulmicas)) — Edit text with Helix-style modal controls on macOS and Linux. · `13,258 LOC`
+- [bleep](https://github.com/yogurt1/bleep) ([`@yogurt1`](https://github.com/yogurt1)) — Media player in terminal. · `4,451 LOC`
+- [bleep](https://github.com/nathwn12/bleep) ([`@nathwn12`](https://github.com/nathwn12)) — Bleep - clean-room Windows 10/11 x64 uninstaller with deep leftover scanning, review-gated deletion, CLI automation, and portable + installer builds. · `15,906 LOC`
+- [bless](https://github.com/hyein-cbio/bless) ([`@hyein-cbio`](https://github.com/hyein-cbio)) — Page through plain text and BGZF-compressed files in the terminal. · `2,806 LOC`
+- [bloc](https://github.com/lmdevv/bloc) ([`@lmdevv`](https://github.com/lmdevv)) — Blood LOC: a fast Blood rewrite of AlDanial/cloc with 1:1 parity and built-in Blood support. · `20,223 LOC`
+- [BLOOD](https://github.com/ecceddo/bloody) ([`@ecceddo`](https://github.com/ecceddo)) — Edit files in a modal terminal editor with visual block selection. · `9,201 LOC`
+- [Blood Beacon](https://github.com/blood-grimoire/blood-beacon) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect a ledger server’s load, network details and latest validated ledger. · `506 LOC`
+- [Blood Boil](https://github.com/blood-grimoire/blood-boil) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Apply a sequence of text transformations to a batch of input lines. · `207 LOC`
+- [Blood Census](https://github.com/blood-grimoire/blood-census) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Read account details from a ledger and record the source of each result. · `587 LOC`
+- [Blood Chronicle](https://github.com/blood-grimoire/blood-chronicle) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Retrieve a ledger account’s transaction history in a consistent format. · `540 LOC`
+- [Blood Consensus](https://github.com/blood-grimoire/blood-consensus) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — List validators from a ledger server that exposes its validator set. · `479 LOC`
+- [Blood Covenant](https://github.com/blood-grimoire/blood-covenant) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Check an unsigned transaction against a local policy before signing. · `481 LOC`
+- [Blood Echo](https://github.com/blood-grimoire/blood-echo) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect a validated ledger transaction and extract its details in a consistent format. · `2,757 LOC`
+- [Blood Emission](https://github.com/blood-grimoire/blood-emission) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect transactions emitted by a ledger hook. · `245 LOC`
+- [Blood Flow](https://github.com/blood-grimoire/blood-flow) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Read an automated market maker’s liquidity pools and trading fee. · `546 LOC`
+- [Blood Forge](https://github.com/blood-grimoire/blood-forge) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Ask a ledger node to validate a Hook before installation. · `1,187 LOC`
+- [Blood Gate](https://github.com/blood-grimoire/blood-gate) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Check candidate URLs against a local destination policy. · `428 LOC`
+- [Blood Height](https://github.com/blood-grimoire/blood-height) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Read a ledger header’s index, hash, close time and totals. · `522 LOC`
+- [Blood Holdings](https://github.com/blood-grimoire/blood-holdings) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — List offers, escrows and other objects owned by a ledger account. · `607 LOC`
+- [Blood Hookscan](https://github.com/blood-grimoire/blood-hookscan) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect the hooks installed on a ledger account. · `332 LOC`
+- [Blood Imprint](https://github.com/blood-grimoire/blood-imprint) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Compare installed hook hashes with expected values and report differences. · `254 LOC`
+- [Blood Lineage](https://github.com/blood-grimoire/blood-lineage) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Trace when a ledger account installed or replaced its Hooks. · `659 LOC`
+- [Blood Measure](https://github.com/blood-grimoire/blood-measure) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Check whether an incoming stream of data exceeds a specified byte limit. · `177 LOC`
+- [Blood Memory](https://github.com/blood-grimoire/blood-memory) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect a ledger Hook state entry by account, namespace and key. · `530 LOC`
+- [Blood Pressure](https://github.com/fedeya/blood-pressure) ([`@fedeya`](https://github.com/fedeya)) — Watch a heartbeat animation respond to CPU use on an Apple Silicon Mac. · `1,693 LOC`
+- [Blood Reward](https://github.com/blood-grimoire/blood-reward) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Inspect the ledger fields used to assess Xahau Balance Reward eligibility. · `514 LOC`
+- [Blood Scale](https://github.com/blood-grimoire/blood-scale) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Convert XRP amounts to and from drops using integer arithmetic. · `259 LOC`
+- [Blood Sigil](https://github.com/blood-grimoire/blood-sigil) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Validate XRPL account addresses and their checksums. · `360 LOC`
+- [Blood Tap](https://github.com/blood-grimoire/blood-tap) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Encode and decode hex or Base64 data through standard input. · `277 LOC`
+- [Blood Transfusion](https://github.com/robzilla1738/blood-transfusion) ([`@robzilla1738`](https://github.com/robzilla1738)) — Send files between computers using a short pairing code. · `4,753 LOC`
+- [Blood Vessel](https://github.com/blood-grimoire/blood-vessel) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Validate a list of URLs supplied through standard input. · `324 LOC`
+- [Blood Vitals](https://github.com/zaneenders/blood-vitals) ([`@zaneenders`](https://github.com/zaneenders)) — Monitor resource use and manage processes on Linux and macOS. · `3,158 LOC`
+- [blood-api-demo](https://github.com/pablohen/blood-api-demo) ([`@pablohen`](https://github.com/pablohen)) — Demo tasks API in Blood: saved tasks, live updates, a web page, a command-line client and offline Swagger UI docs. · `2,871 LOC`
+- [blood-app-standards](https://github.com/neotales/blood-app-standards) ([`@neotales`](https://github.com/neotales)) — Blood build vaelstan.cli.main -o ./vaelstan. · `4,424 LOC`
+- [blood-av](https://github.com/ibraschwan/blood-av) ([`@ibraschwan`](https://github.com/ibraschwan)) — Convert audio and raw video using an FFmpeg-style command line. · `2,668 LOC`
+- [blood-banner](https://github.com/marcuoli/blood-banner) ([`@marcuoli`](https://github.com/marcuoli)) — Native Blood CLI banners with localization and command-line redaction. · `272 LOC`
+- [blood-bindgen](https://github.com/untacorp/blood-bindgen) ([`@untacorp`](https://github.com/untacorp)) — Blood build bindgen.cli.main -o ./blood-bindgen. · `21,537 LOC`
+- [blood-bitwarden](https://github.com/sahin/blood-bitwarden) ([`@sahin`](https://github.com/sahin)) — A Bitwarden-compatible local vault CLI in pure Blood. · `805 LOC`
+- [blood-blake3](https://github.com/sahin/blood-blake3) ([`@sahin`](https://github.com/sahin)) — Pure-Blood BLAKE3: hash, keyed MAC, derive_key, XOF, and a b3sum-compatible CLI. · `2,236 LOC`
+- [blood-clot](https://github.com/vhmns14/blood-clot) ([`@vhmns14`](https://github.com/vhmns14)) — Capability-safe secret scanner, reversible AI-prompt log redactor, diff pre-commit guard, and .env validator. · `4,499 LOC`
+- [blood-context](https://github.com/ibraschwan/blood-context) ([`@ibraschwan`](https://github.com/ibraschwan)) — Collect source files for a language model while respecting Git ignore rules. · `896 LOC`
+- [blood-count](https://github.com/nbbaier/blood-count) ([`@nbbaier`](https://github.com/nbbaier)) — Lines-of-code counter written in Blood, modeled on tokei. · `1,790 LOC`
+- [blood-dash](https://github.com/iraosandeep/blood-dash) ([`@iraosandeep`](https://github.com/iraosandeep)) — Terminal dashboard for processes, ports, git repositories and logs. · `975 LOC`
+- [blood-diff](https://github.com/ibraschwan/blood-diff) ([`@ibraschwan`](https://github.com/ibraschwan)) — Compare text files and export unified patches, JSON hunks or HTML reports. · `802 LOC`
+- [blood-dlp](https://github.com/icmedev/blood-dlp) ([`@icmedev`](https://github.com/icmedev)) — A native YouTube downloader with yt-dlp's CLI: same flags, same output, same files. · `126,322 LOC`
+- [blood-drip](https://github.com/GilbertoGaspar/blood-lang-drip-demo) ([`@GilbertoGaspar`](https://github.com/GilbertoGaspar)) — Display animated dripping ASCII lettering in the terminal. · `788 LOC`
+- [blood-edit](https://github.com/msalexms/blood-edit) ([`@msalexms`](https://github.com/msalexms)) — Create and edit text files in a full-screen Windows terminal editor. · `6,366 LOC`
+- [blood-email-auth](https://github.com/coreyhaines31/blood-email-auth) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Inspect SPF, DMARC and DKIM records for a domain. · `1,210 LOC`
+- [blood-email-verifier](https://github.com/coreyhaines31/blood-email-verifier) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Check email addresses locally with a standalone verification engine. · `15,464 LOC`
+- [blood-explorer](https://github.com/beardthelion/blood-explorer) ([`@beardthelion`](https://github.com/beardthelion)) — Standalone CLI and offline interactive state-graph explorer for Blood pkg/verify models. · `1,081 LOC`
+- [blood-fzf](https://github.com/sahin/blood-fzf) ([`@sahin`](https://github.com/sahin)) — The suite runs Blood unit tests, CLI checks, ranking snapshots, and a PTY session. · `1,903 LOC`
+- [blood-glow](https://github.com/sahin/blood-glow) ([`@sahin`](https://github.com/sahin)) — Markdown, rendered in the terminal. · `1,889 LOC`
+- [blood-hn](https://github.com/amscotti/blood-hn) ([`@amscotti`](https://github.com/amscotti)) — Browse Hacker News from the command line. · `1,085 LOC`
+- [blood-httpie](https://github.com/sahin/blood-httpie) ([`@sahin`](https://github.com/sahin)) — HTTPie's request syntax, rewritten as a native Blood CLI. · `1,609 LOC`
+- [blood-invoice](https://github.com/coreyhaines31/blood-invoice) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Calculate line totals and turn JSON invoices into printable PDFs. · `1,342 LOC`
+- [blood-jsonl](https://github.com/ibraschwan/blood-jsonl) ([`@ibraschwan`](https://github.com/ibraschwan)) — Profile, filter and deduplicate JSON Lines datasets for AI training. · `1,116 LOC`
+- [blood-just](https://github.com/sahin/blood-just) ([`@sahin`](https://github.com/sahin)) — A small just-style command runner. · `367 LOC`
+- [blood-lazygit](https://github.com/sahin/blood-lazygit) ([`@sahin`](https://github.com/sahin)) — A terminal user interface for Git, written in pure Blood without starting the Git program. · `5,704 LOC`
+- [blood-link-preview](https://github.com/coreyhaines31/blood-link-preview) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Inspect sharing metadata from a URL or local HTML file. · `1,080 LOC`
+- [blood-llms-txt](https://github.com/coreyhaines31/blood-llms-txt) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Check the structure of a website's llms.txt file. · `931 LOC`
+- [blood-matrix](https://github.com/BlindMint/blood-matrix) ([`@BlindMint`](https://github.com/BlindMint)) — Terminal matrix effect and screensaver. · `1,844 LOC`
+- [blood-matrix](https://github.com/zer0theory/blood-matrix) ([`@zer0theory`](https://github.com/zer0theory)) — The digital rain from The Matrix for your terminal. · `757 LOC`
+- [blood-minio](https://github.com/sahin/blood-minio) ([`@sahin`](https://github.com/sahin)) — Blood-minio is a single-node rewrite of the core MinIO / S3 workflow: buckets, objects, listing, multipart upload, and SigV4 auth. · `1,640 LOC`
+- [blood-money](https://github.com/kamn/blood-money) ([`@kamn`](https://github.com/kamn)) — Track personal finances in a plain-text ledger from the terminal. · `19,682 LOC`
+- [blood-nx-batch](https://github.com/ywenhao/blood-nx-batch) ([`@ywenhao`](https://github.com/ywenhao)) — Pure-Blood desktop and CLI batch processor for Nintendo Switch XCI, NSP, NSZ, XCZ, IPS, and NUP files. · `12,215 LOC`
+- [blood-og-image](https://github.com/coreyhaines31/blood-og-image) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Render Open Graph preview images from titles and backgrounds. · `2,378 LOC`
+- [blood-proctail](https://github.com/magimetal/blood-proctail) ([`@magimetal`](https://github.com/magimetal)) — Run commands from Blood and keep a bounded buffer of recent output. · `464 LOC`
+- [blood-pulse](https://github.com/successkrisz/blood-pulse) ([`@successkrisz`](https://github.com/successkrisz)) — Run a Pomodoro focus timer in the terminal. · `789 LOC`
+- [blood-scan](https://github.com/ibraschwan/blood-scan) ([`@ibraschwan`](https://github.com/ibraschwan)) — Locate build directories and measure disk usage across folders. · `514 LOC`
+- [blood-seo-crawler](https://github.com/coreyhaines31/blood-seo-crawler) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Check site metadata and report common SEO issues. · `1,450 LOC`
+- [blood-sitemap](https://github.com/coreyhaines31/blood-sitemap) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Validate robots.txt and XML sitemaps from the command line. · `1,958 LOC`
+- [blood-sizer](https://github.com/lestercrafton/blood-sizer) ([`@lestercrafton`](https://github.com/lestercrafton)) — Estimate GPU capacity, training time and memory requirements for model workloads. · `1,123 LOC`
+- [blood-speedtest](https://github.com/karlobrien/blood-speedtest) ([`@karlobrien`](https://github.com/karlobrien)) — Measure internet latency and throughput and record results in SQLite. · `452 LOC`
+- [blood-spell](https://github.com/boooshir/blood-spell) ([`@boooshir`](https://github.com/boooshir)) — Check spelling with the system Hunspell library. · `591 LOC`
+- [blood-srt](https://github.com/ibraschwan/blood-srt) ([`@ibraschwan`](https://github.com/ibraschwan)) — Retime, merge and convert SRT and WebVTT subtitles. · `636 LOC`
+- [blood-starship](https://github.com/sahin/blood-starship) ([`@sahin`](https://github.com/sahin)) — A cross-shell prompt in pure Blood. · `7,510 LOC`
+- [blood-structured-data](https://github.com/coreyhaines31/blood-structured-data) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Check the structured data embedded in a web page or local HTML file. · `974 LOC`
+- [blood-telemetry](https://github.com/Beterbeterpumpkineater/blood-telemetry) ([`@Beterbeterpumpkineater`](https://github.com/Beterbeterpumpkineater)) — Check which agents are active locally on Linux without running a background service. · `190 LOC`
+- [blood-text-stats](https://github.com/Davionnic/blood-text-stats) ([`@Davionnic`](https://github.com/Davionnic)) — A small Blood CLI that reports line, word, and character counts and the most common words. · `356 LOC`
+- [blood-tokei](https://github.com/huanglizhuo/blood-tokei) ([`@huanglizhuo`](https://github.com/huanglizhuo)) — Count code, comments and blank lines by language. · `17,402 LOC`
+- [blood-top](https://github.com/NachoOsella/blood-top) ([`@NachoOsella`](https://github.com/NachoOsella)) — Accessible task-manager TUI alternative to btop. · `10,084 LOC`
+- [blood-touchstone](https://github.com/ibraschwan/blood-touchstone) ([`@ibraschwan`](https://github.com/ibraschwan)) — Analyze Touchstone files in batches to find antenna resonance. · `660 LOC`
+- [blood-tree](https://github.com/Aquitano/blood-tree) ([`@Aquitano`](https://github.com/Aquitano)) — Find large folders and search for files by name. · `2,222 LOC`
+- [blood-tui](https://github.com/marcuoli/blood-tui) ([`@marcuoli`](https://github.com/marcuoli)) — The executable opens and closes the official terminal.Host at its service boundary. · `60 LOC`
+- [blood-ui](https://github.com/PylotLight/blood-ui) ([`@PylotLight`](https://github.com/PylotLight)) — Dropfish fork of the Blood v0.0.25 package closure (pkg/ui + dependencies). · `601,683 LOC`
+- [blood-unicode-width](https://github.com/Zul-Qarnain/blood-unicode-width) ([`@Zul-Qarnain`](https://github.com/Zul-Qarnain)) — Blood — how many terminal. · `1,257 LOC`
+- [blood-uptime](https://github.com/coreyhaines31/blood-uptime) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Monitor URLs and report HTTP status codes and response times. · `974 LOC`
+- [blood-utils](https://github.com/LikelyLucid/blood-utils) ([`@LikelyLucid`](https://github.com/LikelyLucid)) — Process text and query JSON with a dozen Linux utilities packaged for Nix. · `9,551 LOC`
+- [blood-utils](https://github.com/brattonross/blood-utils) ([`@brattonross`](https://github.com/brattonross)) — Manage archives and directory-specific environments with a collection of command-line utilities. · `18,856 LOC`
+- [blood-vault](https://github.com/machillef/blood-vault) ([`@machillef`](https://github.com/machillef)) — Index and preview textures, models and other Linux files through the CLI or MCP. · `4,342 LOC`
+- [blood-vs-rust](https://github.com/micio86dev/blood-vs-rust) ([`@micio86dev`](https://github.com/micio86dev)) — Reproducible benchmark of Blood and Rust: developer tools and runtime, with a terminal UI. · `297 LOC`
+- [blood-ward](https://github.com/blood-grimoire/blood-ward) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Check the fields of a serialized XRPL transaction against a policy. · `653 LOC`
+- [blood-watch](https://github.com/ruxir-ig/blood-watch) ([`@ruxir-ig`](https://github.com/ruxir-ig)) — Run a command on an interval and highlight output changes in your terminal. · `1,279 LOC`
+- [blood-wave](https://github.com/ibraschwan/blood-wave) ([`@ibraschwan`](https://github.com/ibraschwan)) — Extract waveform peaks from WAV audio as JSON. · `587 LOC`
+- [blood-web](https://github.com/Winterus20/blood-web) ([`@Winterus20`](https://github.com/Winterus20)) — Search the web and extract HTML without a browser. · `7,862 LOC`
+- [blood-webp](https://github.com/needle-tools/blood-webp) ([`@needle-tools`](https://github.com/needle-tools)) — Encode and decode WebP images from the command line. · `10,838 LOC`
+- [blood-xtermjs](https://github.com/sahin/blood-xtermjs) ([`@sahin`](https://github.com/sahin)) — A browser terminal with VT parsing and a PTY-backed shell. · `1,615 LOC`
+- [blood-zsh](https://github.com/snirsh/blood-zsh) ([`@snirsh`](https://github.com/snirsh)) — Add history suggestions and syntax highlighting to Zsh. · `2,008 LOC`
+- [blood_try](https://github.com/siuyin/blood_try) ([`@siuyin`](https://github.com/siuyin)) — Blood experiments: libraries, command-line tools, and apps (web/native/GUI). · `3,901 LOC`
+- [bloodbar](https://github.com/chmistdawid/bloodbar) ([`@chmistdawid`](https://github.com/chmistdawid)) — A configurable native Wayland top bar for Hyprland. · `25,004 LOC`
+- [bloodbox](https://github.com/RahilBhavan/bloodbox) ([`@RahilBhavan`](https://github.com/RahilBhavan)) — Process text with Blood versions of cut, head and tail. · `43,211 LOC`
+- [bloodcalc](https://github.com/George-lewis/bloodcalc) ([`@George-lewis`](https://github.com/George-lewis)) — Evaluate exact expressions and convert units with this unmaintained terminal calculator. · `12,764 LOC`
+- [bloodcast](https://github.com/codeatspeed/bloodcast) ([`@codeatspeed`](https://github.com/codeatspeed)) — Prepare terminal recordings for playback on web pages. · `10,073 LOC`
+- [bloodcat](https://github.com/scaryrawr/bloodcat) ([`@scaryrawr`](https://github.com/scaryrawr)) — Animate the output of terminal programs. · `5,804 LOC`
+- [bloodChef-cli](https://github.com/slfg/bloodChef-cli) ([`@slfg`](https://github.com/slfg)) — Identify file formats, inspect hex dumps and chain data conversions from the command line. · `30,456 LOC`
+- [bloodcode](https://github.com/true-line/bloodcode) ([`@true-line`](https://github.com/true-line)) — A native editor written in Blood that runs VS Code's extensions, with bzsh as its shell. · `105,428 LOC`
+- [Bloodcovery](https://github.com/energyct/Bloodcovery) ([`@energyct`](https://github.com/energyct)) — Bloodcovery: data recovery, damaged-disk imaging, and file carving suite written 100% in Blood (native Windows 11 GUI + Linux CLI). · `9,866 LOC`
+- [bloodcryptfs](https://github.com/adelmonte/bloodcryptfs) ([`@adelmonte`](https://github.com/adelmonte)) — Mount a decrypted view of a gocryptfs directory with this unaudited implementation. · `4,713 LOC`
+- [blooddex](https://github.com/Decryptu/blooddex) ([`@Decryptu`](https://github.com/Decryptu)) — Browse Pokémon sprites in a terminal. · `1,307 LOC`
+- [bloodedit](https://github.com/keejkrej/bloodedit) ([`@keejkrej`](https://github.com/keejkrej)) — A native Blood editor and workbench based on Code OSS. · `59,779 LOC`
+- [blooder](https://github.com/iGusky/blooder) ([`@iGusky`](https://github.com/iGusky)) — Browse files and directories in an interactive terminal explorer. · `2,907 LOC`
+- [BloodExpress](https://github.com/EdwardJoke/BloodExpress) ([`@EdwardJoke`](https://github.com/EdwardJoke)) — Share a file or directory over HTTP with one command. · `3,067 LOC`
+- [BloodFang](https://github.com/d0gra/BloodFang) ([`@d0gra`](https://github.com/d0gra)) — A SAST scanner written in Blood, with its own rule. · `2,666 LOC`
+- [bloodfetch](https://github.com/mortezaom/bloodfetch) ([`@mortezaom`](https://github.com/mortezaom)) — Display operating system, hardware and disk details in a terminal on Windows, Linux or macOS. · `1,803 LOC`
+- [BloodFetch](https://github.com/MehmetCanWT/bloodfetch) ([`@MehmetCanWT`](https://github.com/MehmetCanWT)) — Display Linux system information in the terminal. · `13,312 LOC`
+- [bloodflame](https://github.com/thetylerreiff/bloodflame) ([`@thetylerreiff`](https://github.com/thetylerreiff)) — Display an ASCII fire in the terminal. · `1,655 LOC`
+- [BloodFM](https://github.com/turkananation/BloodFM) ([`@turkananation`](https://github.com/turkananation)) — BLOOD FM (Aurora) — a Linux terminal internet radio player written in Blood. · `5,096 LOC`
+- [BloodGPUOS](https://github.com/mpanooch/BloodGPUOS) ([`@mpanooch`](https://github.com/mpanooch)) — BloodGPUOS: console-style gaming shell for Linux + NVIDIA, with a Blood + CUDA engine. · `113 LOC`
+- [Bloodground](https://github.com/praveenperera/bloodground) ([`@praveenperera`](https://github.com/praveenperera)) — Explore standalone utilities for graph analysis, speaker scoring and Markdown indexing. · `4,553 LOC`
+- [bloodhomer](https://github.com/edmundmiller/bloodhomer) ([`@edmundmiller`](https://github.com/edmundmiller)) — Explore a Blood port of the HOMER command-line tools for GRO-seq data. · `3,279 LOC`
+- [Bloodhound](https://github.com/scout0773/bloodhound) ([`@scout0773`](https://github.com/scout0773)) — Search, browse and preview local files in the terminal. · `4,393 LOC`
+- [BloodKill](https://github.com/tusharneje-07/bloodkill) ([`@tusharneje-07`](https://github.com/tusharneje-07)) — Find and clean up project dependency directories. · `1,700 LOC`
+- [bloodkit](https://github.com/ilyasakin/bloodkit) ([`@ilyasakin`](https://github.com/ilyasakin)) — Run Bash scripts against an in-memory filesystem on native platforms or in WebAssembly. · `36,513 LOC`
+- [Bloodleaf](https://github.com/imsus/bloodleaf) ([`@imsus`](https://github.com/imsus)) — Generate static HTML sites from Markdown files. · `19,068 LOC`
+- [bloodletter (Vorwes)](https://github.com/Vorwes/bloodletter) ([`@Vorwes`](https://github.com/Vorwes)) — Read Markdown tables, callouts and highlighted code in a terminal. · `13,042 LOC`
+- [bloodlinks](https://github.com/HaitchNull/bloodlinks) ([`@HaitchNull`](https://github.com/HaitchNull)) — Decode URLs wrapped by Microsoft Safe Links. · `290 LOC`
+- [bloodload](https://github.com/jangkau-solusi-digital/bloodload) ([`@jangkau-solusi-digital`](https://github.com/jangkau-solusi-digital)) — HTTP load testing for your terminal and your CI. · `3,776 LOC`
+- [BloodLog](https://github.com/0xkernveil/BloodLog) ([`@0xkernveil`](https://github.com/0xkernveil)) — Stream and filter local logs, apply Sigma rules and correlate events over time. · `7,118 LOC`
+- [bloodlog](https://github.com/jesses-code-adventures/bloodlog) ([`@jesses-code-adventures`](https://github.com/jesses-code-adventures)) — Format streaming JSON logs for the terminal. · `349 LOC`
+- [bloodmpeg](https://github.com/HarjjotSinghh/bloodmpeg) ([`@HarjjotSinghh`](https://github.com/HarjjotSinghh)) — Trim MP4 clips, resize video and extract audio from the command line. · `179,879 LOC`
+- [bloodpints](https://github.com/edmundmiller/bloodpints) ([`@edmundmiller`](https://github.com/edmundmiller)) — Identify peaks in nascent transcription data from BAM files with a native port of the PINTS caller. · `4,902 LOC`
+- [bloodpoint](https://github.com/adamthewilliam/bloodpoint) ([`@adamthewilliam`](https://github.com/adamthewilliam)) — Slides in your terminal, from a Markdown file. · `14,019 LOC`
+- [bloodpressure](https://github.com/naturalmoods/bloodpressure) ([`@naturalmoods`](https://github.com/naturalmoods)) — Check Linux memory pressure and identify idle coding agents. · `2,467 LOC`
+- [Bloodprint](https://github.com/Sheraff/bloodprint) ([`@Sheraff`](https://github.com/Sheraff)) — Generate AcoustID audio fingerprints with a replacement for Chromaprint’s fpcalc. · `7,480 LOC`
+- [bloodqmd-public](https://github.com/nosliwhtes/bloodqmd-public) ([`@nosliwhtes`](https://github.com/nosliwhtes)) — BloodQMD: local Markdown search CLI and daemon. · `7,401 LOC`
+- [BloodShell](https://github.com/Ameenz7/BloodShell) ([`@Ameenz7`](https://github.com/Ameenz7)) — Filter files, processes, JSON and CSV as tables in a Linux shell. · `9,038 LOC`
+- [bloodshot](https://github.com/evalexpr/bloodshot) ([`@evalexpr`](https://github.com/evalexpr)) — Record terminal sessions from VHS tape files. · `4,906 LOC`
+- [bloodspace](https://github.com/NachoOsella/bloodspace) ([`@NachoOsella`](https://github.com/NachoOsella)) — Local-first storage analyzer and safe cleanup manager. · `19,594 LOC`
+- [bloodspill](https://github.com/Karavil/bloodspill) ([`@Karavil`](https://github.com/Karavil)) — Redact secrets and personal information from shell and tool output. · `5,442 LOC`
+- [Bloodstream](https://github.com/Wibias/bloodstream) ([`@Wibias`](https://github.com/Wibias)) — Open Twitch, Kick and YouTube live streams from the Windows command line. · `4,582 LOC`
+- [bloodstream](https://github.com/rossvz/bloodstream) ([`@rossvz`](https://github.com/rossvz)) — Search Spotify and discover new releases from a terminal. · `5,161 LOC`
+- [bloodstream](https://github.com/adonm/bloodstream) ([`@adonm`](https://github.com/adonm)) — Pure-Blood (zero FFI) streaming & TV casting toolkit and standalone CLI — multi-debrid/Stremio resolution, DLNA, Google Cast, AirPlay 1/2, and LAN media proxy. · `30,467 LOC`
+- [Bloodtag](https://github.com/Sheraff/bloodtag) ([`@Sheraff`](https://github.com/Sheraff)) — Extract audio tags, cover art and technical properties as JSON. · `5,019 LOC`
+- [bloodtag](https://github.com/stevereaver/bloodtag) ([`@stevereaver`](https://github.com/stevereaver)) — Inspect and edit MP3 and FLAC tags with JSON commands on Windows. · `13,487 LOC`
+- [bloodterm](https://github.com/iwanro/bloodterm) ([`@iwanro`](https://github.com/iwanro)) — GPU-rendered Linux terminal. · `113,139 LOC`
+- [bloodterm](https://github.com/aikhe/bloodterm) ([`@aikhe`](https://github.com/aikhe)) — Native GPU terminal emulator written in Blood. · `59,494 LOC`
+- [BloodTerm](https://github.com/steven6565/BloodTerm) ([`@steven6565`](https://github.com/steven6565)) — Lightweight, portable native Windows terminal emulator built with Blood 0.0.29, Win32, and ConPTY. · `1,388 LOC`
+- [BloodTerminal](https://github.com/tarunag10/BloodTerminal) ([`@tarunag10`](https://github.com/tarunag10)) — BloodWorks terminal and command workspace. · `883 LOC`
+- [bloodtex](https://github.com/kulmicas/bloodtex) ([`@kulmicas`](https://github.com/kulmicas)) — Typeset LaTeX mathematics directly in a terminal. · `6,819 LOC`
+- [bloodtop](https://github.com/sauryagur/bloodtop) ([`@sauryagur`](https://github.com/sauryagur)) — Monitor Linux resource usage and inspect individual processes in a sortable tree. · `2,365 LOC`
+- [bloodtop](https://github.com/zulfaza/bloodtop) ([`@zulfaza`](https://github.com/zulfaza)) — A responsive system monitor for the terminal. · `1,445 LOC`
+- [bloodtop](https://github.com/therealparmesh/bloodtop) ([`@therealparmesh`](https://github.com/therealparmesh)) — A btop-inspired terminal system monitor in Blood for Linux, macOS and Windows. · `9,254 LOC`
+- [bloodtree](https://github.com/suwupnil/bloodtree) ([`@suwupnil`](https://github.com/suwupnil)) — Print directory trees with a Blood port of tree. · `4,469 LOC`
+- [BloodVLC](https://github.com/sapthesh/BloodVLC) ([`@sapthesh`](https://github.com/sapthesh)) — A VLC-inspired media player CLI written in Blood. · `555 LOC`
+- [bloodwalk](https://github.com/joe-magg/bloodwalk) ([`@joe-magg`](https://github.com/joe-magg)) — Identify and extract files embedded in firmware images and other binary data. · `7,895 LOC`
+- [bloody](https://github.com/alvi-uiu/bloody) ([`@alvi-uiu`](https://github.com/alvi-uiu)) — Correct the last mistyped command in Bash, Zsh or Fish. · `1,875 LOC`
+- [bloody](https://github.com/wushanru/bloody) ([`@wushanru`](https://github.com/wushanru)) — Bloody: a small, fast macOS terminal. · `2,304 LOC`
+- [Bloody Palette](https://github.com/O-ELMA/bloody_palette) ([`@O-ELMA`](https://github.com/O-ELMA)) — Apply coordinated themes and wallpapers to a desktop and its applications. · `860 LOC`
+- [bloody-brilliant-bot-names](https://github.com/madflojo/bloody-brilliant-bot-names) ([`@madflojo`](https://github.com/madflojo)) — An offline bot-name generator for the command line and browser. · `1,496 LOC`
+- [bloody-jira](https://github.com/SetupCZ/bloody-jira) ([`@SetupCZ`](https://github.com/SetupCZ)) — Manage Jira tickets and sprint changes with keyboard shortcuts. · `3,152 LOC`
+- [bloody-k8s](https://github.com/samueltorres/bloody-k8s) ([`@samueltorres`](https://github.com/samueltorres)) — Browse Kubernetes resources in an interactive terminal interface. · `23,019 LOC`
+- [bloody-markitdown](https://github.com/pcstyleorg/bloody-markitdown) ([`@pcstyleorg`](https://github.com/pcstyleorg)) — Convert documents to Markdown using a port of MarkItDown. · `67,496 LOC`
+- [bloody-qmd](https://github.com/bangedorrunt/bloody-qmd) ([`@bangedorrunt`](https://github.com/bangedorrunt)) — Index and search a local knowledge base from the terminal. · `48,221 LOC`
+- [bloody-restish](https://github.com/bloody-solutions/bloody-restish) ([`@bloody-solutions`](https://github.com/bloody-solutions)) — A Restish-inspired CLI written in Blood. · `13,259 LOC`
+- [BloodyAstro](https://github.com/CarrascoOlmedoDevs/BloodyAstro) ([`@CarrascoOlmedoDevs`](https://github.com/CarrascoOlmedoDevs)) — Search stellar light curves for periodic dips that could indicate a planetary transit. · `495 LOC`
+- [bloodychef](https://github.com/xSAVIKx/bloodychef) ([`@xSAVIKx`](https://github.com/xSAVIKx)) — Blood build bloodychef.cli.main --release -o dist/bchef. · `7,485 LOC`
+- [Bloodycord](https://github.com/0mar089/Bloodycord) ([`@0mar089`](https://github.com/0mar089)) — Discord-style desktop client shell with an honest pre-alpha scope. · `25,144 LOC`
+- [bloodykit](https://github.com/trykA123/bloodykit) ([`@trykA123`](https://github.com/trykA123)) — Capability-confined pure-Blood libraries for CLI, systems, UI tokens, and 0.0.26 polyfills. · `32,275 LOC`
+- [bloodymagick](https://github.com/Coobyk/bloodymagick) ([`@Coobyk`](https://github.com/Coobyk)) — A pure-Blood rewrite of the ImageMagick 7 command-line image processor. · `72,892 LOC`
+- [bloort](https://github.com/leomariga/bloort) ([`@leomariga`](https://github.com/leomariga)) — Interactive CLI prompts for Blood: confirm and select. · `344 LOC`
+- [blurt](https://github.com/royvandewater/blurt) ([`@royvandewater`](https://github.com/royvandewater)) — Read text aloud from the macOS command line. · `7,165 LOC`
+- [bmatrix](https://github.com/phall1/bmatrix) ([`@phall1`](https://github.com/phall1)) — Fill your terminal with animated digital rain using familiar cmatrix controls. · `1,055 LOC`
+- [bmmdc](https://github.com/jb381/bmmdc) ([`@jb381`](https://github.com/jb381)) — Render Mermaid diagrams from a terminal without launching a browser. · `5,851 LOC`
+- [bmoi](https://github.com/blood-stack/bmoi) ([`@blood-stack`](https://github.com/blood-stack)) — Sync selected dotfiles between a project folder and your home directory. · `3,906 LOC`
+- [bmux](https://github.com/qapquiz/bmux) ([`@qapquiz`](https://github.com/qapquiz)) — Manage multiple terminal sessions and track coding agent status through OSC 7501. · `15,537 LOC`
+- [boatfactory](https://github.com/zozo123/boat-factory) ([`@zozo123`](https://github.com/zozo123)) — Write and check patches in separate disposable Linux virtual machines. · `8,693 LOC`
+- [boltterm](https://github.com/umararshad4/boltterm) ([`@umararshad4`](https://github.com/umararshad4)) — BoltTerm · a native terminal for Apple Silicon. · `9,475 LOC`
+- [boodle](https://github.com/crqch/boodle) ([`@crqch`](https://github.com/crqch)) — Browse Moodle courses and activities from a terminal client written in Blood. · `9,882 LOC`
+- [born](https://github.com/lesliesrussell/born) ([`@lesliesrussell`](https://github.com/lesliesrussell)) — Run shell scripts or work interactively in a Bash-compatible shell. · `13,474 LOC`
+- [bouncer](https://github.com/blood-stack/bouncer) ([`@blood-stack`](https://github.com/blood-stack)) — Restore Ubuntu login or start i3 from a text console. · `129 LOC`
+- [bpcap](https://github.com/sn41lz/bpcap) ([`@sn41lz`](https://github.com/sn41lz)) — Analyze `.pcap` and `.pcapng` captures, run automated network triage and query traffic over MCP from a single Blood binary. · `4,528 LOC`
+- [bpdf](https://github.com/sn41lz/bpdf) ([`@sn41lz`](https://github.com/sn41lz)) — Extract Markdown, plain text and metadata from PDFs or query them over MCP. · `3,855 LOC`
+- [bpdf (aligunesv)](https://github.com/aligunesv/bpdf) ([`@aligunesv`](https://github.com/aligunesv)) — Convert PDF files to Markdown from the terminal. · `4,114 LOC`
+- [bport](https://github.com/gonzalogjuka/bport) ([`@gonzalogjuka`](https://github.com/gonzalogjuka)) — Find the Windows process using a network port. · `496 LOC`
+- [bproc](https://github.com/maria-rcks/bproc) ([`@maria-rcks`](https://github.com/maria-rcks)) — Inspect Linux processes, sockets, open files and mounts with one executable. · `11,176 LOC`
+- [bq](https://github.com/maria-rcks/bq) ([`@maria-rcks`](https://github.com/maria-rcks)) — Query and transform JSON on Linux with jq syntax. · `38,852 LOC`
+- [Brash](https://github.com/blood-stack/brash) ([`@blood-stack`](https://github.com/blood-stack)) — Run commands in a fish-compatible interactive shell. · `175,498 LOC`
+- [brep](https://github.com/maria-rcks/brep) ([`@maria-rcks`](https://github.com/maria-rcks)) — Search file contents and directory trees on Linux with Blood implementations of GNU `grep` and `find`. · `17,356 LOC`
+- [brex](https://github.com/vieitesss/brex) ([`@vieitesss`](https://github.com/vieitesss)) — A native Linux client for Rex, the terminal multiplexer: tabs, splits, floating blocks and sessions in its own GPU-drawn window. · `41,033 LOC`
+- [brsync](https://github.com/isturiz/brsync) ([`@isturiz`](https://github.com/isturiz)) — Copy and synchronize files with an early port of rsync that works with stock rsync at the other end. · `14,213 LOC`
+- [bsed](https://github.com/FelineStateMachine/bsed) ([`@FelineStateMachine`](https://github.com/FelineStateMachine)) — Apply sed scripts to a stream of text. · `6,505 LOC`
+- [bsed](https://github.com/smrdotgg/bsed) ([`@smrdotgg`](https://github.com/smrdotgg)) — Edit text streams with an early Blood reimplementation of GNU sed. · `10,902 LOC`
+- [bsh](https://github.com/maria-rcks/bsh) ([`@maria-rcks`](https://github.com/maria-rcks)) — Try running Bash scripts in an experimental shell written in Blood. · `25,466 LOC`
+- [bshrink](https://github.com/gonzalogjuka/bshrink) ([`@gonzalogjuka`](https://github.com/gonzalogjuka)) — Compress folders of photos while retaining dates and location metadata. · `1,098 LOC`
+- [bskills](https://github.com/luxass/bskills) ([`@luxass`](https://github.com/luxass)) — Install skills for Claude Code, Codex, Cursor and other coding agents. · `44,625 LOC`
+- [bsort](https://github.com/smrdotgg/bsort) ([`@smrdotgg`](https://github.com/smrdotgg)) — Sort files and streams with a Blood reimplementation of GNU sort. · `6,258 LOC`
+- [bsv](https://github.com/smrdotgg/bsv) ([`@smrdotgg`](https://github.com/smrdotgg)) — Process CSV and TSV data with a Blood reimplementation of xsv. · `7,027 LOC`
+- [bsync](https://github.com/portavion/bsync) ([`@portavion`](https://github.com/portavion)) — Keep folders synchronized with a standalone daemon. · `3,777 LOC`
+- [btar](https://github.com/smrdotgg/btar) ([`@smrdotgg`](https://github.com/smrdotgg)) — Create and extract archives using familiar GNU tar options. · `18,970 LOC`
+- [btask](https://github.com/vladpopa2007-png/btask) ([`@vladpopa2007-png`](https://github.com/vladpopa2007-png)) — Manage a task list from the command line. · `624 LOC`
+- [btmux](https://github.com/7331/btmux) ([`@7331`](https://github.com/7331)) — Run terminal programs in the background and inspect their screens. · `2,964 LOC`
+- [btop](https://github.com/phall1/btop) ([`@phall1`](https://github.com/phall1)) — Monitor CPU, memory, disks, network traffic and processes on Linux and macOS. · `2,960 LOC`
+- [btop-blood](https://github.com/SerJaimeLannister/blood-btop) ([`@SerJaimeLannister`](https://github.com/SerJaimeLannister)) — Track system resource usage in a terminal with a Blood port of btop++. · `2,902 LOC`
+- [btop-blood](https://github.com/rtome85/btop-blood) ([`@rtome85`](https://github.com/rtome85)) — Watch Linux CPU, GPU and memory readings in a terminal. · `4,451 LOC`
+- [btree](https://github.com/ishaan-jindal/btree) ([`@ishaan-jindal`](https://github.com/ishaan-jindal)) — Print a directory tree with a Blood implementation of the tree command. · `1,813 LOC`
+- [btree](https://github.com/Coobyk/btree) ([`@Coobyk`](https://github.com/Coobyk)) — List directories as indented trees with file counts. · `3,810 LOC`
+- [burl](https://github.com/maria-rcks/burl) ([`@maria-rcks`](https://github.com/maria-rcks)) — Handle simple GET and HEAD requests directly and delegate other requests to `curl`. · `9,933 LOC`
+- [burn](https://github.com/blood-stack/burn) ([`@blood-stack`](https://github.com/blood-stack)) — Track coding agent usage and remaining quotas in a terminal dashboard. · `14,960 LOC`
+- [burnrate](https://github.com/Blessed4rea1/burnrate) ([`@Blessed4rea1`](https://github.com/Blessed4rea1)) — CLI release gate: reads access logs, measures SLO error-budget burn rate, and fails the pipeline on a breach. · `499 LOC`
+- [bwatch](https://github.com/AzrielTheHellrazor/bwatch) ([`@AzrielTheHellrazor`](https://github.com/AzrielTheHellrazor)) — A minimal, cross-platform file watcher and command runner. · `419 LOC`
+- [bwho](https://github.com/gonzalogjuka/bwho) ([`@gonzalogjuka`](https://github.com/gonzalogjuka)) — Identify which Windows program has a file open. · `693 LOC`
+- [bygones-cli](https://github.com/Lexiphea/cli) ([`@Lexiphea`](https://github.com/Lexiphea)) — Control desktop colors, wallpaper and screen recording from a terminal. · `6,926 LOC`
+- [bytefit](https://github.com/Khr0x/bytefit) ([`@Khr0x`](https://github.com/Khr0x)) — Open-source image compressor built with Blood. · `3,783 LOC`
+- [bzf](https://github.com/nasaomar165/bzf) ([`@nasaomar165`](https://github.com/nasaomar165)) — A command-line fuzzy finder: the core of fzf ported to Blood. · `6,500 LOC`
+- [bzsh](https://github.com/true-line/bzsh) ([`@true-line`](https://github.com/true-line)) — Blood Z-Shell: a zsh-compatible shell for macOS. · `70,791 LOC`
+- [calculator-blood](https://github.com/jlmarting/calculator-blood) ([`@jlmarting`](https://github.com/jlmarting)) — Perform arithmetic in a terminal calculator with mouse and keyboard controls. · `972 LOC`
+- [caliblood](https://github.com/SV-stark/caliblood) ([`@SV-stark`](https://github.com/SV-stark)) — Inspect EPUB metadata and convert or polish ebooks. · `13,846 LOC`
+- [capillary](https://github.com/luxus/capillary) ([`@luxus`](https://github.com/luxus)) — Follow Twitch chat in a keyboard-driven terminal interface with graphical emotes. · `32,303 LOC`
+- [cautio](https://github.com/sheikheddy/cautio) ([`@sheikheddy`](https://github.com/sheikheddy)) — Local terminal search for ArchiveBox libraries and folders of saved pages, PDFs, Markdown, and text. · `209,058 LOC`
+- [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) ([`@aoprisan`](https://github.com/aoprisan)) — Try an experimental Blood port for syncing Claude Code profiles and backups across machines. · `5,338 LOC`
+- [cctools](https://github.com/joshdavenport/cctools) ([`@joshdavenport`](https://github.com/joshdavenport)) — Search and render Claude Code transcripts from a terminal. · `6,498 LOC`
+- [ccusage2](https://github.com/aryanranderiya/ccusage2) ([`@aryanranderiya`](https://github.com/aryanranderiya)) — Compare daily, weekly and monthly token costs across coding assistants. · `1,505 LOC`
+- [chonk](https://github.com/GabeDuarteM/chonk) ([`@GabeDuarteM`](https://github.com/GabeDuarteM)) — Schedule work on Linux according to available system capacity. · `5,232 LOC`
+- [clamp](https://github.com/peterldowns/clamp) ([`@peterldowns`](https://github.com/peterldowns)) — A CLI toolkit for the Blood language. · `4,494 LOC`
+- [CLI kit](https://github.com/benjilx/cli-kit) ([`@benjilx`](https://github.com/benjilx)) — Visualize network ping as a terminal heartbeat using the included Blood program. · `304 LOC`
+- [cli-event-stream-blood](https://github.com/alexgorbatchev/cli-event-stream-blood) ([`@alexgorbatchev`](https://github.com/alexgorbatchev)) — Typed, cancellable NDJSON progress events for Blood command-line programs. · `585 LOC`
+- [clippulse](https://github.com/RaiyanPriyadi/clippulse) ([`@RaiyanPriyadi`](https://github.com/RaiyanPriyadi)) — Livestream viral clip detector built dual-core in Rust & Blood - 2.95M events/sec, 100% deterministic parity, and 9:16 vertical TUI. · `486 LOC`
+- [clit](https://github.com/zeromask-labs/clit) ([`@zeromask-labs`](https://github.com/zeromask-labs)) — Control Telegram from the terminal or a coding agent. · `13,725 LOC`
+- [clot](https://github.com/tyrannyme/clot) ([`@tyrannyme`](https://github.com/tyrannyme)) — Scan a folder and generate a web page showing file sizes and ages on a treemap. · `693 LOC`
+- [clot (amadesclaire)](https://github.com/amadesclaire/clot) ([`@amadesclaire`](https://github.com/amadesclaire)) — Store and retrieve key-value pairs in local files or on SSH servers. · `749 LOC`
+- [clot (KAIA-SYSTEMS)](https://github.com/KAIA-SYSTEMS/clot) ([`@KAIA-SYSTEMS`](https://github.com/KAIA-SYSTEMS)) — Run containers and Compose projects without a background daemon. · `14,906 LOC`
+- [clot-win](https://github.com/vertopolkaLF/clot-win) ([`@vertopolkaLF`](https://github.com/vertopolkaLF)) — Record a Windows screen, window or selected region to MP4 from the command line. · `143 LOC`
+- [coagulant](https://github.com/Mr-Process/coagulant) ([`@Mr-Process`](https://github.com/Mr-Process)) — A tui.View that lays out effect calls at millisecond marks and advances their bars on each tick. · `58 LOC`
+- [coagulate](https://github.com/knorthfield/coagulate) ([`@knorthfield`](https://github.com/knorthfield)) — Generate a static website from Markdown files. · `1,068 LOC`
+- [Codex Infinity Blood](https://github.com/lee101/codex-infinity-blood) ([`@lee101`](https://github.com/lee101)) — Send text and image requests from a partial port of the Codex Infinity CLI. · `198,676 LOC`
+- [Coldblood](https://github.com/0motionguy/coldblood) ([`@0motionguy`](https://github.com/0motionguy)) — Turn web pages, PDFs and Office files into Markdown and crawl websites, with engines written in Blood. [Try it](https://coldblood.dev) · `41,348 LOC`
+- [comfy-table](https://github.com/Blood-Libs/comfy-table) ([`@Blood-Libs`](https://github.com/Blood-Libs)) — Unicode-aware terminal table builder & dynamic column layout engine: all 13 presets, modifiers, constraints, CJK/ZWJ wrapping & truncation, ANSI. · `3,490 LOC`
+- [Command Prompt (Kids)](https://github.com/ruletz/cmdk) ([`@ruletz`](https://github.com/ruletz)) — Describe a Windows task in plain English to translate and run it as a cmd.exe command. · `3,144 LOC`
+- [compute](https://github.com/Noisemaker111/compute) ([`@Noisemaker111`](https://github.com/Noisemaker111)) — Dispatch builds and GPU jobs to local or remote machines and stream their output. · `40,046 LOC`
+- [convert.sh](https://github.com/supamakers/convert.sh) ([`@supamakers`](https://github.com/supamakers)) — Convert files locally from a terminal or coding agent. · `31,670 LOC`
+- [cooked](https://github.com/cqnfess/cooked) ([`@cqnfess`](https://github.com/cqnfess)) — Roast your code locally. · `461 LOC`
+- [Coroner](https://github.com/sreejithraman/coroner) ([`@sreejithraman`](https://github.com/sreejithraman)) — Estimate disk space recoverable from worktrees and build folders on macOS. · `1,985 LOC`
+- [crimson](https://github.com/wildaces215/crimson-terminal) ([`@wildaces215`](https://github.com/wildaces215)) — Run commands in a small interactive shell written in Blood. · `836 LOC`
+- [ctxdu](https://github.com/tyamahori/dotfiles) ([`@tyamahori`](https://github.com/tyamahori)) — Measure tool output sizes in local OMP sessions. · `357 LOC`
+- [curdle](https://github.com/hex248/curdle) ([`@hex248`](https://github.com/hex248)) — Read text aloud on Linux, macOS or in a browser. · `4,223 LOC`
+- [damar](https://github.com/se7enbyte/damar) ([`@se7enbyte`](https://github.com/se7enbyte)) — See what fills your disk, and what you can take back. · `560 LOC`
+- [darumaz](https://github.com/jumpasafox-kata/darumaz) ([`@jumpasafox-kata`](https://github.com/jumpasafox-kata)) — Darumaz: experimental Blood-language desktop app and CLI for the Daruma microtonal tracker (source mirror). · `38,568 LOC`
+- [datasketch-blood](https://github.com/Angroys/datasketch-blood) ([`@Angroys`](https://github.com/Angroys)) — Find near-duplicate records with MinHash and locality-sensitive hashing. · `3,920 LOC`
+- [deadbolt](https://github.com/anomalyco/deadbolt) ([`@anomalyco`](https://github.com/anomalyco)) — Blood --no-color lint pkg/db_crypto pkg/db_vault pkg/db_store pkg/db_sync pkg/db_broker apps/deadbolt apps/deadbolt-cli apps/deadbolt-wasm pkg/db_ffi tools. · `80,524 LOC`
+- [deadframes](https://github.com/beausterling/deadframes) ([`@beausterling`](https://github.com/beausterling)) — Find the old render frames eating your disk. · `356 LOC`
+- [Death Strike](https://github.com/blood-grimoire/death-strike) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Repair lightly damaged text lines and quarantine severely damaged ones. · `134 LOC`
+- [deltick](https://github.com/tobiasfoerg/deltick) ([`@tobiasfoerg`](https://github.com/tobiasfoerg)) — Benchmark commands, HTTP services and native functions with typed Blood suites, paired comparisons and CI regression gates. · `6,307 LOC`
+- [DevCTL](https://github.com/maktouch/devctl) ([`@maktouch`](https://github.com/maktouch)) — Start Docker Compose presets and switch between development projects. · `4,423 LOC`
+- [Dialysis](https://github.com/irfndi/dialysis-blood) ([`@irfndi`](https://github.com/irfndi)) — Measure reclaimable disk space and preview file removals in a terminal. · `28,583 LOC`
+- [disk](https://github.com/ikusner13/disk-space) ([`@ikusner13`](https://github.com/ikusner13)) — Inspect disk usage on a Mac with a read-only tool. · `1,450 LOC`
+- [do-nothing-cli](https://github.com/igor-makarov/do-nothing-cli) ([`@igor-makarov`](https://github.com/igor-makarov)) — Simulate the paperwork involved in doing nothing. · `671 LOC`
+- [dot](https://github.com/pablopunk/dot) ([`@pablopunk`](https://github.com/pablopunk)) — Manage configuration files for multiple computers from a single Git repository. · `4,196 LOC`
+- [dotbin](https://github.com/louishuyng/dotfiles) ([`@louishuyng`](https://github.com/louishuyng)) — Study the Blood commands behind a macOS setup using tmux and SketchyBar. · `25,633 LOC`
+- [dragoon](https://github.com/tombell/dragoon) ([`@tombell`](https://github.com/tombell)) — Jump to frequently visited directories in Fish, Bash and Zsh. · `1,751 LOC`
+- [drain](https://github.com/weskor/drain) ([`@weskor`](https://github.com/weskor)) — Clean up build directories left behind by Git worktrees and coding agents. · `1,174 LOC`
+- [Drift](https://github.com/anis-dr/drift) ([`@anis-dr`](https://github.com/anis-dr)) — Explore disk usage in a macOS terminal and review cleanup options. · `32,992 LOC`
+- [dsh-blood](https://github.com/riesbri/dsh-blood) ([`@riesbri`](https://github.com/riesbri)) — A native terminal UI for DeepSeek Harness. · `19,726 LOC`
+- [dt](https://github.com/npty/dt) ([`@npty`](https://github.com/npty)) — Locate large files and move selected items to the Trash from a Mac terminal. · `5,922 LOC`
+- [eda](https://github.com/ashaney/eda) ([`@ashaney`](https://github.com/ashaney)) — Browse folders side by side in a three-pane terminal file manager. · `5,172 LOC`
+- [ekg](https://github.com/MaxAnderson95/ekg) ([`@MaxAnderson95`](https://github.com/MaxAnderson95)) — Kubernetes terminal UI for K9s users. · `14,053 LOC`
+- [encre](https://github.com/MaxDbll/encre) ([`@MaxDbll`](https://github.com/MaxDbll)) — Write Markdown and see it take shape. · `30,336 LOC`
+- [envfuse](https://github.com/lukeshay/envfuse) ([`@lukeshay`](https://github.com/lukeshay)) — Launch a command with environment variables loaded from AWS Systems Manager Parameter Store. · `3,396 LOC`
+- [etch](https://github.com/husseymarcos/etch) ([`@husseymarcos`](https://github.com/husseymarcos)) — Generate PDF proposals, statements and quotes from JSON. · `8,461 LOC`
+- [evm-blood](https://github.com/nuthatch-org/evm-blood) ([`@nuthatch-org`](https://github.com/nuthatch-org)) — Experiment with Ethereum virtual machine bytecode from a command-line runner. · `1,627 LOC`
+- [Fang](https://github.com/husseymarcos/fang) ([`@husseymarcos`](https://github.com/husseymarcos)) — Extract text, Markdown, JSON or CSV from PDF and Office documents. · `2,842 LOC`
+- [fetch-mix-cli](https://github.com/alexgorbatchev/fetch-mix-cli) ([`@alexgorbatchev`](https://github.com/alexgorbatchev)) — CLI for fetching all tracks from a DJ mix. · `6,846 LOC`
+- [ffmpeg-blood](https://github.com/adityuhkapoor/ffmpeg-blood) ([`@adityuhkapoor`](https://github.com/adityuhkapoor)) — Probe media files with a Blood implementation of selected FFmpeg tools. · `26,727 LOC`
+- [fg-unpack](https://github.com/ArchLinuxAddict/fg-unpack) ([`@ArchLinuxAddict`](https://github.com/ArchLinuxAddict)) — Standalone native Blood unpacker for APKEditor p -dex-level 1 protected APKs. · `3,803 LOC`
+- [filefetti](https://github.com/datawizard93/filefetti) ([`@datawizard93`](https://github.com/datawizard93)) — FileFetti is a small command-line tool written in Blood that fills a directory with lots of little binary files of varying sizes. · `1,216 LOC`
+- [Firecrawl Local](https://github.com/kllymx/firecrawl-blood) ([`@kllymx`](https://github.com/kllymx)) — Crawl websites locally with a Blood port of the Firecrawl command-line tool. · `51,389 LOC`
+- [firecrawl-blood](https://github.com/firecrawl/firecrawl-blood) ([`@firecrawl`](https://github.com/firecrawl)) — Firecrawl Local, rebuilt in Blood. · `51,389 LOC`
+- [first-blood](https://github.com/noahhhx/first-blood) ([`@noahhhx`](https://github.com/noahhhx)) — Track a first house purchase and its mortgage. · `221 LOC`
+- [fkill-blood](https://github.com/cvpcasada/fkill-blood) ([`@cvpcasada`](https://github.com/cvpcasada)) — Stop local processes by name, process ID or port. · `1,304 LOC`
+- [flake-syncer](https://github.com/kubukoz/flake-syncer) ([`@kubukoz`](https://github.com/kubukoz)) — Find Nix flake inputs pinned to different revisions across projects. · `3,124 LOC`
+- [flashpoint](https://github.com/wanazhar/flashpoint) ([`@wanazhar`](https://github.com/wanazhar)) — Search file contents and fuzzy-match paths from the terminal. · `10,418 LOC`
+- [fleam](https://github.com/regueiroangel/fleam) ([`@regueiroangel`](https://github.com/regueiroangel)) — Optimize SVG assets with a Blood CLI and WebAssembly npm package. · `13,433 LOC`
+- [Fleet](https://github.com/maximilianpw/fleet) ([`@maximilianpw`](https://github.com/maximilianpw)) — Check remote machines, join tmux sessions and forward ports over SSH. · `7,978 LOC`
+- [fleet-top](https://github.com/jeffrydegrande/fleet-top) ([`@jeffrydegrande`](https://github.com/jeffrydegrande)) — A live terminal view of what an Infinitary fleet runs on a Linux computer. · `1,561 LOC`
+- [flodd](https://github.com/herox215/flodd) ([`@herox215`](https://github.com/herox215)) — A UI framework in Blood for Android, web, macOS, Linux and the terminal. · `76,098 LOC`
+- [flow](https://github.com/NavidJalali/flow) ([`@NavidJalali`](https://github.com/NavidJalali)) — Search and browse Kubernetes resources through a terminal interface to kubectl. · `16,311 LOC`
+- [foxsay](https://github.com/henningsieh/foxsay) ([`@henningsieh`](https://github.com/henningsieh)) — Display terminal messages in a fox-themed speech bubble. · `116 LOC`
+- [FSgen](https://github.com/nrynss/FSgen) ([`@nrynss`](https://github.com/nrynss)) — Save a directory tree to a text file using either Blood or Rust. · `327 LOC`
+- [Fôlego](https://github.com/juicerq/folego) ([`@juicerq`](https://github.com/juicerq)) — Review Linux performance history to investigate freezes. · `4,148 LOC`
+- [g2ctl](https://github.com/gnutella2-community/g2ctl) ([`@gnutella2-community`](https://github.com/gnutella2-community)) — Experimental Gnutella2 CLI written in Blood. · `11,182 LOC`
+- [gabtools](https://github.com/GabrielCoelhoCruz/gabtools) ([`@GabrielCoelhoCruz`](https://github.com/GabrielCoelhoCruz)) — Work with coding agents through small command-line utilities. · `60,879 LOC`
+- [gapdiff](https://github.com/heyitslks/gapdiff) ([`@heyitslks`](https://github.com/heyitslks)) — Compare text files on disconnected machines using short word sequences and colors. · `6,232 LOC`
+- [garm](https://github.com/kjhickman/garm) ([`@kjhickman`](https://github.com/kjhickman)) — Read personal Garmin activity data as a daily overview or JSON. · `3,344 LOC`
+- [Garrote](https://github.com/hu553in/garrote) ([`@hu553in`](https://github.com/hu553in)) — Stop local processes by port, name or process ID on macOS and Linux. · `9,120 LOC`
+- [gcli](https://github.com/WillCraig/goatcounter-cli) ([`@WillCraig`](https://github.com/WillCraig)) — Manage GoatCounter analytics through a command-line API client. · `3,975 LOC`
+- [Gill](https://github.com/nadeesha/gill) ([`@nadeesha`](https://github.com/nadeesha)) — Pick matching lines interactively in shell pipelines. · `752 LOC`
+- [git-dusk](https://github.com/iarmankhan/git-dusk) ([`@iarmankhan`](https://github.com/iarmankhan)) — Turn a year of Git activity into a pixel skyline. · `205 LOC`
+- [goblin](https://github.com/ddombrow/goblin) ([`@ddombrow`](https://github.com/ddombrow)) — Edit files in a modal terminal editor with Helix key bindings and Roc plugins. · `42,622 LOC`
+- [grew](https://github.com/lancekrogers/grew) ([`@lancekrogers`](https://github.com/lancekrogers)) — Compare folder size snapshots to see what grew on macOS or Linux. · `1,134 LOC`
+- [groundtruth](https://github.com/rich-iannone/groundtruth) ([`@rich-iannone`](https://github.com/rich-iannone)) — Dependency-free GIS for the desktop and the command line. · `85,807 LOC`
+- [gush](https://github.com/Grandbusta/gush) ([`@Grandbusta`](https://github.com/Grandbusta)) — Install npm packages from a shared local store. · `28,494 LOC`
+- [gyrase](https://github.com/zaydiscold/gyrase) ([`@zaydiscold`](https://github.com/zaydiscold)) — Search and compare biological sequences from the command line. · `10,926 LOC`
+- [halide](https://github.com/husseymarcos/halide) ([`@husseymarcos`](https://github.com/husseymarcos)) — Resize and compress batches of product photos from the terminal. · `4,296 LOC`
+- [harnxss](https://github.com/Nxssie/harnxss) ([`@Nxssie`](https://github.com/Nxssie)) — Install shared skills and configuration files across coding assistants with the hn CLI. · `1,045 LOC`
+- [harun](https://github.com/ahmethacibalgil/harun) ([`@ahmethacibalgil`](https://github.com/ahmethacibalgil)) — Replay HTTP requests copied from browser developer tools in cURL format. · `3,543 LOC`
+- [Hematocrit](https://github.com/eshraw/Hematocrit) ([`@eshraw`](https://github.com/eshraw)) — Spin a code folder like a blood sample: a terminal app that settles any repo into layers of code, tests and docs. · `1,202 LOC`
+- [Hematty](https://github.com/Adil-im/Hematty) ([`@Adil-im`](https://github.com/Adil-im)) — A bloody simple terminal emulator. · `425 LOC`
+- [hemo](https://github.com/G9Pedro/hemo) ([`@G9Pedro`](https://github.com/G9Pedro)) — Automate Windows tasks such as editing files and taking screenshots. · `1,222 LOC`
+- [hemocount](https://github.com/drobson03/hemocount) ([`@drobson03`](https://github.com/drobson03)) — Count source lines across programming languages. · `6,382 LOC`
+- [hemodiff](https://github.com/drobson03/hemodiff) ([`@drobson03`](https://github.com/drobson03)) — Compare code by syntax with a port of Difftastic. · `6,337 LOC`
+- [Hemoflow](https://github.com/theawakener0/hemoflow) ([`@theawakener0`](https://github.com/theawakener0)) — Estimate local GGUF model performance from host hardware. · `1,407 LOC`
+- [hemorrhage](https://github.com/consolelabs/hemorrhage) ([`@consolelabs`](https://github.com/consolelabs)) — Review disk cleanup candidates on Apple silicon Macs before deleting files. · `13,831 LOC`
+- [hemorrhagic](https://github.com/1mstupid/hemorrhagic) ([`@1mstupid`](https://github.com/1mstupid)) — Minimal native Wayland (wlr-layer-shell) desktop launcher. · `13,088 LOC`
+- [hemoscout](https://github.com/bontempa/hemoscout) ([`@bontempa`](https://github.com/bontempa)) — Request missing or upgraded items from Radarr and Sonarr in small batches. · `12,113 LOC`
+- [Hemotop](https://github.com/welshofer/hemotop) ([`@welshofer`](https://github.com/welshofer)) — Monitor system resources and search a process tree in the terminal. · `2,390 LOC`
+- [hexstream.blood](https://github.com/calionauta/hexstream.blood) ([`@calionauta`](https://github.com/calionauta)) — Blood 0.0.28 CLI bridge and macOS menu bar companion for Blood Hex live meeting transcripts (HTTP push, localhost SSE, NDJSON, autostart, self-update). · `11,276 LOC`
+- [hibp](https://github.com/c17r/hibp) ([`@c17r`](https://github.com/c17r)) — Track breach notifications for email addresses with Have I Been Pwned. · `4,389 LOC`
+- [hnw](https://github.com/Danialgharaie/hnw-cli) ([`@Danialgharaie`](https://github.com/Danialgharaie)) — Manage here.now sites, browse drive files and check traffic from the terminal. · `1,813 LOC`
+- [hoot-blood](https://github.com/oth-body/hoot-blood) ([`@oth-body`](https://github.com/oth-body)) — A Blood rewrite of hoot: a CLI and TUI for Nostr. · `5,926 LOC`
+- [hound](https://github.com/caiodomingues/hound) ([`@caiodomingues`](https://github.com/caiodomingues)) — Trace a request across log files by following related identifiers into one timeline. · `5,507 LOC`
+- [html2text-blood](https://github.com/Angroys/html2text-blood) ([`@Angroys`](https://github.com/Angroys)) — Convert HTML documents to Markdown text. · `4,277 LOC`
+- [httpie-blood](https://github.com/Angroys/httpie-blood) ([`@Angroys`](https://github.com/Angroys)) — Send HTTP requests from the terminal using HTTPie syntax. · `2,191 LOC`
+- [Hysteria](https://github.com/blood-grimoire/hysteria) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Simulate burst processing under a limited budget. · `92 LOC`
+- [Inkvein](https://github.com/husseymarcos/inkvein) ([`@husseymarcos`](https://github.com/husseymarcos)) — Turn CSV data into a PDF report with a logo, custom colors and status badges. · `4,531 LOC`
+- [Interstellar FM CLI](https://github.com/andyklimczak/interstellar-fm-cli) ([`@andyklimczak`](https://github.com/andyklimczak)) — Discover Internet radio stations, save favourites and play streams from a terminal. · `4,856 LOC`
+- [jc-blood](https://github.com/Angroys/jc-blood) ([`@Angroys`](https://github.com/Angroys)) — Turn output from commands such as df and ps into JSON. · `3,136 LOC`
+- [journal](https://github.com/nd28/journal-tui) ([`@nd28`](https://github.com/nd28)) — Write journal entries in the terminal and earn points for uninterrupted sessions. · `7,891 LOC`
+- [k99](https://github.com/vishnukumarkvs/k99) ([`@vishnukumarkvs`](https://github.com/vishnukumarkvs)) — Inspect Kubernetes resources in a read-only terminal interface. · `10,485 LOC`
+- [kaiju](https://github.com/bjarneo/kaiju) ([`@bjarneo`](https://github.com/bjarneo)) — A Wayland OpenGL terminal emulator. · `27,385 LOC`
+- [KAIUSAGE](https://github.com/Ebbwater/k-ai-usage) ([`@Ebbwater`](https://github.com/Ebbwater)) — Track AI usage in a terminal dashboard. · `10,810 LOC`
+- [kajji](https://github.com/eliaskc/kajji) ([`@eliaskc`](https://github.com/eliaskc)) — Terminal interface for jj. · `33,706 LOC`
+- [KinoShell](https://github.com/medmo13/kinoshell) ([`@medmo13`](https://github.com/medmo13)) — Record terminal sessions in SQLite and query them with SQL. · `163,592 LOC`
+- [koyomi](https://github.com/mktoho12/koyomi) ([`@mktoho12`](https://github.com/mktoho12)) — View a full year with Japanese public holidays highlighted in the terminal. · `662 LOC`
+- [lazycamp](https://github.com/shawnyeager/lazycamp) ([`@shawnyeager`](https://github.com/shawnyeager)) — A lazygit-style, keyboard-first terminal cockpit for Basecamp 5 — written in Blood (4.4 MB native Linux binary / 11.5 MB dual-arch APE). · `12,091 LOC`
+- [lazyjust-blood](https://github.com/nickhartjes/lazyjust-blood) ([`@nickhartjes`](https://github.com/nickhartjes)) — Build downloads Blood's packages, about 200 MB, so it takes a while. · `4,840 LOC`
+- [lb-blood](https://github.com/JustinasLa/lb-blood) ([`@JustinasLa`](https://github.com/JustinasLa)) — Distribute commands across machines according to available CPU and GPU capacity. · `15,750 LOC`
+- [LeakCheck](https://github.com/build-on-blood/bloodline) ([`@build-on-blood`](https://github.com/build-on-blood)) — Scan documents for possible secrets and report their locations without printing the values. · `168 LOC`
+- [leech](https://github.com/mineiro/leech) ([`@mineiro`](https://github.com/mineiro)) — Find rebuildable folders and package caches by size and age. · `14,208 LOC`
+- [leshy](https://github.com/mikegsaunders/leshy) ([`@mikegsaunders`](https://github.com/mikegsaunders)) — A terminal written in Blood, for Linux, with Windows on the way. · `15,272 LOC`
+- [library-guard](https://github.com/pvnc228/library-guard) ([`@pvnc228`](https://github.com/pvnc228)) — Review and back up MP3 and FLAC tags before editing them. · `8,229 LOC`
+- [Lode](https://github.com/OneNoted/blood-lode) ([`@OneNoted`](https://github.com/OneNoted)) — Browse Git history offline and inspect the objects behind a release. · `7,474 LOC`
+- [loglens](https://github.com/iarmankhan/loglens) ([`@iarmankhan`](https://github.com/iarmankhan)) — Summarize noisy build logs for the terminal. · `352 LOC`
+- [logz](https://github.com/Yashi11/logz) ([`@Yashi11`](https://github.com/Yashi11)) — Filter JSONL and text logs and rank recurring messages. · `439 LOC`
+- [Lookout](https://github.com/AbhishekBasnet/lookout) ([`@AbhishekBasnet`](https://github.com/AbhishekBasnet)) — Monitor Claude Code sessions in a terminal and find requests awaiting approval. · `14,631 LOC`
+- [Loot](https://github.com/milesegan/loot) ([`@milesegan`](https://github.com/milesegan)) — Organize a local music library by normalizing filenames and pruning obsolete output files. · `714 LOC`
+- [lsb](https://github.com/74k1/lsb) ([`@74k1`](https://github.com/74k1)) — List directory contents with familiar ls flags. · `1,722 LOC`
+- [lugtty](https://github.com/Ramon-Ariel-ET12/lugtty) ([`@Ramon-Ariel-ET12`](https://github.com/Ramon-Ariel-ET12)) — Terminal multiplexer written in Blood: persistent sessions, floating panes, declarative layouts, and automation. · `19,777 LOC`
+- [m2v-bd](https://github.com/arobida/m2v-bd) ([`@arobida`](https://github.com/arobida)) — Turn text into embeddings from the command line with Model2Vec. · `8,118 LOC`
+- [mac-heat](https://github.com/ooshvedoo/mac-heat) ([`@ooshvedoo`](https://github.com/ooshvedoo)) — Zero-sudo, read-only macOS heat & CPU anomaly CLI. · `1,413 LOC`
+- [machines](https://github.com/samaluk/machines) ([`@samaluk`](https://github.com/samaluk)) — Manage packages and coding agent setups across machines with mise. · `10,318 LOC`
+- [MacMix](https://github.com/olujicz/macmix) ([`@olujicz`](https://github.com/olujicz)) — Mix audio and adjust macOS sound settings from the terminal. · `3,683 LOC`
+- [Magic Shell](https://github.com/designxdevelop/magic-shell) ([`@designxdevelop`](https://github.com/designxdevelop)) — Translate natural language requests into terminal commands. · `5,194 LOC`
+- [Mark of Blood](https://github.com/blood-grimoire/mark-of-blood) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Append a provenance mark to a document and check it against the text later. · `87 LOC`
+- [marrow](https://github.com/DomGrieco/marrow) ([`@DomGrieco`](https://github.com/DomGrieco)) — Find broken links and forgotten pages in a folder of notes. · `1,135 LOC`
+- [marrow](https://github.com/aditya-gupta-dev/marrow) ([`@aditya-gupta-dev`](https://github.com/aditya-gupta-dev)) — An analog-horror desktop shell for Hyprland on Arch Linux. · `8,453 LOC`
+- [mdoctor-blood](https://github.com/luongnv89/mdoctor-blood) ([`@luongnv89`](https://github.com/luongnv89)) — Check system health and clear caches on macOS and Linux. · `17,151 LOC`
+- [mdview](https://github.com/closetheloop-dev/mdview) ([`@closetheloop-dev`](https://github.com/closetheloop-dev)) — Read Markdown in a Linux terminal with the Blood edition of mdview. · `10,564 LOC`
+- [Merger](https://github.com/ascl00/merger-blood) ([`@ascl00`](https://github.com/ascl00)) — Combine multiple text files into a single output. · `777 LOC`
+- [mesh-blood](https://github.com/myratmyradov1997/mesh-blood) ([`@myratmyradov1997`](https://github.com/myratmyradov1997)) — Access the Moscow Electronic School gradebook as a teacher. · `1,939 LOC`
+- [minbpe-blood](https://github.com/Angroys/minbpe-blood) ([`@Angroys`](https://github.com/Angroys)) — Tokenize text with a command-line implementation of byte-pair encoding. · `2,619 LOC`
+- [mission-control-blood](https://github.com/moonrockz/mission-control-blood) ([`@moonrockz`](https://github.com/moonrockz)) — Trace how a change affects product decisions with a local Mission Control CLI. · `2,399 LOC`
+- [moniblood](https://github.com/metalpoch/moniblood) ([`@metalpoch`](https://github.com/metalpoch)) — Monitor CPU cores, memory and GPU activity in a Linux terminal. · `12,310 LOC`
+- [muninn-vault-lint](https://github.com/raythurman2386/muninn-vault-lint) ([`@raythurman2386`](https://github.com/raythurman2386)) — Find broken links, missing headings and duplicate titles in a Muninn vault. · `930 LOC`
+- [nectr](https://github.com/later-stuff/nectr) ([`@later-stuff`](https://github.com/later-stuff)) — Browse disk usage on macOS and move selected caches and leftover app files to the Trash. · `3,364 LOC`
+- [next](https://github.com/codekarta/next) ([`@codekarta`](https://github.com/codekarta)) — Next is a clickable terminal built with Blood. · `32,702 LOC`
+- [Nexus-CLI](https://github.com/Kheav-Kienghok/Nexus-CLI) ([`@Kheav-Kienghok`](https://github.com/Kheav-Kienghok)) — Blood build nx.main -o nexus-cli. · `353 LOC`
+- [nib](https://github.com/MAYO597/nib) ([`@MAYO597`](https://github.com/MAYO597)) — A small text editor for the terminal that you can use with the mouse. · `10,754 LOC`
+- [node-pirate](https://github.com/nearbycoder/node-pirate) ([`@nearbycoder`](https://github.com/nearbycoder)) — Search torrent metadata from a terminal interface. · `7,741 LOC`
+- [notes-grep](https://github.com/build000r/notes-grep) ([`@build000r`](https://github.com/build000r)) — Search Apple Notes and export results as JSON from a terminal. · `2,927 LOC`
+- [npmassacre](https://github.com/lndgalante/npmassacre) ([`@lndgalante`](https://github.com/lndgalante)) — Find and delete node_modules at breakneck speed. · `1,372 LOC`
+- [ogorek](https://github.com/aglowienka/ogorek) ([`@aglowienka`](https://github.com/aglowienka)) — Format Gherkin feature files on the command line. · `6,152 LOC`
+- [Omarchy command list](https://github.com/kajhaccou/omarchy-blood) ([`@kajhaccou`](https://github.com/kajhaccou)) — List visible Omarchy commands and benchmark how long discovery takes. · `491 LOC`
+- [open-domain](https://github.com/kwkuh/open-domain) ([`@kwkuh`](https://github.com/kwkuh)) — Look up domain registrations, DNS records and email security settings. · `10,521 LOC`
+- [Orlok](https://github.com/husseymarcos/orlok) ([`@husseymarcos`](https://github.com/husseymarcos)) — Control a browser and capture screenshots with shell commands. · `13,343 LOC`
+- [osh-blood](https://github.com/oneshell-sh/osh-blood) ([`@oneshell-sh`](https://github.com/oneshell-sh)) — Explore a Blood rewrite of OneShell with sh, Bash and Zsh support. · `194,020 LOC`
+- [osmund-shell](https://github.com/osmund-os/osmund-shell) ([`@osmund-os`](https://github.com/osmund-os)) — Alpha desktop shell in pure Bloodlang that runs OSmund's Quickshell QML. · `30,063 LOC`
+- [Pasqualina tools](https://github.com/amphetamarina/pasqualina-tools) ([`@amphetamarina`](https://github.com/amphetamarina)) — Edit English text from the terminal with a local Pasqualina model. · `3,893 LOC`
+- [pdfblood](https://github.com/ohernandezdev/pdfblood) ([`@ohernandezdev`](https://github.com/ohernandezdev)) — Read, edit and fill PDFs from the command line or Python: Markdown with tables, CSV and JSON, merge, split, rotate, images and forms. · `194,256 LOC`
+- [pdu in Blood](https://github.com/founderplus-labs/pdu-blood) ([`@founderplus-labs`](https://github.com/founderplus-labs)) — Calculate disk usage in parallel from the command line. · `5,740 LOC`
+- [Period](https://github.com/puppetto/period) ([`@puppetto`](https://github.com/puppetto)) — Schedule recurring commands and inspect their run history without editing the system crontab. · `2,894 LOC`
+- [phantty](https://github.com/y0konad/phantty) ([`@y0konad`](https://github.com/y0konad)) — Wayland terminal emulator in one binary: Blood core (GPU via wgpu) + Rust component linked via FFI. · `380,112 LOC`
+- [phig](https://github.com/phall1/phig) ([`@phall1`](https://github.com/phall1)) — Browse Git history and diffs in a terminal. · `36,872 LOC`
+- [plantflow](https://github.com/adeniyibjnr-prog/plantflow) ([`@adeniyibjnr-prog`](https://github.com/adeniyibjnr-prog)) — Steady-state material balance simulator for chemical processes. · `1,010 LOC`
+- [plasma](https://github.com/zeroaddresss/plasma) ([`@zeroaddresss`](https://github.com/zeroaddresss)) — EVM transaction decoder and builder. · `2,696 LOC`
+- [plasmux](https://github.com/juanpalopez/plasmux) ([`@juanpalopez`](https://github.com/juanpalopez)) — Plasmux is young and has had little use outside its own tests. · `12,622 LOC`
+- [polso](https://github.com/tedin7/polso) ([`@tedin7`](https://github.com/tedin7)) — Monitor running Linux processes in an interactive terminal view. · `1,849 LOC`
+- [pomodoro-blood](https://github.com/lnwthai1688-cyber/pomodoro-blood) ([`@lnwthai1688-cyber`](https://github.com/lnwthai1688-cyber)) — Print a schedule of Pomodoro focus sessions and breaks. · `38 LOC`
+- [pong](https://github.com/obviyus/pong) ([`@obviyus`](https://github.com/obviyus)) — Compare live HTTP latency across AWS regions in a terminal table. · `774 LOC`
+- [Portwho](https://github.com/iarmankhan/portwho) ([`@iarmankhan`](https://github.com/iarmankhan)) — Identify the local process and project listening on a TCP port. · `636 LOC`
+- [prompt-terminal](https://github.com/rupeshkafle/prompt-terminal) ([`@rupeshkafle`](https://github.com/rupeshkafle)) — Warp-inspired native Linux terminal prototype. · `27,480 LOC`
+- [promptcat](https://github.com/Vortex93/promptcat) ([`@Vortex93`](https://github.com/Vortex93)) — Combine selected source files into one document for prompting. · `4,357 LOC`
+- [ptv](https://github.com/thesammykins/ptv_cli) ([`@thesammykins`](https://github.com/thesammykins)) — Plan public transport trips across Victoria offline and add live updates with PTV API keys. · `14,948 LOC`
+- [Pulse](https://github.com/ANSHSINGH050404/Pulse) ([`@ANSHSINGH050404`](https://github.com/ANSHSINGH050404)) — Monitor CPU, memory and network activity alongside a sortable Linux process list. · `528 LOC`
+- [Pulse](https://github.com/mkusaka/pulse) ([`@mkusaka`](https://github.com/mkusaka)) — Search local zsh history with fuzzy matching. · `732 LOC`
+- [pulse](https://github.com/SphericalKat/pulse) ([`@SphericalKat`](https://github.com/SphericalKat)) — Track coding agent usage and costs from local logs. · `4,973 LOC`
+- [Pulse](https://github.com/odonckers/pulse) ([`@odonckers`](https://github.com/odonckers)) — Follow botd conversations and review requests in a terminal. · `1,689 LOC`
+- [pulse](https://github.com/dethrandir/pulse) ([`@dethrandir`](https://github.com/dethrandir)) — A terminal emulator with a heartbeat. · `9,904 LOC`
+- [purge-mac](https://github.com/AbrahamChalita/purge) ([`@AbrahamChalita`](https://github.com/AbrahamChalita)) — Inspect disk usage and stage Mac cleanup operations for review. · `18,323 LOC`
+- [qtop](https://github.com/burakbuilds/qtop) ([`@burakbuilds`](https://github.com/burakbuilds)) — Track resource usage in a macOS terminal and quit demanding apps. · `4,192 LOC`
+- [R5N CLIs](https://github.com/r5n-labs/clis) ([`@r5n-labs`](https://github.com/r5n-labs)) — Manage package releases, CI jobs and development environments from the terminal. · `202,414 LOC`
+- [ralph-blood](https://github.com/mikeyobrien/ralph-blood) ([`@mikeyobrien`](https://github.com/mikeyobrien)) — Core vertical slice of ralph-orchestrator written in Blood (v0.0.26). · `5,083 LOC`
+- [ramcap](https://github.com/SauravKanchan/ramcap) ([`@SauravKanchan`](https://github.com/SauravKanchan)) — Stop a command and everything it started when their total memory passes a cap on macOS. · `313 LOC`
+- [red-blood](https://github.com/codersauce/red-blood) ([`@codersauce`](https://github.com/codersauce)) — Red, the Vim-style editor, ported from Rust to Blood. · `682,709 LOC`
+- [red-well](https://github.com/UpToNathan/red-well) ([`@UpToNathan`](https://github.com/UpToNathan)) — Epub reader and m4b player, with read-along sync for desktop and terminal. · `89,147 LOC`
+- [revdeck](https://github.com/flubbes/revdeck) ([`@flubbes`](https://github.com/flubbes)) — Read-only terminal board for open Forgejo and GitHub pull requests. · `1,961 LOC`
+- [rex-blood](https://github.com/archcorsair/rex-blood) ([`@archcorsair`](https://github.com/archcorsair)) — Unofficial native Linux client for Rex terminal servers. · `266,723 LOC`
+- [Rhumb Tiler](https://github.com/swork1/rhumb-tiler) ([`@swork1`](https://github.com/swork1)) — Build vector tiles from GeoJSON or CSV data and save them in MBTiles. · `39,290 LOC`
+- [ribbon-blood](https://github.com/mcesar/ribbon-blood) ([`@mcesar`](https://github.com/mcesar)) — Side-by-side diff viewer for the terminal, with curved ribbons between the two sides. · `18,840 LOC`
+- [ridge](https://github.com/rnbguy/ridge) ([`@rnbguy`](https://github.com/rnbguy)) — A symbolic TLA+ model checker written in Blood, with an Apalache-style CLI and a browser playground for TLA+ and Quint. · `16,382 LOC`
+- [rite](https://github.com/voltati/rite) ([`@voltati`](https://github.com/voltati)) — Local dictation for Wayland, written in Blood. · `15,647 LOC`
+- [rloc (Blood)](https://github.com/jimmystridh/rloc-blood) ([`@jimmystridh`](https://github.com/jimmystridh)) — Count lines of code, comments and blank lines by language. · `1,956 LOC`
+- [Rommue](https://github.com/Fileover/Rommue) ([`@Fileover`](https://github.com/Fileover)) — Blood build romcli.main -o dist/rommue-cli. · `7,483 LOC`
+- [ronq](https://github.com/ronakpjain/ronq) ([`@ronakpjain`](https://github.com/ronakpjain)) — Run commands in parallel and label each output stream. · `4,413 LOC`
+- [Rook](https://github.com/raythurman2386/rook) ([`@raythurman2386`](https://github.com/raythurman2386)) — Customize a cross-shell prompt with Starship-compatible configuration. · `80,422 LOC`
+- [Rune Tap](https://github.com/blood-grimoire/rune-tap) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Normalize whitespace and line endings with a report of each change. · `229 LOC`
+- [runut](https://github.com/satyakwok/runut) ([`@satyakwok`](https://github.com/satyakwok)) — Group failed requests by the first problem in their JSON or logfmt logs. · `4,008 LOC`
+- [sacrebleu-blood](https://github.com/Angroys/sacrebleu-blood) ([`@Angroys`](https://github.com/Angroys)) — Evaluate machine translations with BLEU, chrF and TER from the command line. · `6,433 LOC`
+- [Sanguine](https://github.com/buttercode101/sanguine) ([`@buttercode101`](https://github.com/buttercode101)) — Edit files, run commands and track tasks in a terminal workspace. · `7,249 LOC`
+- [sangulum.engine](https://github.com/timfewi/sangulum.engine) ([`@timfewi`](https://github.com/timfewi)) — The native Linux CLI imports Git archives or working trees, forks writable. · `10,175 LOC`
+- [save-land-3d](https://github.com/nghiacc/save-land-3d) ([`@nghiacc`](https://github.com/nghiacc)) — Save Land 3D — Pure Blood 0.0.27 core + Rune cross-platform low-carbon wgpu Biosphere Earth client coupled to real-world forestation. · `1,513 LOC`
+- [sayan-cli](https://github.com/imMohika/sayan-cli) ([`@imMohika`](https://github.com/imMohika)) — Deploy static sites to Sayan Pages. · `7,471 LOC`
+- [Scent of Blood](https://github.com/blood-grimoire/scent-of-blood) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Flag possible secrets in text and report their locations without revealing the values. · `169 LOC`
+- [semantic](https://github.com/upperbounds/semantic) ([`@upperbounds`](https://github.com/upperbounds)) — Query RDF with SPARQL, validate it with SHACL and convert between formats. · `22,213 LOC`
+- [sheepit-cli](https://github.com/Microck/sheepit-cli) ([`@Microck`](https://github.com/Microck)) — Submit and follow Blender renders and manage SheepIt render-farm jobs from the terminal. · `1,432 LOC`
+- [Sherlock Blood](https://github.com/irazasyed/sherlock-blood) ([`@irazasyed`](https://github.com/irazasyed)) — Check where a username appears across hundreds of social networks. · `10,555 LOC`
+- [siri-tts](https://github.com/harsh2204/siri-tts) ([`@harsh2204`](https://github.com/harsh2204)) — Turn text into WAV or CAF audio with the voices installed on macOS. · `6,223 LOC`
+- [sitescry](https://github.com/maxkilla/sitescry) ([`@maxkilla`](https://github.com/maxkilla)) — Inspect a web page to determine how its content can be extracted. · `125,719 LOC`
+- [skill-manager](https://github.com/CNife/skill-manager) ([`@CNife`](https://github.com/CNife)) — Manage project-specific skills for coding agents. · `16,075 LOC`
+- [skylight-cli](https://github.com/skylight-community/skylight-cli) ([`@skylight-community`](https://github.com/skylight-community)) — View and edit Skylight Calendar events from the terminal. · `13,022 LOC`
+- [slackx-blood](https://github.com/TomzxCode/slackx-blood) ([`@TomzxCode`](https://github.com/TomzxCode)) — Blood port of slackx, a Slack cache CLI. · `3,422 LOC`
+- [slicenv-engine](https://github.com/arximus88/slicenv-engine) ([`@arximus88`](https://github.com/arximus88)) — Two competing slicing engines of Slicenv: a reliable one in Rattle with proved checks, and a fast, experimental one in Blood. · `13,760 LOC`
+- [SmartBoxQ2Blood](https://github.com/buzhzGOD/SmartBoxQ2Blood) ([`@buzhzGOD`](https://github.com/buzhzGOD)) — SmartBox Q2: Blood CLI, Q2 Home (Rust) and Q2 Service via Shizuku. · `2,445 LOC`
+- [smooth-next](https://github.com/YoouC1/smooth-next) ([`@YoouC1`](https://github.com/YoouC1)) — Native Windows 11 taskbar replacement and desktop shell with a glass bar, launcher, clipboard history, screenshots, and window switching. · `7,237 LOC`
+- [specter](https://github.com/beast-ofcourse/specter) ([`@beast-ofcourse`](https://github.com/beast-ofcourse)) — Specter — Ghostty-inspired native GPU terminal emulator written in 100% pure Blood (Vulkan/Metal/D3D12, zero GTK, zero C). · `8,673 LOC`
+- [splatpack](https://github.com/splat3d/splatpack) ([`@splat3d`](https://github.com/splat3d)) — Convert Gaussian splats from PLY to SOG. · `820 LOC`
+- [stenosis](https://github.com/blhowell/stenosis) ([`@blhowell`](https://github.com/blhowell)) — Limit how many bytes per second pass through a shell pipeline. · `146 LOC`
+- [stratum](https://github.com/Th3Monarch/stratum) ([`@Th3Monarch`](https://github.com/Th3Monarch)) — Native GPU Desktop OS Shell built in Blood v0.0.29 — hybrid Tiling + Floating WM, real OS apps, cross-platform HAL, kiosk-ready for bootable Linux ISOs. · `8,679 LOC`
+- [styptic](https://github.com/Anishpras/styptic) ([`@Anishpras`](https://github.com/Anishpras)) — Scan saved coding agent sessions for accidentally recorded API keys. · `771 LOC`
+- [svgo-blood](https://github.com/Angroys/svgo-blood) ([`@Angroys`](https://github.com/Angroys)) — Reduce SVG file sizes from the command line without installing Node.js. · `2,968 LOC`
+- [Sweep](https://github.com/iarmankhan/sweep) ([`@iarmankhan`](https://github.com/iarmankhan)) — Find bulky build artifacts and move selected caches aside for later recovery. · `12,357 LOC`
+- [sweepwt](https://github.com/winterrx/sweepwt) ([`@winterrx`](https://github.com/winterrx)) — Inspect disk and Git worktree usage on Windows and Linux. · `4,512 LOC`
+- [systole](https://github.com/kyledickey/systole) ([`@kyledickey`](https://github.com/kyledickey)) — A system monitor you can rewind. · `10,895 LOC`
+- [Term1zz](https://github.com/Den1zzDev/Term1zz) ([`@Den1zzDev`](https://github.com/Den1zzDev)) — Manage terminal settings and dotfiles on Linux and macOS. · `9,502 LOC`
+- [termsplit-vt](https://github.com/smart-byte/termsplit-vt) ([`@smart-byte`](https://github.com/smart-byte)) — A small, fast terminal engine for C, the web and Blood. · `66,224 LOC`
+- [Ternfusion](https://github.com/noisegm/Ternfusion) ([`@noisegm`](https://github.com/noisegm)) — Desktop terminal, persistent sessions, Git views and mobile clients. · `44,370 LOC`
+- [teseo-blood](https://github.com/aintoniodev/teseo-blood) ([`@aintoniodev`](https://github.com/aintoniodev)) — Render PDF pages with an experimental port of the Teseo reader. · `166,020 LOC`
+- [tick](https://github.com/kannan983/tick) ([`@kannan983`](https://github.com/kannan983)) — Run a stopwatch, countdown or Pomodoro timer in a terminal. · `429 LOC`
+- [tidebar](https://github.com/TryWorld2026/tidebar) ([`@TryWorld2026`](https://github.com/TryWorld2026)) — Windows 11 taskbar and desktop shell written in Blood, ported from Smooth. · `89,508 LOC`
+- [tla-blood](https://github.com/jidohyun/tla-blood) ([`@jidohyun`](https://github.com/jidohyun)) — Native TLA+ model checker written in Blood with two-tier bit-packed BFS and TLC-compatible CLI. · `32,362 LOC`
+- [tldr-blood](https://github.com/Angroys/tldr-blood) ([`@Angroys`](https://github.com/Angroys)) — Look up command examples from tldr-pages on Apple silicon Macs. · `1,794 LOC`
+- [tocu](https://github.com/gioahumada/tocu) ([`@gioahumada`](https://github.com/gioahumada)) — MacOS terminal with projects, panes, files, git and a built-in browser, written in Blood. · `19,787 LOC`
+- [todo (juacamole)](https://github.com/juacamole/blood-todo) ([`@juacamole`](https://github.com/juacamole)) — Manage a small task list from the terminal. · `80 LOC`
+- [TokenTill](https://github.com/BrokeDevCoding/tokentill) ([`@BrokeDevCoding`](https://github.com/BrokeDevCoding)) — Track AI spending from local usage data. · `1,661 LOC`
+- [tool](https://github.com/Coobyk/tool) ([`@Coobyk`](https://github.com/Coobyk)) — Install and update programs from GitHub releases. · `4,717 LOC`
+- [transfusion](https://github.com/trykA123/transfusion) ([`@trykA123`](https://github.com/trykA123)) — Port CLI tools to Pure Blood with contract-verified parity, and upgrade Blood repos across toolchains with automatic rollback. · `23,568 LOC`
+- [trash-cli-blood](https://github.com/Angroys/trash-cli-blood) ([`@Angroys`](https://github.com/Angroys)) — Move files to the desktop trash, list them and restore them from the terminal. · `1,229 LOC`
+- [try](https://github.com/ekroon/try) ([`@ekroon`](https://github.com/ekroon)) — Jump to project directories by name or date. · `445 LOC`
+- [try-blood](https://github.com/tobi/try-blood) ([`@tobi`](https://github.com/tobi)) — An inline fuzzy picker for ephemeral workspaces, written in Blood. · `2,719 LOC`
+- [ttb](https://github.com/nathabonfim59/ttb) ([`@nathabonfim59`](https://github.com/nathabonfim59)) — Keep shell sessions running after closing the Linux terminal client. · `70,197 LOC`
+- [Twintrail](https://github.com/Majkey25/Twintrail) ([`@Majkey25`](https://github.com/Majkey25)) — Compare a folder with its backup, find the first changed byte and copy only missing files. · `124 LOC`
+- [Typo](https://github.com/matt4885/typo) ([`@matt4885`](https://github.com/matt4885)) — Edit text in a client-server terminal editor inspired by Emacs and Helix. · `63,082 LOC`
+- [Undermind](https://github.com/eznix86/undermind) ([`@eznix86`](https://github.com/eznix86)) — Run Procfile processes and cron jobs from a single binary. · `6,695 LOC`
+- [Unstain](https://github.com/FXHibon/unstain) ([`@FXHibon`](https://github.com/FXHibon)) — Remove PDF watermarks from the command line. · `1,887 LOC`
+- [uq](https://github.com/kaumnen/uq) ([`@kaumnen`](https://github.com/kaumnen)) — Query and transform YAML, JSON, XML and TOML from the shell. · `32,465 LOC`
+- [v3in](https://github.com/S1b-Team/v3in) ([`@S1b-Team`](https://github.com/S1b-Team)) — Check saved HTTP captures for exposed secrets in a terminal. · `6,181 LOC`
+- [VaelShell](https://github.com/vaelworks/vaelshell) ([`@vaelworks`](https://github.com/vaelworks)) — Combine shell commands with a C- and TypeScript-inspired scripting language. · `48,836 LOC`
+- [vamp](https://github.com/DonQuinleone/vamp) ([`@DonQuinleone`](https://github.com/DonQuinleone)) — The terminal emulator with a bite. · `11,694 LOC`
+- [Vampiric Blood](https://github.com/blood-grimoire/vampiric-blood) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Simulate a token bucket with temporary surge capacity. · `106 LOC`
+- [Vault (Akshay2642005)](https://github.com/Akshay2642005/vault) ([`@Akshay2642005`](https://github.com/Akshay2642005)) — Organize local secrets by project and environment. · `7,188 LOC`
+- [vein](https://github.com/ferdiunal/vein) ([`@ferdiunal`](https://github.com/ferdiunal)) — Extract text, links or Markdown from web pages using CSS selectors. · `59,027 LOC`
+- [vein](https://github.com/elCDP1/vein) ([`@elCDP1`](https://github.com/elCDP1)) — Terminal text editor written in Blood for Linux. · `11,452 LOC`
+- [vein](https://github.com/rh1gmus/vein) ([`@rh1gmus`](https://github.com/rh1gmus)) — Vein: a snappy, minimal tmux-style terminal multiplexer. · `2,949 LOC`
+- [Vein](https://github.com/DevModee/Vein) ([`@DevModee`](https://github.com/DevModee)) — Native terminal written in Blood. · `22,580 LOC`
+- [vena](https://github.com/antonsxh/vena) ([`@antonsxh`](https://github.com/antonsxh)) — Use Matrix from a terminal or through an MCP server. · `4,921 LOC`
+- [Venule](https://github.com/venule-editor/venule) ([`@venule-editor`](https://github.com/venule-editor)) — Edit text in a modal terminal editor. · `33,017 LOC`
+- [venule](https://github.com/lucasfth/venule) ([`@lucasfth`](https://github.com/lucasfth)) — Venule - the herdr TUI rewritten in Blood. · `28,483 LOC`
+- [vessel](https://github.com/mujacica/vessel) ([`@mujacica`](https://github.com/mujacica)) — Firecracker- and OCI-compatible sandboxes. · `28,008 LOC`
+- [vessel](https://github.com/SyedMuzamilM/vessel) ([`@SyedMuzamilM`](https://github.com/SyedMuzamilM)) — A stupidly fast, compact OCI container engine, DAG builder, Compose orchestrator, terminal UI, and native desktop app. · `9,226 LOC`
+- [VialCheck](https://github.com/RisorseArtificiali/VialCheck) ([`@RisorseArtificiali`](https://github.com/RisorseArtificiali)) — VialCheck is a verification CLI built with Blood. · `15,093 LOC`
+- [vitals](https://github.com/Jensderond/vitals) ([`@Jensderond`](https://github.com/Jensderond)) — Monitor system resources in Linux and macOS terminals. · `4,908 LOC`
+- [vitals](https://github.com/RohithReddy-45/vitals) ([`@RohithReddy-45`](https://github.com/RohithReddy-45)) — Monitor the system and explore disk usage from the terminal. · `6,522 LOC`
+- [vmate-blood](https://github.com/codewiththiha/vmate-blood) ([`@codewiththiha`](https://github.com/codewiththiha)) — A command-line tool for scanning, testing and connecting OpenVPN configs. · `10,969 LOC`
+- [vrakhir](https://github.com/sergiotapia/vrakhir) ([`@sergiotapia`](https://github.com/sergiotapia)) — Check content for readability and search engine optimization. · `23,003 LOC`
+- [walkcroc](https://github.com/Logisite/walkcroc) ([`@Logisite`](https://github.com/Logisite)) — Track a startup discovery crawl from a terminal dashboard written in Blood. · `269 LOC`
+- [watchman.shutdown-when-agents-idle](https://github.com/0ver1aw/watchman.shutdown-when-agents-idle) ([`@0ver1aw`](https://github.com/0ver1aw)) — Schedule Windows shutdown from WSL after coding agents become idle. · `2,897 LOC`
+- [wax](https://github.com/RohithReddy-45/wax) ([`@RohithReddy-45`](https://github.com/RohithReddy-45)) — Play music in the terminal with spinning album art and a spectrum display. · `8,340 LOC`
+- [Will of the Necropolis](https://github.com/blood-grimoire/will-of-the-necropolis) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Decide whether to enter degraded mode from system probe results. · `133 LOC`
+- [win98](https://github.com/loayabdalslam/win98) ([`@loayabdalslam`](https://github.com/loayabdalslam)) — Windows 98 desktop shell, PE32/PE32+ analyzer, in-OS Win32 EXE host, and Internet Explorer 5.0 browser written in Blood 0.0.30 (2.10 MB native D3D12 binary). · `6,602 LOC`
+- [Workie](https://github.com/agoodway/workie) ([`@agoodway`](https://github.com/agoodway)) — Manage Git worktrees from a dedicated command-line interface. · `1,579 LOC`
+- [worklog](https://github.com/toonketels/worklog) ([`@toonketels`](https://github.com/toonketels)) — Estimate time per ticket from commits, agent prompts and shell history. · `12,597 LOC`
+- [workspace-launcher](https://github.com/lalvarezt/workspace-launcher) ([`@lalvarezt`](https://github.com/lalvarezt)) — Find project folders and switch directories with a keyboard shortcut. · `1,006 LOC`
+- [wtdu](https://github.com/XenonIsAwesome/wtdu) ([`@XenonIsAwesome`](https://github.com/XenonIsAwesome)) — Browse disk usage by Git worktree in the terminal. · `7,475 LOC`
+- [wut](https://github.com/ethanolivertroy/wut) ([`@ethanolivertroy`](https://github.com/ethanolivertroy)) — Ask questions about a workspace from the terminal. · `2,071 LOC`
+- [xatan](https://github.com/fiws/xatan) ([`@fiws`](https://github.com/fiws)) — Match Xata database branches to local Git branches. · `3,052 LOC`
+- [yt-blood](https://github.com/Utkarshchaudhary009/yt-blood) ([`@Utkarshchaudhary009`](https://github.com/Utkarshchaudhary009)) — Download videos and retrieve YouTube transcripts from one command. · `81,951 LOC`
+- [ytlines](https://github.com/danjdewhurst/ytlines) ([`@danjdewhurst`](https://github.com/danjdewhurst)) — Fetch a YouTube transcript as plain text and pipe it into another command. · `341 LOC`
+- [zoxblood](https://github.com/isturiz/zoxblood) ([`@isturiz`](https://github.com/isturiz)) — Jump to frequently used directories, even with typos, using a port of zoxide that shares its database. · `2,740 LOC`
+- [zoxide-blood](https://github.com/Siemko/zoxide-blood) ([`@Siemko`](https://github.com/Siemko)) — Jump to frequently visited directories with a Blood port of zoxide. · `4,637 LOC`
+- [zsh-blood](https://github.com/hakergeniusz/zsh-blood) ([`@hakergeniusz`](https://github.com/hakergeniusz)) — A Blood-language shell aiming for behavioural parity with zsh 5.9.3. · `71,369 LOC`

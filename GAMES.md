@@ -1,0 +1,292 @@
+# Games
+
+[Back to Awesome Blood](README.md) · [Browse on Blood Watch](https://extrabinoss.github.io/awesome-blood/)
+
+- [ABC Block Game](https://github.com/BuiltByGoat/abc-blocks) ([`@BuiltByGoat`](https://github.com/BuiltByGoat)) — Play with wooden letter blocks on a touch-friendly 3D mat. · `1,754 LOC`
+- [acna-kinetra](https://github.com/arnoldo1996/acna-kinetra) ([`@arnoldo1996`](https://github.com/arnoldo1996)) — KINETRA — procedural arcade & simulation engine by ACNA Labs. · `1,141 LOC`
+- [Actuon](https://github.com/square3ang/actuon) ([`@square3ang`](https://github.com/square3ang)) — Play BMS rhythm charts in a native player. · `34,996 LOC`
+- [adrenalina](https://github.com/gek0v/adrenalina) ([`@gek0v`](https://github.com/gek0v)) — Practice aiming in a first-person shooter trainer on Windows. · `12,953 LOC`
+- [android-blood-game-kit](https://github.com/alexgorbatchev/android-blood-game-kit) ([`@alexgorbatchev`](https://github.com/alexgorbatchev)) — Reusable Blood GPU game base layer for Android (and macOS desktop) with 3D Pile reference app. · `101,604 LOC`
+- [Apogee](https://github.com/OneNoted/blood-apogee) ([`@OneNoted`](https://github.com/OneNoted)) — Fly mail through mountain storms and race ghost flights in a browser. · `6,167 LOC`
+- [backflow](https://github.com/felipebossolani/backflow) ([`@felipebossolani`](https://github.com/felipebossolani)) — A CHIP-8 emulator where time flows backwards: hold a key to rewind, play differently, and the old timeline stays as a branch. · `1,264 LOC`
+- [Backwall](https://github.com/ddunkijaco/backwall) ([`@ddunkijaco`](https://github.com/ddunkijaco)) — Smash a ball through bricks to break the core at the back of each shaft. · `3,346 LOC`
+- [bat-caller](https://github.com/blittle/bat-caller) ([`@blittle`](https://github.com/blittle)) — Live as a little brown bat: a browser game with its rules. · `1,773 LOC`
+- [Be Kind, Rewind](https://github.com/nearbycoder/rewind-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Run a neighborhood video rental store in 1998 on desktop, mobile or in VR. · `29,901 LOC`
+- [bfps](https://github.com/ssebastianoo/bfps) ([`@ssebastianoo`](https://github.com/ssebastianoo)) — Compete in a browser shooter that shares movement code with its multiplayer server. · `7,413 LOC`
+- [Bird's Rally](https://github.com/TimothyMeadows/birds-rally) ([`@TimothyMeadows`](https://github.com/TimothyMeadows)) — Race and battle up to five other drivers on a shared screen or over a network. · `5,048 LOC`
+- [Blackjack Trainer in Blood](https://github.com/xberenguer/blackjack-trainer-blood) ([`@xberenguer`](https://github.com/xberenguer)) — Practice basic blackjack strategy and Hi-Lo card counting. · `9,814 LOC`
+- [Blackout Archive](https://github.com/monikalnbo/blackout-archive) ([`@monikalnbo`](https://github.com/monikalnbo)) — Evade a creature in a maze of archive shelves while conserving flashlight power. · `2,936 LOC`
+- [Bladewheel](https://github.com/Satyanshgaur/bladewheel) ([`@Satyanshgaur`](https://github.com/Satyanshgaur)) — Battle other players with spinning swords in a shared arena. · `1,763 LOC`
+- [Bledy-Launcher](https://github.com/Wicctory/Bledy-Launcher) ([`@Wicctory`](https://github.com/Wicctory)) — A launcher for managing Bledy game engines. · `25,642 LOC`
+- [blockfall](https://github.com/Zuiron/blockfall) ([`@Zuiron`](https://github.com/Zuiron)) — A falling-block puzzle game for the terminal. · `705 LOC`
+- [Blood 2D Survivor](https://github.com/Foxyz1302/blood-2d-survivor) ([`@Foxyz1302`](https://github.com/Foxyz1302)) — Try a prototype survival game in two dimensions. · `189,732 LOC`
+- [Blood Alert](https://github.com/johnafarmer/blood-alert) ([`@johnafarmer`](https://github.com/johnafarmer)) — Explore a Blood port of the released Command & Conquer Red Alert source. · `86,261 LOC`
+- [Blood Beat](https://github.com/mrodhansen/blood-beat) ([`@mrodhansen`](https://github.com/mrodhansen)) — Time shots, movement and barriers to the beat in a multiplayer arena. · `9,163 LOC`
+- [Blood Body Run](https://github.com/GabrielAvenging/blood-body-run) ([`@GabrielAvenging`](https://github.com/GabrielAvenging)) — Ride a red blood cell through the body and dodge obstacles across three lanes. · `756 LOC`
+- [Blood Bonk!](https://github.com/OneNoted/blood-bonk) ([`@OneNoted`](https://github.com/OneNoted)) — Hire leeches to automate your clicks in a multiplayer incremental game. [Play in your browser](https://blood.notes.supply/) · `12,778 LOC`
+- [Blood Eternal](https://github.com/seymurglv/blood-eternal) ([`@seymurglv`](https://github.com/seymurglv)) — Play a browser shooter written in Blood. · `10,341 LOC`
+- [Blood Games](https://github.com/dpraanav558-glitch/blood-games) ([`@dpraanav558-glitch`](https://github.com/dpraanav558-glitch)) — Play 20 arcade games in the browser with 100 levels each. · `122,521 LOC`
+- [Blood Hunt](https://github.com/nearbycoder/blood-hunt) ([`@nearbycoder`](https://github.com/nearbycoder)) — Take aim at flying ducks across 18 hunting grounds on the web, mobile or Quest. · `16,114 LOC`
+- [Blood Machine](https://github.com/LordEmonad/Blood-Machine) ([`@LordEmonad`](https://github.com/LordEmonad)) — Program a simulated computer in a game with two CPUs and an assembler. · `71,218 LOC`
+- [Blood Moose](https://github.com/vamsikalagaturu/blood-moose) ([`@vamsikalagaturu`](https://github.com/vamsikalagaturu)) — Explore folders as dungeons and fight files as monsters. · `3,355 LOC`
+- [Blood of Duty](https://github.com/nearbycoder/blood-of-duty) ([`@nearbycoder`](https://github.com/nearbycoder)) — Compete in five-on-five matches in a WebGPU browser shooter. [Play in your browser](https://nearbycoder.github.io/blood-of-duty/play/) · `3,653 LOC`
+- [Blood Royale](https://github.com/luiscleto/bloodroyale) ([`@luiscleto`](https://github.com/luiscleto)) — Climb over fallen opponents to survive a browser battle royale set in Hell. · `12,059 LOC`
+- [Blood Runner](https://github.com/tonyler/blood-runner) ([`@tonyler`](https://github.com/tonyler)) — Traverse a 3D city block in a playable WebAssembly demo. · `841 LOC`
+- [Blood Snake](https://github.com/cybort360/blood-snake) ([`@cybort360`](https://github.com/cybort360)) — Play Snake in the terminal against a friend or computer and replay past rounds. · `1,619 LOC`
+- [Blood Sport](https://github.com/nearbycoder/blood-sport) ([`@nearbycoder`](https://github.com/nearbycoder)) — Fight as a heart armed with a hose in a boxing arena with simulated fluids. · `3,024 LOC`
+- [Blood Tetris](https://github.com/varyform/blood-tetris) ([`@varyform`](https://github.com/varyform)) — Play a falling-block puzzle rendered with Metal on macOS. · `2,329 LOC`
+- [Blood World](https://github.com/mormonnegro/blood-world) ([`@mormonnegro`](https://github.com/mormonnegro)) — Play a 3D survival game in the browser. · `61,022 LOC`
+- [blood-2048](https://github.com/sahin/blood-2048) ([`@sahin`](https://github.com/sahin)) — A rewrite of gabrielecirulli/2048 with the game logic, terminal client, and HTTP server written in Blood. · `787 LOC`
+- [Blood-AI-Lab](https://github.com/Dani-Paises-Store-Web-DPSW/Blood-AI-Lab) ([`@Dani-Paises-Store-Web-DPSW`](https://github.com/Dani-Paises-Store-Web-DPSW)) — Unofficial open-source community laboratory for learning, testing, and building with the Blood programming language & AI agents (WASM demos, Countryballs game, FFI, MCP). · `3,364 LOC`
+- [blood-arcade](https://github.com/luispfreitas/blood-arcade) ([`@luispfreitas`](https://github.com/luispfreitas)) — Play small browser games compiled to WebAssembly. · `21,261 LOC`
+- [blood-arpg-game](https://github.com/DocDamage/blood-arpg-game) ([`@DocDamage`](https://github.com/DocDamage)) — A top-down dark-fantasy action RPG written in Blood, powered by raylib (2D rendering with normal-map/emissive lighting, audio, gamepad support) and flecs (ECS). · `17,747 LOC`
+- [blood-blackjack](https://github.com/hey-amo/blood-blackjack) ([`@hey-amo`](https://github.com/hey-amo)) — Blackjack game written in Blood lang. · `446 LOC`
+- [blood-boo](https://github.com/peterhellberg/blood-boo) ([`@peterhellberg`](https://github.com/peterhellberg)) — Blood port of the vex-boo fantasy console game. · `1,744 LOC`
+- [blood-borne](https://github.com/bentsignal/blood-borne) ([`@bentsignal`](https://github.com/bentsignal)) — Explore a Windows port of Bloodborne with a launcher, loader and graphics layer rewritten in Blood. · `140,516 LOC`
+- [blood-brick](https://github.com/andynu/blood-brick) ([`@andynu`](https://github.com/andynu)) — Bounce a living ball through walls of jelly bricks. · `2,265 LOC`
+- [blood-chess](https://github.com/Mothilal-M/blood-chess) ([`@Mothilal-M`](https://github.com/Mothilal-M)) — A Windows x64 UCI chess engine. · `1,977 LOC`
+- [blood-chess-coach](https://github.com/HandsleyD/blood-chess-coach) ([`@HandsleyD`](https://github.com/HandsleyD)) — A free chess game that explains every move you make, and stops you after a bad one. · `3,050 LOC`
+- [blood-dungeon-3d](https://github.com/omd01/blood-dungeon-3d) ([`@omd01`](https://github.com/omd01)) — A first-person dungeon shooter written in Blood 0.0.28 for Windows. · `3,945 LOC`
+- [Blood-EndlessDrive](https://github.com/LuccaGiovane/Blood-EndlessDrive) ([`@LuccaGiovane`](https://github.com/LuccaGiovane)) — A 3D arcade driving game for the browser. · `2,915 LOC`
+- [blood-gambit](https://github.com/Harshshah6/blood-gambit) ([`@Harshshah6`](https://github.com/Harshshah6)) — A complete UCI chess engine written from scratch in Blood. · `2,063 LOC`
+- [blood-game-kit](https://github.com/port1991/blood-game-kit) ([`@port1991`](https://github.com/port1991)) — 2D game kit for the Blood language: sprites, input, collisions, sound, game loop. · `1,247 LOC`
+- [blood-gd](https://github.com/illinis/blood-gd) ([`@illinis`](https://github.com/illinis)) — Set up squad battles on different maps and change the weather in a browser. · `2,568 LOC`
+- [blood-in-blood](https://github.com/sedrickcz/blood-in-blood) ([`@sedrickcz`](https://github.com/sedrickcz)) — Blood game in Blood lang. · `15,552 LOC`
+- [blood-in-blood-out](https://github.com/cB-Sigma/blood-in-blood-out) ([`@cB-Sigma`](https://github.com/cB-Sigma)) — Blood in, blood out, in Blood. · `953 LOC`
+- [blood-intro](https://github.com/distorx/blood-intro) ([`@distorx`](https://github.com/distorx)) — Learn to build a 3D game opening in the Blood language: a step-by-step tutorial with ray marching and generated music. · `681 LOC`
+- [blood-lab](https://github.com/lucaswilliameufrasio/blood-lab) ([`@lucaswilliameufrasio`](https://github.com/lucaswilliameufrasio)) — Fight bacteria as a white blood cell and compete on a browser leaderboard. · `1,003 LOC`
+- [blood-moon](https://github.com/detroitpro/blood-moon) ([`@detroitpro`](https://github.com/detroitpro)) — A Magic: The Gathering rules engine and table written in Blood, and the packages Blood was missing for it. · `217,257 LOC`
+- [blood-net](https://github.com/HortonSoftware/blood-net) ([`@HortonSoftware`](https://github.com/HortonSoftware)) — The arrows or WASD walk. · `81,001 LOC`
+- [blood-psp](https://github.com/kubukoz/blood-psp) ([`@kubukoz`](https://github.com/kubukoz)) — A proof-of-concept PSP game. · `871 LOC`
+- [blood-run](https://github.com/ilja/blood-run) ([`@ilja`](https://github.com/ilja)) — A vertical shooter with art, music and sound generated in code. · `13,166 LOC`
+- [blood-snake](https://github.com/KaTOxDev/blood-snake) ([`@KaTOxDev`](https://github.com/KaTOxDev)) — Classic Snake game for the terminal, written in Blood with pkg/tui. · `719 LOC`
+- [blood-test](https://github.com/padsbanger/blood-test) ([`@padsbanger`](https://github.com/padsbanger)) — Play a desktop game of Pong. · `8,655 LOC`
+- [blood-tris](https://github.com/andynu/blood-tris) ([`@andynu`](https://github.com/andynu)) — Stack gelatin blocks and watch completed rows dissolve into liquid. · `3,778 LOC`
+- [blood-vessel](https://github.com/johnafarmer/blood-vessel) ([`@johnafarmer`](https://github.com/johnafarmer)) — Steer a bone pirate ship over a sea of blood. · `14,988 LOC`
+- [BloodAbbey](https://github.com/RipleysTheDev/BloodAbbey) ([`@RipleysTheDev`](https://github.com/RipleysTheDev)) — Fight through a rain-soaked abbey in a retro Windows shooter. · `18,094 LOC`
+- [bloodbane](https://github.com/dmuso/bloodbane) ([`@dmuso`](https://github.com/dmuso)) — An immediate mode UI for games. · `12,280 LOC`
+- [bloodblocks](https://github.com/Nom-nom-hub/bloodblocks) ([`@Nom-nom-hub`](https://github.com/Nom-nom-hub)) — Bloodblocks: a falling-block puzzle game for Windows. · `1,162 LOC`
+- [bloodboy](https://github.com/douglascorrea/bloodboy) ([`@douglascorrea`](https://github.com/douglascorrea)) — Game Boy and Game Boy Color emulator written in Blood. · `5,081 LOC`
+- [bloodcade](https://github.com/MiraBuildsAI/bloodcade) ([`@MiraBuildsAI`](https://github.com/MiraBuildsAI)) — Play browser arcade games as a drop of blood surrounded by cells and viruses. · `18,675 LOC`
+- [Bloodcraft](https://github.com/nearbycoder/bloodcraft) ([`@nearbycoder`](https://github.com/nearbycoder)) — Mine, farm and build machines in a multiplayer block sandbox. · `115,849 LOC`
+- [blooddoom](https://github.com/ilyasakin/blooddoom) ([`@ilyasakin`](https://github.com/ilyasakin)) — Play DOOM levels from WAD files in a terminal or browser. · `16,859 LOC`
+- [Bloodgrove](https://github.com/mikkurogue/bloodgrove) ([`@mikkurogue`](https://github.com/mikkurogue)) — Dodge projectiles in a low-poly 3D roguelite. · `153,401 LOC`
+- [Bloodhook Defense](https://github.com/blood-grimoire/bloodhook-defense) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Shoot red hooks and spare green ones as waves approach your base. · `1,171 LOC`
+- [Bloodless Shave](https://github.com/ananjaemin/bloodless-shave) ([`@ananjaemin`](https://github.com/ananjaemin)) — Try to shave a 3D caricature without drawing blood. · `3,198 LOC`
+- [Bloodline](https://github.com/tiagoamaro/bloodline) ([`@tiagoamaro`](https://github.com/tiagoamaro)) — Grow a forest or drop a meteor into a cellular automaton simulation. · `1,084 LOC`
+- [Bloodline](https://github.com/vidya-hub/bloodline) ([`@vidya-hub`](https://github.com/vidya-hub)) — Race in a browser-based 3D game. · `3,321 LOC`
+- [Bloodline](https://github.com/raufimusaddiq/bloodline) ([`@raufimusaddiq`](https://github.com/raufimusaddiq)) — Emulate PlayStation, Game Boy Advance, NES and SNES games in a browser. · `70,629 LOC`
+- [Bloodman](https://github.com/rtzll/bloodman) ([`@rtzll`](https://github.com/rtzll)) — Duel a computer or friend in an arcade game where a single hit wins. · `2,706 LOC`
+- [bloodmap](https://github.com/tejasnafde/bloodmap) ([`@tejasnafde`](https://github.com/tejasnafde)) — Use any USB game controller as an Xbox 360 controller on Windows. · `3,985 LOC`
+- [Bloodmart](https://github.com/nearbycoder/bloodmart) ([`@nearbycoder`](https://github.com/nearbycoder)) — Run a virtual convenience store on a headset, desktop or phone. · `29,074 LOC`
+- [bloodmath](https://github.com/ChinmayNoob/bloodmath) ([`@ChinmayNoob`](https://github.com/ChinmayNoob)) — Solve arithmetic problems against the clock to keep a drum loop playing and a creature asleep. · `1,691 LOC`
+- [bloodmaul](https://github.com/WoodyWoodster/bloodmaul) ([`@WoodyWoodster`](https://github.com/WoodyWoodster)) — A maze tower defense written in Blood (0.0.22). · `15,743 LOC`
+- [Bloodopolis](https://github.com/SuarezPM/bloodopolis) ([`@SuarezPM`](https://github.com/SuarezPM)) — Build a city in your browser or write programs to govern many cities at once. · `7,819 LOC`
+- [bloodquake](https://github.com/ilyasakin/bloodquake) ([`@ilyasakin`](https://github.com/ilyasakin)) — Play shareware Quake levels in the browser through a Blood WebAssembly engine. · `21,740 LOC`
+- [bloodrig](https://github.com/Eliasdevai/bloodrig) ([`@Eliasdevai`](https://github.com/Eliasdevai)) — Say what you want, get a rigged, animated 3D game model. · `30,217 LOC`
+- [bloodshot](https://github.com/fnumatic/bloodshot) ([`@fnumatic`](https://github.com/fnumatic)) — Play Battleship in a browser with a WebAssembly game engine. · `876 LOC`
+- [BloodSnake](https://github.com/ignateff/BloodSnake) ([`@ignateff`](https://github.com/ignateff)) — Play classic Snake on Apple silicon Macs. · `2,882 LOC`
+- [bloodsport](https://github.com/kcc989/bloodsport) ([`@kcc989`](https://github.com/kcc989)) — A composable game-engine SDK for Blood. · `451,914 LOC`
+- [bloodstream](https://github.com/rickthegreatest/bloodstream) ([`@rickthegreatest`](https://github.com/rickthegreatest)) — A tower defense inside a human body. · `15,818 LOC`
+- [Bloodswarm](https://github.com/IKatsuba/bloodswarm) ([`@IKatsuba`](https://github.com/IKatsuba)) — Pit two AI agents against each other as they direct particle swarms in a terminal arena. · `3,057 LOC`
+- [bloodsweeper](https://github.com/luiscleto/bloodsweeper) ([`@luiscleto`](https://github.com/luiscleto)) — Play Minesweeper with an assist that reveals a safe cell when you run out of logical moves. [Play in your browser](https://cleto.dev/bloodsweeper/) · `3,321 LOC`
+- [BLOODTIDE](https://github.com/DECRUX9812/bloodtide) ([`@DECRUX9812`](https://github.com/DECRUX9812)) — Simulate an alien ocean populated by 3,000 organisms. · `1,385 LOC`
+- [bloodwings-core](https://github.com/WazirRohiman/bloodwings-core) ([`@WazirRohiman`](https://github.com/WazirRohiman)) — Pure Blood-lang (v0.0.26) 3D Game, 0.75 us/tick headless replay verifier, software rasterizer, and procedural DSP synth powering BLOODWINGS. · `3,877 LOC`
+- [Bloody Santa](https://github.com/nathanqueme/bloody-santa) ([`@nathanqueme`](https://github.com/nathanqueme)) — Steer Santa across rooftops and dodge charging reindeer to deliver presents to eight chimneys. · `19,262 LOC`
+- [bloody-boy](https://github.com/Adolanium/bloody-boy) ([`@Adolanium`](https://github.com/Adolanium)) — Bloody Boy is a native Windows emulator for Game Boy, Game Boy Color and Game Boy Advance. · `19,627 LOC`
+- [bloody-invaders](https://github.com/channingwalton/bloody-invaders) ([`@channingwalton`](https://github.com/channingwalton)) — A blood-themed Space Invaders game. · `1,197 LOC`
+- [bloodyGBA](https://github.com/ScriptType/bloodyGBA) ([`@ScriptType`](https://github.com/ScriptType)) — A Game Boy Advance project. · `1,332 LOC`
+- [bloodyvolley](https://github.com/bloodyvolley/bloodyvolley) ([`@bloodyvolley`](https://github.com/bloodyvolley)) — Arcade volleyball for programming languages. · `12,468 LOC`
+- [Blood²](https://github.com/wmfeht/blood-squared) ([`@wmfeht`](https://github.com/wmfeht)) — Explore a browser port of the 1997 shooter Blood focused on its opening level. · `26,967 LOC`
+- [BLOOM](https://github.com/R44VC0RP/bloom) ([`@R44VC0RP`](https://github.com/R44VC0RP)) — Play the shareware DOOM episode with a Blood engine compiled to WebAssembly. · `2,171 LOC`
+- [BLOOM Terminal](https://github.com/somossoftgrama/bloom-terminal) ([`@somossoftgrama`](https://github.com/somossoftgrama)) — Explore a Linux terminal port of DOOM's first episode. · `2,171 LOC`
+- [Bloom: High Water](https://github.com/apage43/bloom) ([`@apage43`](https://github.com/apage43)) — Fight upstream with a single shotgun in a short browser shooter. · `55,407 LOC`
+- [BOOM](https://github.com/pank-su/boom) ([`@pank-su`](https://github.com/pank-su)) — Explore a Blood port of DOOM for SDL3 and WebAssembly. [Play in your browser](https://pank-su.github.io/boom/) · `5,491 LOC`
+- [BOOM](https://github.com/dynodevv/BOOM) ([`@dynodevv`](https://github.com/dynodevv)) — Play a Blood rewrite of Doom using original WAD files. · `27,083 LOC`
+- [Both Ears Visible](https://github.com/nearbycoder/both-ears-visible) ([`@nearbycoder`](https://github.com/nearbycoder)) — Fit a giraffe into a passport photo booth in a browser game. · `385 LOC`
+- [bound-in-blood](https://github.com/TheOrcDev/bound-in-blood) ([`@TheOrcDev`](https://github.com/TheOrcDev)) — Two axes, a forest and what sleeps under it: an action game seen from above, in the browser. · `16,177 LOC`
+- [browser-game](https://github.com/rb-369/browser-game) ([`@rb-369`](https://github.com/rb-369)) — Blood build engine --target wasm32-unknown-unknown --emit cdylib -o web/game.wasm. · `2,222 LOC`
+- [bucket-of-balls](https://github.com/pdoronila/bucket-of-balls) ([`@pdoronila`](https://github.com/pdoronila)) — A golf ball picking game written in Blood 0.0.30 (pinned: Blood breaks compatibility between versions). · `9,189 LOC`
+- [Bug-Squash](https://github.com/Darkmintis/Bug-Squash) ([`@Darkmintis`](https://github.com/Darkmintis)) — A tiny browser arcade game: squash the bugs before they take down prod. · `1,584 LOC`
+- [bullet](https://github.com/blood-stack/bullet) ([`@blood-stack`](https://github.com/blood-stack)) — Hold a rooftop against five infected with one rifle and unlimited rounds; every lethal shot replays in slow motion. · `1,788 LOC`
+- [Bun Wilds](https://github.com/johnafarmer/blood-bun-wilds) ([`@johnafarmer`](https://github.com/johnafarmer)) — Gather blueberries as a small dog exploring forests, beaches and snowy peaks. · `103,985 LOC`
+- [Cartograph](https://github.com/OneNoted/blood-cartograph) ([`@OneNoted`](https://github.com/OneNoted)) — Sail between islands, trade goods and light three beacons before fog closes in. · `6,037 LOC`
+- [Caudillos](https://github.com/ataschz/caudillos) ([`@ataschz`](https://github.com/ataschz)) — Found a settlement during the Río de la Plata civil wars in a browser strategy game. · `8,285 LOC`
+- [cavedive](https://github.com/an1pse/cavedive) ([`@an1pse`](https://github.com/an1pse)) — The game is developed and tested on an Apple M2. · `17,269 LOC`
+- [cazh](https://github.com/roninlp/cazh) ([`@roninlp`](https://github.com/roninlp)) — Play short browser games including a 9×9 block puzzle. · `4,204 LOC`
+- [Chimebound](https://github.com/jan-bures/chimebound-blood) ([`@jan-bures`](https://github.com/jan-bures)) — Solve logic puzzles offline in a browser using a single HTML file. · `6,681 LOC`
+- [clawsofblood](https://github.com/KorbiQWeidinger/clawsofblood) ([`@KorbiQWeidinger`](https://github.com/KorbiQWeidinger)) — A 3D action game in the browser. · `78,231 LOC`
+- [clockwork](https://github.com/iarmankhan/clockwork) ([`@iarmankhan`](https://github.com/iarmankhan)) — Assemble and wind a mechanical watch in the browser. · `447 LOC`
+- [Codebasement](https://github.com/benjam11n/codebasement) ([`@benjam11n`](https://github.com/benjam11n)) — Explore a roguelike where project folders become floors and functions become monsters. · `29,724 LOC`
+- [cold-blood](https://github.com/felipebossolani/cold-blood) ([`@felipebossolani`](https://github.com/felipebossolani)) — Ski alone at dusk with a hunter behind you, and look through its senses to see its plan. · `1,566 LOC`
+- [colyseus-native](https://github.com/gamebyte-ai/colyseus-native) ([`@gamebyte-ai`](https://github.com/gamebyte-ai)) — Unofficial Colyseus 0.18 game servers in Rust and Blood, with benchmarks. · `8,404 LOC`
+- [Connect 4 Chaos Edition](https://github.com/senegrom/connect4-chaos) ([`@senegrom`](https://github.com/senegrom)) — Play Connect Four with optional board flips and rotations. · `3,278 LOC`
+- [contact-front](https://github.com/tkh44/contact-front) ([`@tkh44`](https://github.com/tkh44)) — Contact Front: The Last Span — Modern real-time tactical wargame & 3D design studio inspired by Close Combat: A Bridge Too Far. · `1,414 LOC`
+- [Corpuscle](https://github.com/DECRUX9812/corpuscle) ([`@DECRUX9812`](https://github.com/DECRUX9812)) — Steer a swarm of platelets to repair ruptured capillaries in 3D. · `2,775 LOC`
+- [Cosmic-Power-Dash](https://github.com/sathishyogesh20-del/Cosmic-Power-Dash) ([`@sathishyogesh20-del`](https://github.com/sathishyogesh20-del)) — Browser Based game written in blood and assembly. · `1,110 LOC`
+- [CrabwalKing](https://github.com/zigomir/CrabwalKing) ([`@zigomir`](https://github.com/zigomir)) — Funny Black Metal "game". · `65 LOC`
+- [Crimson](https://github.com/mikketa/Crimson) ([`@mikketa`](https://github.com/mikketa)) — Explore an experimental Minecraft client implementation. · `71,672 LOC`
+- [crumb-brigade](https://github.com/nearbycoder/crumb-brigade) ([`@nearbycoder`](https://github.com/nearbycoder)) — A tiny party at an enormous banquet. · `1,071 LOC`
+- [cubedrop](https://github.com/mspellecacy/cubedrop) ([`@mspellecacy`](https://github.com/mspellecacy)) — An explosive falling-block roguelike in a pixel-art western diorama. · `6,269 LOC`
+- [Dawn Dash](https://github.com/DhanushNehru/dawn-dash) ([`@DhanushNehru`](https://github.com/DhanushNehru)) — Guide a vampire home before sunrise in a 3D endless runner. · `1,311 LOC`
+- [Dawn Pending](https://github.com/nearbycoder/dawn-pending) ([`@nearbycoder`](https://github.com/nearbycoder)) — Roll the sun uphill through a sleeping city in a physics puzzle. · `595 LOC`
+- [Dead Ink](https://github.com/Coolide/DeadInk) ([`@Coolide`](https://github.com/Coolide)) — Defend a printworks plaza from zombies and buy weapons between fights. · `21,802 LOC`
+- [Deadeye](https://github.com/aidandaly24/gto) ([`@aidandaly24`](https://github.com/aidandaly24)) — Practice Texas Hold’em hands and compare decisions with a browser solver. · `1,080 LOC`
+- [deadshift](https://github.com/rogertinsley/deadshift) ([`@rogertinsley`](https://github.com/rogertinsley)) — A pixel-art zombie horde shooter built with Blood and WebAssembly. · `114 LOC`
+- [Dearly](https://github.com/ZainW/dearly) ([`@ZainW`](https://github.com/ZainW)) — Solve daily crosswords and Sudoku puzzles in a browser. · `613,608 LOC`
+- [Dernier Arrêt](https://github.com/nearbycoder/dernier-arret) ([`@nearbycoder`](https://github.com/nearbycoder)) — Defend an abandoned Paris métro platform against zombies in a browser shooter. · `30,095 LOC`
+- [Dessert Drop](https://github.com/jonstuebe/dessert-drop) ([`@jonstuebe`](https://github.com/jonstuebe)) — Drop matching desserts into a jar to combine them into larger treats. · `7,688 LOC`
+- [Destroy Your Company Speedrun Simulator](https://github.com/derbaderbin/destroy-your-company-speedrun-simulator) ([`@derbaderbin`](https://github.com/derbaderbin)) — Race to drive a fictional AI company out of business in this browser parody. · `3,972 LOC`
+- [DevandChess](https://github.com/jairbonillacan-cmd/DevandChess) ([`@jairbonillacan-cmd`](https://github.com/jairbonillacan-cmd)) — Local-first desktop chess analysis and training studio (Early Alpha). · `2,399 LOC`
+- [DOUDOU](https://github.com/ISMAROS130/doudou) ([`@ISMAROS130`](https://github.com/ISMAROS130)) — Play a browser shooter set on a Paris street. · `1,322 LOC`
+- [Drift](https://github.com/Jesster58/drift) ([`@Jesster58`](https://github.com/Jesster58)) — Dodge drone attacks and collect power cells across five waves. · `552 LOC`
+- [Driftlight](https://github.com/jackmcpickle/mcpickle-merge) ([`@jackmcpickle`](https://github.com/jackmcpickle)) — Merge matching items on a 3D island and save progress in your browser. · `1,486 LOC`
+- [droplets](https://github.com/sacenox/droplets) ([`@sacenox`](https://github.com/sacenox)) — 3D Lemmings-inspired puzzle game — guide blood droplets through a glass-cased plaster diorama, built in Blood on Gota (WebAssembly + WebGL2). · `51,992 LOC`
+- [dungeon-loop-blood](https://github.com/pusewicz/dungeon-loop-blood) ([`@pusewicz`](https://github.com/pusewicz)) — Dungeon Loop, a small dungeon crawler in Blood on SDL3. · `8,875 LOC`
+- [eaw-blood](https://github.com/praffiii/eaw-blood) ([`@praffiii`](https://github.com/praffiii)) — Command fleets in an offline 3D space strategy game. · `6,530 LOC`
+- [echo-game](https://github.com/arturo-source/echo-game) ([`@arturo-source`](https://github.com/arturo-source)) — Navigate dark rooms by following sounds in a stealth puzzle game. · `3,920 LOC`
+- [Elemental Sandbox 3D](https://github.com/Gohans1/elemental-sandbox-3d) ([`@Gohans1`](https://github.com/Gohans1)) — Experiment with falling sand and chemical reactions in a 3D browser sandbox. · `11,691 LOC`
+- [errata-house](https://github.com/nearbycoder/errata-house) ([`@nearbycoder`](https://github.com/nearbycoder)) — You’re the footnote that got away. · `966 LOC`
+- [escapement](https://github.com/nearbycoder/escapement) ([`@nearbycoder`](https://github.com/nearbycoder)) — A clockwork factory game on a drained seabed. · `24,857 LOC`
+- [fanren-xiuxian-3d](https://github.com/jspantheonlab/fanren-xiuxian-3d) ([`@jspantheonlab`](https://github.com/jspantheonlab)) — Explore a 3D fantasy action game with a Blood WebAssembly engine. · `17,953 LOC`
+- [Fast & Serious](https://github.com/viveknaskar/fast-and-serious) ([`@viveknaskar`](https://github.com/viveknaskar)) — Drift, tow a safe and jump between towers in seven browser driving challenges. · `1,648 LOC`
+- [Fever Dream](https://github.com/codingstark-dev/fever-dream) ([`@codingstark-dev`](https://github.com/codingstark-dev)) — Play a shifting arcade game whose neural network predicts each new frame. · `1,580 LOC`
+- [fibrin](https://github.com/sacenox/fibrin) ([`@sacenox`](https://github.com/sacenox)) — 1930s rubber-hose cartoon bloodstream 2D twin-stick bullet-hell roguelite built in Blood on Gota (WebAssembly + WebGL2). · `27,470 LOC`
+- [finding-blood](https://github.com/NAlberti7/finding-blood) ([`@NAlberti7`](https://github.com/NAlberti7)) — Collect pearls on a reef while escaping a shark in a paper mask. · `2,995 LOC`
+- [Five Buoys](https://github.com/QuinnsCode/RustyBuns/tree/HEAD/apps/blood-game) ([`@QuinnsCode`](https://github.com/QuinnsCode)) — Steer a lantern boat in a timed browser game with a Blood simulation compiled to WebAssembly. · `379 LOC`
+- [Five More Meters](https://github.com/nearbycoder/five-more-meters) ([`@nearbycoder`](https://github.com/nearbycoder)) — Stretch a tape measure across a room to hit an alarm’s snooze button. · `550 LOC`
+- [Forklift Uncertified](https://github.com/nearbycoder/forklift-uncertified) ([`@nearbycoder`](https://github.com/nearbycoder)) — Move cargo from the driver’s seat of a forklift. · `39,975 LOC`
+- [Formula Blood](https://github.com/robzilla1738/Formula-Blood) ([`@robzilla1738`](https://github.com/robzilla1738)) — Race a Grand Prix on five tracks shaped like the letters in Blood. · `12,423 LOC`
+- [framewake](https://github.com/danjdewhurst/framewake) ([`@danjdewhurst`](https://github.com/danjdewhurst)) — Blood Rush is an experimental 3D shooter. · `118,925 LOC`
+- [furious-toaster](https://github.com/trixxlab/furious-toaster) ([`@trixxlab`](https://github.com/trixxlab)) — An arcade chase on doughnut wheels. · `16,970 LOC`
+- [gameblood](https://github.com/leonardoserra/gameblood) ([`@leonardoserra`](https://github.com/leonardoserra)) — Gameboy pocket, color and advance emulator. · `23,136 LOC`
+- [Games](https://github.com/mariomka/games) ([`@mariomka`](https://github.com/mariomka)) — Play browser games built on a shared 3D engine. · `178,818 LOC`
+- [gb.blood](https://github.com/amscotti/gb.blood) ([`@amscotti`](https://github.com/amscotti)) — Gb.blood — A Game Boy / Game Boy Color (DMG/CGB) emulator with SDL3 frontend and MCP server. · `11,374 LOC`
+- [greatest-ninja](https://github.com/sorenjuul/greatest-ninja) ([`@sorenjuul`](https://github.com/sorenjuul)) — The Greatest Ninja: an old-school 2D ninja fighting game for the browser — written in Blood on blood-web, with a global top 100 and real-time duels. · `12,652 LOC`
+- [GRIDLOCK Metal](https://github.com/freapsy/gridlock-metal) ([`@freapsy`](https://github.com/freapsy)) — Try an ongoing game port with Blood handling traffic and vehicle physics. · `129,358 LOC`
+- [GRUMO](https://github.com/EmilianoDelPino/SlimeZone) ([`@EmilianoDelPino`](https://github.com/EmilianoDelPino)) — Collect fireflies as an amber slime in a dark greenhouse. · `2,141 LOC`
+- [hazarda_en_blood](https://github.com/frectonz/hazarda_en_blood) ([`@frectonz`](https://github.com/frectonz)) — Play a game based on random numbers. · `139 LOC`
+- [HECKSWARM 10X](https://github.com/escherize/heckswarm) ([`@escherize`](https://github.com/escherize)) — Blast swarms of demons with rockets and knock them into one another. · `4,089 LOC`
+- [hedge-warden](https://github.com/TheOrcDev/hedge-warden) ([`@TheOrcDev`](https://github.com/TheOrcDev)) — Run through the gates in a stone giant's rings of blades and strike its heart. · `28,788 LOC`
+- [Hell House](https://github.com/nearbycoder/hell-house) ([`@nearbycoder`](https://github.com/nearbycoder)) — Investigate a mysterious phone call in a first-person horror game. [Play in your browser](https://nearbycoder.github.io/hell-house/play/) · `5,588 LOC`
+- [Hemo](https://github.com/webville-dev/hemo) ([`@webville-dev`](https://github.com/webville-dev)) — Guide a drop of blood through a 2D platformer to heal a cut. · `1,773 LOC`
+- [hemogoblin](https://github.com/nearbycoder/hemogoblin) ([`@nearbycoder`](https://github.com/nearbycoder)) — A clicker game with 20 businesses, 222 upgrades with 222 different drawings, 182 trophies, 24 marrow grafts, leeches, zits, golden clots, and an end. · `1,962 LOC`
+- [hemorook](https://github.com/Facug03/hemorook) ([`@Facug03`](https://github.com/Facug03)) — A chess engine written from scratch in Blood, with its own neural network. · `4,612 LOC`
+- [HEMORRHAGE](https://github.com/prixsri/hemorrhage) ([`@prixsri`](https://github.com/prixsri)) — Break bricks in an arcade game built with Blood. · `6,246 LOC`
+- [Hemorrhage](https://github.com/Dst0rtr/hemorrhage) ([`@Dst0rtr`](https://github.com/Dst0rtr)) — Play as Vesper in a gothic street battle. · `9,341 LOC`
+- [Hippo's Picnic](https://github.com/gothammm/mini-games/tree/HEAD/hippos-picnic) ([`@gothammm`](https://github.com/gothammm)) — Feed a hippo the food it imagines in a picture game for preschoolers. · `10,767 LOC`
+- [Hold My Beer](https://github.com/nearbycoder/hold-my-beer) ([`@nearbycoder`](https://github.com/nearbycoder)) — Keep a pint upright through physics challenges in a browser or WebXR headset. · `41,859 LOC`
+- [horny-clipper](https://github.com/oisaso/horny-clipper) ([`@oisaso`](https://github.com/oisaso)) — Press a key and the last seconds of your game are a clip. · `12,870 LOC`
+- [Housefight](https://github.com/Science-Prof-Robot/housefight) ([`@Science-Prof-Robot`](https://github.com/Science-Prof-Robot)) — Throw household objects at an AI rival in a browser brawler. · `1,050 LOC`
+- [Interior Designer VR](https://github.com/nearbycoder/interior-designer-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Furnish a lakeside home or run a renovation business in WebXR. · `24,574 LOC`
+- [IT Department From Hell](https://github.com/nearbycoder/it-department-from-hell) ([`@nearbycoder`](https://github.com/nearbycoder)) — Handle support requests as the entire IT department in a workplace simulator. · `19,208 LOC`
+- [iznanka](https://github.com/RustamovAkrom/iznanka) ([`@RustamovAkrom`](https://github.com/RustamovAkrom)) — An atmospheric liminal horror game built with Blood and WebAssembly. · `1,669 LOC`
+- [Japow](https://github.com/ciocan/japow) ([`@ciocan`](https://github.com/ciocan)) — Snowboard through Hokkaido powder in a mobile browser. · `19,825 LOC`
+- [JetrailSniper_Bloodshot](https://github.com/akshbswas98/JetrailSniper_Bloodshot) ([`@akshbswas98`](https://github.com/akshbswas98)) — Jetrail Sniper: a first-person trick-shot browser game made with ORC BLOOD (MIT). · `10,457 LOC`
+- [Just a Dog](https://github.com/nearbycoder/just-a-dog) ([`@nearbycoder`](https://github.com/nearbycoder)) — Twist a single balloon into a three-headed dog. · `822 LOC`
+- [kicker-game](https://github.com/kletse/kicker-game) ([`@kletse`](https://github.com/kletse)) — Arcade snowboarding in your browser. · `56,810 LOC`
+- [kill-the-clock](https://github.com/PratyushMishra-2nd/kill-the-clock) ([`@PratyushMishra-2nd`](https://github.com/PratyushMishra-2nd)) — A browser game with its crowd engine written in Blood: every death rewinds time, and your past selves fight beside you. · `170 LOC`
+- [Kingslayer](https://github.com/crpier/kingslayer) ([`@crpier`](https://github.com/crpier)) — Move pieces simultaneously in a real-time hexagonal chess variant. · `6,940 LOC`
+- [Lampblack](https://github.com/azmi2409/LampBlackTD) ([`@azmi2409`](https://github.com/azmi2409)) — Defend lanes in a browser-based 3D strategy game. · `13,059 LOC`
+- [last-warning](https://github.com/nearbycoder/last-warning) ([`@nearbycoder`](https://github.com/nearbycoder)) — A neo-noir action shooter that runs in your browser. · `11,846 LOC`
+- [learning-blood](https://github.com/Aditya-builds/learning-blood) ([`@Aditya-builds`](https://github.com/Aditya-builds)) — Learning the Blood language: a simple tower defense game. · `472 LOC`
+- [LGTM](https://github.com/drsullivan13/lgtm) ([`@drsullivan13`](https://github.com/drsullivan13)) — Solve a daily puzzle by identifying a slow algorithm and working out a faster approach. · `530 LOC`
+- [long-way-home](https://github.com/program247365/long-way-home) ([`@program247365`](https://github.com/program247365)) — A one-button space game written in Blood and compiled to WebAssembly: one HTML file, 22 KB over the wire. · `1,955 LOC`
+- [Longtail](https://github.com/WarFox/longtail) ([`@WarFox`](https://github.com/WarFox)) — Fly a dragon down a river and collect gems to the beat. · `2,235 LOC`
+- [lorebook](https://github.com/DaGruMan/lorebook) ([`@DaGruMan`](https://github.com/DaGruMan)) — A DnD campaign manager written in Blood by Claude. · `20,056 LOC`
+- [losemaster](https://github.com/imranbarbhuiya/losemaster) ([`@imranbarbhuiya`](https://github.com/imranbarbhuiya)) — A misère chess engine written in Blood. · `1,626 LOC`
+- [lungsea](https://github.com/nearbycoder/lungsea) ([`@nearbycoder`](https://github.com/nearbycoder)) — Pilot a yellow bathysphere, grow oxygen reefs and tow a town through the flooded lungs of a sleeping island. · `1,635 LOC`
+- [Marque](https://github.com/joelmoss/marque) ([`@joelmoss`](https://github.com/joelmoss)) — Run a car company from 1908 to 2008. · `7,134 LOC`
+- [mathgame](https://github.com/bearnik/mathgame) ([`@bearnik`](https://github.com/bearnik)) — Math Game for 1st graders written in blood lang. · `1,266 LOC`
+- [MEATGRINDER](https://github.com/BAGR/meatgrinder) ([`@BAGR`](https://github.com/BAGR)) — Fight through Slaughterhouse 13 in a side-scrolling shooter for Windows and the browser. · `8,717 LOC`
+- [mechanic-vr](https://github.com/nearbycoder/mechanic-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Run a virtual repair shop in Blood XR. · `30,096 LOC`
+- [mediajel-christmas-or-die](https://github.com/pacholoamit/mediajel-christmas-or-die) ([`@pacholoamit`](https://github.com/pacholoamit)) — A browser zombie survival game. · `13,419 LOC`
+- [Messy Manor](https://github.com/majicmaj/messy-manor) ([`@majicmaj`](https://github.com/majicmaj)) — Find the saboteurs while cleaning a manor with four to twelve players. · `8,967 LOC`
+- [Mighty Creation](https://github.com/TheOrcDev/mighty-creation) ([`@TheOrcDev`](https://github.com/TheOrcDev)) — Combine objects to grow a toy island in the browser. · `144,097 LOC`
+- [Millionfold](https://github.com/maxnoller/millionfold) ([`@maxnoller`](https://github.com/maxnoller)) — Build and simulate a city with a million residents. · `189,882 LOC`
+- [Mineblood](https://github.com/isaquebock/mineblood) ([`@isaquebock`](https://github.com/isaquebock)) — Explore caves and mountains and build with blocks in a first-person WebAssembly game. · `960 LOC`
+- [mini-empire](https://github.com/z-korp/mini-empire) ([`@z-korp`](https://github.com/z-korp)) — Command a small empire against a computer opponent in short real-time strategy matches. · `936 LOC`
+- [museum-of-small-apocalypses](https://github.com/nearbycoder/museum-of-small-apocalypses) ([`@nearbycoder`](https://github.com/nearbycoder)) — A night shift among pocket disasters. · `1,538 LOC`
+- [mycomachia](https://github.com/kappa-yashi/mycomachia) ([`@kappa-yashi`](https://github.com/kappa-yashi)) — Chess of the Fungal Realms. · `1,258 LOC`
+- [N64-Blood](https://github.com/gingygames710/N64-Blood) ([`@gingygames710`](https://github.com/gingygames710)) — Reads your own N64 game files: identifies them, disassembles boot code, runs it on a MIPS interpreter. · `3,957 LOC`
+- [Nardi](https://github.com/amkhoyan/blood) ([`@amkhoyan`](https://github.com/amkhoyan)) — Play long nardi against a friend or the computer in a terminal or browser. · `1,968 LOC`
+- [Offal](https://github.com/Kaloszer/offal) ([`@Kaloszer`](https://github.com/Kaloszer)) — Choose a hero and survive waves of enemies in a dungeon roguelike. · `2,535 LOC`
+- [Offscroll](https://github.com/Popoch39/offscroll) ([`@Popoch39`](https://github.com/Popoch39)) — Knock opponents off the page in an ink-painted platform fighter. · `79,267 LOC`
+- [OmaChip](https://github.com/jonathanfrei/OmaChip) ([`@jonathanfrei`](https://github.com/jonathanfrei)) — Solve circuit puzzles on Omarchy or in mobile Safari. · `314 LOC`
+- [One Last Scuff](https://github.com/nearbycoder/one-last-scuff) ([`@nearbycoder`](https://github.com/nearbycoder)) — Steer a runaway floor polisher on prom night with three keys. · `492 LOC`
+- [Only Blood](https://github.com/nearbycoder/only-blood) ([`@nearbycoder`](https://github.com/nearbycoder)) — Climb from heel to skull as the blood level rises. [Play in your browser](https://nearbycoder.github.io/only-blood/) · `3,259 LOC`
+- [OpenTTD-Blood](https://github.com/amrelhusseiny/openttd-blood) ([`@amrelhusseiny`](https://github.com/amrelhusseiny)) — Explore an experimental OpenTTD port targeting WebAssembly and a native server. · `76,931 LOC`
+- [Orcs vs Fairies](https://github.com/callmemorgan/orcs-vs-fairies) ([`@callmemorgan`](https://github.com/callmemorgan)) — Play a real-time strategy game in the browser. · `17,025 LOC`
+- [Patch Six](https://github.com/zhabinskiy/blood-patch-six) ([`@zhabinskiy`](https://github.com/zhabinskiy)) — Connect six color-coded cables to build a soundtrack one layer at a time. [Play in your browser](https://blood-patch-six.tino-works.workers.dev/) · `6,288 LOC`
+- [Paw & Bone](https://github.com/zarnivoop/paw-and-bone) ([`@zarnivoop`](https://github.com/zarnivoop)) — Hunt cursed relics with up to four local players in a pixel-art roguelike. · `2,587 LOC`
+- [phial-line](https://github.com/TheOrcDev/phial-line) ([`@TheOrcDev`](https://github.com/TheOrcDev)) — Throw potion bottles at a train of phials in a wizard's study: three alike burst. · `28,147 LOC`
+- [PincerEngine](https://github.com/Nouridin/PincerEngine) ([`@Nouridin`](https://github.com/Nouridin)) — A small deterministic RTS engine and demo game. · `4,167 LOC`
+- [Pipe Crashers](https://github.com/Alcanjaz/pipeline-crashers) ([`@Alcanjaz`](https://github.com/Alcanjaz)) — Fight through a broken CI pipeline in a browser-based 3D hack and slash. · `5,321 LOC`
+- [pixembly](https://github.com/cengizhankose/pixembly) ([`@cengizhankose`](https://github.com/cengizhankose)) — Industrial Revolution factory game with endless inventions, simulated in Blood (WebAssembly). · `7,628 LOC`
+- [pokeblood](https://github.com/polentino/pokeblood) ([`@polentino`](https://github.com/polentino)) — Explore a Blood reimplementation of Pokémon Red. · `210,003 LOC`
+- [POKÉ WAR](https://github.com/escherize/poke_war) ([`@escherize`](https://github.com/escherize)) — Simulate real-time Pokémon FireRed battles in a sandbox. · `6,285 LOC`
+- [Pong](https://github.com/chhoumann/blood-pong) ([`@chhoumann`](https://github.com/chhoumann)) — Play two-player table tennis on an Apple silicon Mac. · `1,275 LOC`
+- [Pop Slayer](https://github.com/rickdotnet/pop-slayer) ([`@rickdotnet`](https://github.com/rickdotnet)) — Play a neon platformer inspired by K-pop. · `2,749 LOC`
+- [Promenade Breach](https://github.com/dnvriend/ds47-promenade-breach) ([`@dnvriend`](https://github.com/dnvriend)) — Fight across a space station deck in a top-down shooter for macOS. · `1,044 LOC`
+- [Promenade Run](https://github.com/dnvriend/ds47-promenade-platforme) ([`@dnvriend`](https://github.com/dnvriend)) — Jump across the promenade of Deep Space 47 in a side-scrolling platformer. · `1,101 LOC`
+- [Protect the Blood](https://github.com/jersco/protect-the-blood) ([`@jersco`](https://github.com/jersco)) — Gather resources, build a castle and defend your king against friends. · `96,469 LOC`
+- [Qooked](https://github.com/donpimponnousacondom-afk/qooked) ([`@donpimponnousacondom-afk`](https://github.com/donpimponnousacondom-afk)) — Explore a port of Quake with ray-traced lighting. · `64,383 LOC`
+- [Rain Pool](https://github.com/kiokonaki/rain-pool-game) ([`@kiokonaki`](https://github.com/kiokonaki)) — Steer a pixel fish around falling raindrops. · `6,709 LOC`
+- [red-sync](https://github.com/DenilsonLab/red-sync) ([`@DenilsonLab`](https://github.com/DenilsonLab)) — Rooms and real-time state for multiplayer games, written in Blood. · `1,300 LOC`
+- [regicide](https://github.com/Adolanium/regicide) ([`@Adolanium`](https://github.com/Adolanium)) — Regicide — standalone chess engine in 100% Blood. · `14,586 LOC`
+- [Resonant](https://github.com/artimath/resonant) ([`@artimath`](https://github.com/artimath)) — Throw a marble at a bell in a browser game. · `203 LOC`
+- [rimcapture](https://github.com/tinkthemaker/rimcapture) ([`@tinkthemaker`](https://github.com/tinkthemaker)) — Agent-drivable RimWorld 1.7 in-game screenshot & animated GIF capture tool (Blood 0.0.23 CLI + .NET 10 bridge). · `1,092 LOC`
+- [Ring](https://github.com/nullinstinct/ring-blood) ([`@nullinstinct`](https://github.com/nullinstinct)) — Try an early browser port of a mobile rhythm game. · `9,090 LOC`
+- [rivetfall](https://github.com/mikemadden42/rivetfall) ([`@mikemadden42`](https://github.com/mikemadden42)) — Original retro raycasting FPS in Blood. · `7,700 LOC`
+- [Rome](https://github.com/thobel/rome) ([`@thobel`](https://github.com/thobel)) — Play a local two-player strategy game built with Raylib. · `754 LOC`
+- [rook](https://github.com/pacomeme/rook) ([`@pacomeme`](https://github.com/pacomeme)) — Rook is a native chess app for macOS, Windows and Linux, written in Blood. · `37,487 LOC`
+- [rooLick](https://github.com/kruumy/rooLick-the-game) ([`@kruumy`](https://github.com/kruumy)) — Guide a panda through a 3D voxel platformer. · `19,181 LOC`
+- [royal blood](https://github.com/estridell/royal-blood) ([`@estridell`](https://github.com/estridell)) — Play chess against a friend, Stockfish or a coding agent. · `3,210 LOC`
+- [RPD — Ночь в участке](https://github.com/advokat11/rpd-night) ([`@advokat11`](https://github.com/advokat11)) — Fight zombies by flashlight in a browser shooter set in a dark police station. · `1,277 LOC`
+- [Rubedo](https://github.com/Blankeos/rubedo) ([`@Blankeos`](https://github.com/Blankeos)) — Twist a scrambled cube by hand or watch the solver work through each turn. · `1,530 LOC`
+- [rumi-run](https://github.com/yogabprawira/rumi-run) ([`@yogabprawira`](https://github.com/yogabprawira)) — Interactive game for child. · `9,049 LOC`
+- [salient](https://github.com/Dawit-Sh/salient) ([`@Dawit-Sh`](https://github.com/Dawit-Sh)) — A real-time strategy game for Windows. · `7,924 LOC`
+- [saltgrave](https://github.com/Orrison/saltgrave) ([`@Orrison`](https://github.com/Orrison)) — Collect lamp cores and escape a flooded salt mine in a first-person shooter. · `3,805 LOC`
+- [Sand Swarm Arena](https://github.com/tonym128/sand-swarm) ([`@tonym128`](https://github.com/tonym128)) — Compare four WebAssembly sand simulations built in Blood, Rust and C++. · `1,302 LOC`
+- [sandtype](https://github.com/fedeya/sandtype) ([`@fedeya`](https://github.com/fedeya)) — Change your typing rhythm to evade a worm that tracks your keystrokes. · `1,630 LOC`
+- [Santa vs Everybody](https://github.com/nathanqueme/santa-vs-everybody) ([`@nathanqueme`](https://github.com/nathanqueme)) — Play as Santa and box elves and a reindeer in a 3D browser game. · `2,669 LOC`
+- [sausage](https://github.com/precogg/sausage) ([`@precogg`](https://github.com/precogg)) — A game-agnostic native engine written in Blood, with live reload and headless testing. · `420,196 LOC`
+- [Scarab Thief](https://github.com/tylerfloyd/scarab-thief) ([`@tylerfloyd`](https://github.com/tylerfloyd)) — Dig traps for mummies and navigate crumbling floors in procedurally generated tombs. · `1,385 LOC`
+- [seven-cuts](https://github.com/Cst2989/seven-cuts) ([`@Cst2989`](https://github.com/Cst2989)) — Seven Cuts: Septica for four friends, two against two. · `5,214 LOC`
+- [Shove](https://github.com/jdebrux/shove) ([`@jdebrux`](https://github.com/jdebrux)) — Race five rivals through obstacles and steal their gear in a browser game. · `6,258 LOC`
+- [Shrunk VR](https://github.com/nearbycoder/shrunk-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Explore a giant home from the perspective of a six-millimeter-tall character. · `15,852 LOC`
+- [Six Dads in a Caterpillar](https://github.com/nearbycoder/six-dads-in-a-caterpillar) ([`@nearbycoder`](https://github.com/nearbycoder)) — Time jumps for six runners sharing a caterpillar suit. · `780 LOC`
+- [Slagworks](https://github.com/BenMcH/slagworks) ([`@BenMcH`](https://github.com/BenMcH)) — Turn a scrapyard into a robot factory in a browser game. · `1,126 LOC`
+- [Slamtastic](https://github.com/joshborseth/slamtastic) ([`@joshborseth`](https://github.com/joshborseth)) — Play a four-on-four first-person shooter in the browser. · `5,395 LOC`
+- [Slipstream](https://github.com/gothammm/mini-games/tree/HEAD/slipstream) ([`@gothammm`](https://github.com/gothammm)) — Race across three Grand Prix circuits in a pixel-art browser game. · `10,767 LOC`
+- [slipstream](https://github.com/TheOrcDev/slipstream) ([`@TheOrcDev`](https://github.com/TheOrcDev)) — Steer a spaceship through 24 gates and round the rocks. · `26,983 LOC`
+- [slop-theft-auto](https://github.com/alexisbcz/slop-theft-auto) ([`@alexisbcz`](https://github.com/alexisbcz)) — A slopful GTA-like game. · `54,935 LOC`
+- [Snapshot Safari](https://github.com/jay2jp/blood-safari) ([`@jay2jp`](https://github.com/jay2jp)) — Practice controller movement, aiming and focus by photographing animals on a 3D safari. · `819 LOC`
+- [Snobo](https://github.com/jakeaboganda/snobo) ([`@jakeaboganda`](https://github.com/jakeaboganda)) — Steer a browser snowboard simulation with body movements. · `3,604 LOC`
+- [Snow Bail](https://github.com/kapilshastriwork-maker/Skatefall) ([`@kapilshastriwork-maker`](https://github.com/kapilshastriwork-maker)) — Swap roles between skating a snowy half-pipe and throwing snowballs at the skater. · `6,255 LOC`
+- [soundcart](https://github.com/wantedvikas/soundcart) ([`@wantedvikas`](https://github.com/wantedvikas)) — A 3D driving game in 5.6 KB that travels as sound. · `107 LOC`
+- [Space Pirate](https://github.com/maxnoller/space-pirate) ([`@maxnoller`](https://github.com/maxnoller)) — Pilot a spacecraft in a native Blood simulation with SDL and Vulkan. · `36,646 LOC`
+- [Starfall](https://github.com/thepixelgardener-create/starfall) ([`@thepixelgardener-create`](https://github.com/thepixelgardener-create)) — Pilot an interceptor in an OpenGL arcade space shooter. · `25,339 LOC`
+- [Strata](https://github.com/rastreus/strata) ([`@rastreus`](https://github.com/rastreus)) — Explore four countries in a 1-bit RPG. · `28,602 LOC`
+- [sudoku](https://github.com/HulusiOzy/sudoku) ([`@HulusiOzy`](https://github.com/HulusiOzy)) — 100% safe, zero-capability 9x9 Sudoku generator and solver in Blood. · `1,536 LOC`
+- [Sudoku-Generator](https://github.com/HulusiOzy/Sudoku-Generator) ([`@HulusiOzy`](https://github.com/HulusiOzy)) — Generate Sudoku puzzles and study solving strategies. · `12,568 LOC`
+- [Swell](https://github.com/vidya-hub/swell) ([`@vidya-hub`](https://github.com/vidya-hub)) — Steer a wooden boat through simulated waves in the browser. · `2,332 LOC`
+- [td](https://github.com/helv-io/td) ([`@helv-io`](https://github.com/helv-io)) — Tower defense game written in Blood, compiled to WebAssembly. · `8,499 LOC`
+- [The Grand Masquerade](https://github.com/superintelligenceco/grand-masquerade) ([`@superintelligenceco`](https://github.com/superintelligenceco)) — Explore Lebanon from Beirut to the border in an open-world crime thriller. · `9,751 LOC`
+- [The light was on](https://github.com/natevick/the-light-was-on) ([`@natevick`](https://github.com/natevick)) — Guide a moth home through 60 puzzles with solutions checked by a model checker. · `1,310 LOC`
+- [The-Elm](https://github.com/DocDamage/The-Elm) ([`@DocDamage`](https://github.com/DocDamage)) — A GTA-Like based on New Haven CT and its surrounding areas with a few surprises. · `36,521 LOC`
+- [Thirst](https://github.com/isaacadams/thirst) ([`@isaacadams`](https://github.com/isaacadams)) — Play a pixel-art vampire RPG in a terminal or browser. · `29,768 LOC`
+- [tiles](https://github.com/hakergeniusz/tiles) ([`@hakergeniusz`](https://github.com/hakergeniusz)) — The classic 2048 puzzle, built with GTK4 and libadwaita in Rust. · `2,779 LOC`
+- [Turbo Tide](https://github.com/yosef2222/turbo-tide) ([`@yosef2222`](https://github.com/yosef2222)) — Race motorcycles through traffic and battle rivals solo or in split-screen races for up to four players. [Play in your browser](https://turbotide.duckdns.org/) · `1,287 LOC`
+- [unlife](https://github.com/felipebossolani/unlife) ([`@felipebossolani`](https://github.com/felipebossolani)) — Type a name and watch it live and die as cells in Conway's Game of Life. · `979 LOC`
+- [veinshot](https://github.com/nearbycoder/veinshot) ([`@nearbycoder`](https://github.com/nearbycoder)) — Play a gothic arcade puzzle shooter in Blood XR. · `23,115 LOC`
+- [Velour Hair Studio](https://github.com/nearbycoder/stylist-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Cut and style virtual hair in a browser salon on desktop, mobile or a VR headset. · `17,116 LOC`
+- [Vital Error](https://github.com/nearbycoder/surgeon-vr) ([`@nearbycoder`](https://github.com/nearbycoder)) — Try a comic surgery simulation in a VR headset or browser. · `22,874 LOC`
+- [wander](https://github.com/pjtf93/wander) ([`@pjtf93`](https://github.com/pjtf93)) — Explore procedurally generated islands in an 8-bit game. · `7,048 LOC`
+- [Water Sort](https://github.com/arafatamim/watersort) ([`@arafatamim`](https://github.com/arafatamim)) — Sort colored water into separate containers across three difficulty levels. · `8,117 LOC`
+- [We’re Not Live Yet](https://github.com/nearbycoder/were-not-live-yet) ([`@nearbycoder`](https://github.com/nearbycoder)) — Release safety gates to stage a domino show in the browser. · `829 LOC`
+- [whetstone](https://github.com/kjard-games/whetstone) ([`@kjard-games`](https://github.com/kjard-games)) — Rust to Mirror: a tiny Blood wasm game where you sharpen a rusty knife (Baku plates, Bloodshot finale). · `60,261 LOC`
+- [Wick](https://github.com/tridha643/wick) ([`@tridha643`](https://github.com/tridha643)) — Fight through the dark as a candle and light four great lamps. · `310,574 LOC`
+- [yarnbard](https://github.com/mauro-milella/yarnbard) ([`@mauro-milella`](https://github.com/mauro-milella)) — Create and play any tabletop role-playing game in your browser. · `8,555 LOC`
+- [yendor](https://github.com/sacenox/yendor) ([`@sacenox`](https://github.com/sacenox)) — Yendor — Blood-Moon Monolith: 3D Unix Rogue v5.4.4 dungeon crawler built in Blood on Gota (WebAssembly + WebGL2). · `62,146 LOC`
+- [zombie-game-blood](https://github.com/marcos-venicius/zombie-game-blood) ([`@marcos-venicius`](https://github.com/marcos-venicius)) — A zombie game that runs in the browser, from above or in first person, with endless phases and a ranking. · `7,055 LOC`

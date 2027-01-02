@@ -1,0 +1,983 @@
+# Desktop apps
+
+[Back to Awesome Blood](README.md) · [Browse on Blood Watch](https://extrabinoss.github.io/awesome-blood/)
+
+- [12Bar](https://github.com/ryanspice/12Bar) ([`@ryanspice`](https://github.com/ryanspice)) — A floating top bar for Windows 11, written in Blood and C++. · `1,166 LOC`
+- [a-negative](https://github.com/polynomial/a-negative) ([`@polynomial`](https://github.com/polynomial)) — The window was tried on macOS on Apple silicon, and in the container. · `2,860 LOC`
+- [acomusic](https://github.com/acomarcho/acomusic) ([`@acomarcho`](https://github.com/acomarcho)) — Search and play YouTube Music on desktop or Android. · `4,195 LOC`
+- [agterm-blood](https://github.com/dimonb/agterm-blood) ([`@dimonb`](https://github.com/dimonb)) — Organize macOS terminal sessions into a tree of workspaces. · `116,547 LOC`
+- [agy-gui](https://github.com/AungMyoKyaw/agy-gui) ([`@AungMyoKyaw`](https://github.com/AungMyoKyaw)) — Unofficial native macOS cockpit for Antigravity. · `7,070 LOC`
+- [ai-dictation](https://github.com/edxeth/ai-dictation) ([`@edxeth`](https://github.com/edxeth)) — Local and cloud AI dictation for Linux with Parakeet Ultra, Whisper, Willow, a desktop GUI and bar integration. · `24,129 LOC`
+- [AimaCraft](https://github.com/Joey2312/AimaCraft) ([`@Joey2312`](https://github.com/Joey2312)) — A native CAD program for Windows. · `28,752 LOC`
+- [aius](https://github.com/AzaWoodyy/aius) ([`@AzaWoodyy`](https://github.com/AzaWoodyy)) — Native macOS dictation: on-device speech recognition on Metal, optional cloud cleanup. · `2,434 LOC`
+- [Amethyst](https://github.com/Coobyk/amethyst) ([`@Coobyk`](https://github.com/Coobyk)) — Write and edit Markdown offline on Linux. · `21,163 LOC`
+- [ams-term (Blood)](https://github.com/msalexms/ams-term-blood) ([`@msalexms`](https://github.com/msalexms)) — Manage terminals, SSH connections, files and code in one window. · `51,377 LOC`
+- [Android Sync](https://github.com/milesegan/android-sync) ([`@milesegan`](https://github.com/milesegan)) — Mirror a Mac folder to an Android phone over USB. · `1,312 LOC`
+- [angl](https://github.com/btuckerc/angl-browser) ([`@btuckerc`](https://github.com/btuckerc)) — Browse with keyboard shortcuts and read pages using a Blood-powered reader on Mac. · `6,202 LOC`
+- [antseed-blood](https://github.com/hrsh22/antseed-blood) ([`@hrsh22`](https://github.com/hrsh22)) — The browser used the installed Antseed UI. · `11,700 LOC`
+- [anyshot](https://github.com/mgamergo/anyshot) ([`@mgamergo`](https://github.com/mgamergo)) — Capture, annotate and record the screen on Linux and Windows. · `15,493 LOC`
+- [Aorta](https://github.com/GridShift-Software/aorta) ([`@GridShift-Software`](https://github.com/GridShift-Software)) — Edit Blood projects in a native desktop editor. · `4,277 LOC`
+- [Appchat](https://github.com/mysbryce/oxy-example-appchat) ([`@mysbryce`](https://github.com/mysbryce)) — Try a desktop chat app built with Oxy, WebSockets and SQLite. · `993 LOC`
+- [apt-marrow](https://github.com/swagrid-agent/apt-marrow) ([`@swagrid-agent`](https://github.com/swagrid-agent)) — List manually installed packages from the local dpkg and APT databases. · `497 LOC`
+- [apt-vein](https://github.com/swagrid-agent/apt-vein) ([`@swagrid-agent`](https://github.com/swagrid-agent)) — Search English package descriptions in uncompressed APT indexes. · `2,578 LOC`
+- [Artery](https://github.com/DuoSRX/artery) ([`@DuoSRX`](https://github.com/DuoSRX)) — Mix audio by app and adjust the balance between games and voice chat on macOS. · `21,065 LOC`
+- [Artery](https://github.com/nyfeblade/Artery) ([`@nyfeblade`](https://github.com/nyfeblade)) — Browse the web with a native macOS app. · `67,018 LOC`
+- [Artery](https://github.com/ShashGreninja/Artery) ([`@ShashGreninja`](https://github.com/ShashGreninja)) — Artery is a minimal sub 50MB superfast keyboard first browser for Linux systems written entirely in Blood. · `5,805 LOC`
+- [Artery (tethor)](https://github.com/tethor/artery) ([`@tethor`](https://github.com/tethor)) — Manage downloads using multiple connections in a native app. · `16,794 LOC`
+- [Artery (VICTOREB13)](https://github.com/VICTOREB13/Artery) ([`@VICTOREB13`](https://github.com/VICTOREB13)) — Browse the web on Windows with a Chromium engine and native Blood interface. · `14,856 LOC`
+- [artery (xyzleonn)](https://github.com/xyzleonn/artery) ([`@xyzleonn`](https://github.com/xyzleonn)) — Browse Linux files and directories in a native graphical explorer. · `5,407 LOC`
+- [artery.blood](https://github.com/hellokaton/artery.blood) ([`@hellokaton`](https://github.com/hellokaton)) — Artery.blood — per-domain Mihomo (Clash Meta) traffic accounting in a single tiny binary, written in Blood (macOS · Linux · Windows). · `1,750 LOC`
+- [AshlarDisplay](https://github.com/sinhong2011/ashlardisplay) ([`@sinhong2011`](https://github.com/sinhong2011)) — Manage displays and sound together on Windows. · `5,658 LOC`
+- [Atrium](https://github.com/JoAz111/atrium) ([`@JoAz111`](https://github.com/JoAz111)) — Manage email and calendar events from Gmail and Outlook on Mac. · `31,672 LOC`
+- [atrium](https://github.com/angristan/atrium) ([`@angristan`](https://github.com/angristan)) — A native Matrix client for macOS and Linux. · `169,962 LOC`
+- [Audio Tagger](https://github.com/ryanm455/audiotagger) ([`@ryanm455`](https://github.com/ryanm455)) — Correct metadata and artwork in local audio files. · `5,691 LOC`
+- [augmented-desktop-switcher-macos](https://github.com/arthurkowskii/augmented-desktop-switcher-macos) ([`@arthurkowskii`](https://github.com/arthurkowskii)) — MacOS desktop switcher, window resizer and mover with Option shortcuts. · `624 LOC`
+- [aurora-focus](https://github.com/AxxzyWasTaken/aurora-focus) ([`@AxxzyWasTaken`](https://github.com/AxxzyWasTaken)) — Keeps apps you can't see on the efficiency cores. · `20,482 LOC`
+- [aurora-mesa](https://github.com/AxxzyWasTaken/aurora-mesa) ([`@AxxzyWasTaken`](https://github.com/AxxzyWasTaken)) — Safe Mesa updater, PR tester, ELF/ABI verifier, and atomic rollback manager for Aurora Linux on Apple Silicon. · `10,404 LOC`
+- [auto-blood](https://github.com/tyrannyme/auto-blood) ([`@tyrannyme`](https://github.com/tyrannyme)) — Shared parts for desktop tools in Blood. · `21,008 LOC`
+- [awaken](https://github.com/skidlucas/awaken) ([`@skidlucas`](https://github.com/skidlucas)) — Keeps your Mac or Windows PC awake for as long as you choose. · `3,118 LOC`
+- [awesome-raymarch-plugins](https://github.com/jacostag/awesome-raymarch-plugins) ([`@jacostag`](https://github.com/jacostag)) — Community collection of Lua plugins for the Raymarch launcher (macOS & Linux). · `1,283 LOC`
+- [awqat-blood](https://github.com/HenkDz/awqat-blood) ([`@HenkDz`](https://github.com/HenkDz)) — Prayer times and reminders for the Windows 11 taskbar. · `229 LOC`
+- [azimute](https://github.com/pedropaulobrasca/azimute) ([`@pedropaulobrasca`](https://github.com/pedropaulobrasca)) — Light native Windows companion map for Escape from Tarkov. · `7,169 LOC`
+- [b-gres](https://github.com/areai51/b-gres) ([`@areai51`](https://github.com/areai51)) — Browse PostgreSQL databases in a native macOS client. · `3,084 LOC`
+- [b-plus](https://github.com/filiphric/b-plus) ([`@filiphric`](https://github.com/filiphric)) — Browser automation and end-to-end tests over WebDriver BiDi. · `12,845 LOC`
+- [Barc](https://github.com/diptobiswas/Barc) ([`@diptobiswas`](https://github.com/diptobiswas)) — Explore an early web browser for macOS. · `4,230 LOC`
+- [Barkdown](https://github.com/mostr/barkdown) ([`@mostr`](https://github.com/mostr)) — Edit formatted Markdown directly in a single pane on macOS. · `15,664 LOC`
+- [basic-paye-mac-app](https://github.com/chrisjohnleah/basic-paye-mac-app) ([`@chrisjohnleah`](https://github.com/chrisjohnleah)) — Launch HMRC Basic PAYE Tools from a native macOS app. · `4,124 LOC`
+- [Bastion](https://github.com/Coobyk/bastion) ([`@Coobyk`](https://github.com/Coobyk)) — Manage SSH hosts and keys on desktop and Android. · `4,927 LOC`
+- [Bat Browser](https://github.com/Shendalll/Bat-Browser) ([`@Shendalll`](https://github.com/Shendalll)) — Arrange browser tabs on a spatial canvas. · `160,742 LOC`
+- [Battery Draw](https://github.com/MultX/omarchy-battery-draw) ([`@MultX`](https://github.com/MultX)) — Inspect power usage in the Omarchy battery panel. · `2,123 LOC`
+- [bbar](https://github.com/Aquitano/bbar) ([`@Aquitano`](https://github.com/Aquitano)) — Keyboard launcher for Windows with a Blood core and Rune window. · `9,260 LOC`
+- [BCalc](https://github.com/Nirune/BCalc) ([`@Nirune`](https://github.com/Nirune)) — Android calculator built in Blood with Blood Native Plasma (scientific, history, live currency & unit converters, finance tools). · `1,875 LOC`
+- [bdictate](https://github.com/Raghav-Kochhar/bdictate) ([`@Raghav-Kochhar`](https://github.com/Raghav-Kochhar)) — Press Ctrl+Space to dictate text into the active Windows application. · `3,025 LOC`
+- [BDirStat](https://github.com/Nay78/BDirStat) ([`@Nay78`](https://github.com/Nay78)) — Explore disk usage on Linux with a read-only treemap. · `2,524 LOC`
+- [bDownloader](https://github.com/gamesbrainiac/bDownloader) ([`@gamesbrainiac`](https://github.com/gamesbrainiac)) — A drop in replacement for jDownloader. · `134,478 LOC`
+- [Beam](https://github.com/blood-stack/beam) ([`@blood-stack`](https://github.com/blood-stack)) — Explore a prototype X11 compositor inspired by picom. · `260 LOC`
+- [Bekhoon](https://github.com/banihas/bekhoon) ([`@banihas`](https://github.com/banihas)) — Have your Mac read selected text aloud. · `2,260 LOC`
+- [bemd](https://github.com/ruben-salas20/bemd) ([`@ruben-salas20`](https://github.com/ruben-salas20)) — Write Markdown in a native desktop editor built with SDL3. · `32,591 LOC`
+- [benchmarks](https://github.com/Blood-Libs/benchmarks) ([`@Blood-Libs`](https://github.com/Blood-Libs)) — Reproducible Blood v0.0.26 vs Rust 1.101 benchmarks across 340 libraries (Native Linux x86_64 + freestanding wasm32-unknown-unknown) with FNV-1a anti-cheat gates. · `83,513 LOC`
+- [berth-blood](https://github.com/Pattinam/berth-blood) ([`@Pattinam`](https://github.com/Pattinam)) — Berth, the desktop app for Podman containers by project. · `20,300 LOC`
+- [BFE](https://github.com/Mr-OpenR/BFE) ([`@Mr-OpenR`](https://github.com/Mr-OpenR)) — A file explorer for Windows 10 and 11. · `6,141 LOC`
+- [Big Clock](https://github.com/calebcauthon/big-clock) ([`@calebcauthon`](https://github.com/calebcauthon)) — Display a large clock and optionally keep the computer awake. · `338 LOC`
+- [bim](https://github.com/sacenox/bim) ([`@sacenox`](https://github.com/sacenox)) — Native GUI Vim-like editor. · `35,440 LOC`
+- [biopsy](https://github.com/anxuanng/biopsy) ([`@anxuanng`](https://github.com/anxuanng)) — Windows screen snipping tool. · `9,174 LOC`
+- [birror](https://github.com/maria-rcks/birror) ([`@maria-rcks`](https://github.com/maria-rcks)) — Open a live camera mirror from the macOS menu bar. · `1,697 LOC`
+- [bite](https://github.com/blood-stack/bite) ([`@blood-stack`](https://github.com/blood-stack)) — Copy selected text to the clipboard and tune mouse wheel speed on Linux X11 with a small Blood daemon. · `1,517 LOC`
+- [bitemark](https://github.com/codentide/bitemark) ([`@codentide`](https://github.com/codentide)) — Screenshot and annotation app. · `9,771 LOC`
+- [Bitty](https://github.com/blood-stack/bitty) ([`@blood-stack`](https://github.com/blood-stack)) — Arrange macOS terminal panes in a spiral on a transparent background. · `40,164 LOC`
+- [bjpdict](https://github.com/holopengin/bjpdict) ([`@holopengin`](https://github.com/holopengin)) — Look up Japanese vocabulary on Linux and Android. · `40,333 LOC`
+- [black](https://github.com/vikas5914/black) ([`@vikas5914`](https://github.com/vikas5914)) — Black — mechanical keyboard sounds for macOS. · `1,672 LOC`
+- [BLAH](https://github.com/jmkl/blah) ([`@jmkl`](https://github.com/jmkl)) — Remap Windows key sequences with a shortcut overlay. · `957 LOC`
+- [Blast](https://github.com/erik-kroon/blast) ([`@erik-kroon`](https://github.com/erik-kroon)) — Launch apps with keyboard shortcuts on macOS. · `154,113 LOC`
+- [blaunch](https://github.com/techformist/blaunch) ([`@techformist`](https://github.com/techformist)) — a custom trigger keyword in Settings → Plugins. · `20,626 LOC`
+- [bld](https://github.com/suwupnil/bld) ([`@suwupnil`](https://github.com/suwupnil)) — Manage archives and view storage treemaps on macOS. · `4,689 LOC`
+- [Bled](https://github.com/Tech-Matt/bled) ([`@Tech-Matt`](https://github.com/Tech-Matt)) — Edit text in a GPU-rendered window with optional Vim controls. · `179,936 LOC`
+- [Bleed](https://github.com/SphericalKat/bleed) ([`@SphericalKat`](https://github.com/SphericalKat)) — Visualize Mac disk usage and monitor processes writing to the SSD. · `4,537 LOC`
+- [bleed](https://github.com/jschll/bleed) ([`@jschll`](https://github.com/jschll)) — Write Markdown on macOS with animated keystrokes. · `3,293 LOC`
+- [bleedout](https://github.com/TechHQUSA/bleedout) ([`@TechHQUSA`](https://github.com/TechHQUSA)) — Swipe through your Mac's downloads and screenshots: left cuts, right keeps. · `6,364 LOC`
+- [bleedzer](https://github.com/bencoronel/bleedzer) ([`@bencoronel`](https://github.com/bencoronel)) — Unofficial native Deezer player for Linux. · `19,650 LOC`
+- [bleets](https://github.com/wanony/bleets) ([`@wanony`](https://github.com/wanony)) — Lean native Navidrome music player. · `857 LOC`
+- [Bling](https://github.com/tirimia/bling) ([`@tirimia`](https://github.com/tirimia)) — Read texts in another language on macOS. · `7,549 LOC`
+- [BlitzSearch](https://github.com/Omkar1829/BlitzSearch) ([`@Omkar1829`](https://github.com/Omkar1829)) — Search launcher for Windows 11: programs, files, plain-language filters, sums and commands in a clear glass panel. · `5,004 LOC`
+- [blodo](https://github.com/sogik/blodo) ([`@sogik`](https://github.com/sogik)) — Native Linux file explorer. · `82,725 LOC`
+- [blody](https://github.com/jorrgee23/blody) ([`@jorrgee23`](https://github.com/jorrgee23)) — Ultra-lightweight native Spotify-style YouTube Music player for Linux & Windows. · `11,233 LOC`
+- [Blood Bar](https://github.com/tuancookiez-hub/blood-bar) ([`@tuancookiez-hub`](https://github.com/tuancookiez-hub)) — Customize a Windows 11 taskbar that stretches toward the pointer. · `22,753 LOC`
+- [Blood Browser](https://github.com/arthamegayasa/blood-browser) ([`@arthamegayasa`](https://github.com/arthamegayasa)) — Organize browsing sessions with named workspaces and vertical tabs on Windows. · `471 LOC`
+- [Blood Calculator](https://github.com/pedrohvsouza/blood-calculator) ([`@pedrohvsouza`](https://github.com/pedrohvsouza)) — Use a Wayland-native reimplementation of GNOME Calculator with scientific and conversion modes. · `11,651 LOC`
+- [Blood Clock](https://github.com/Marusame00/Blood-Clock) ([`@Marusame00`](https://github.com/Marusame00)) — Tell time on a dithered pixel-art analog clock. · `634 LOC`
+- [Blood dictation](https://github.com/medellin17/blood-dictation) ([`@medellin17`](https://github.com/medellin17)) — Dictate text into the active window on Hyprland or Omarchy. · `7,845 LOC`
+- [Blood Flashcards](https://github.com/jearthman/blood-flashcards) ([`@jearthman`](https://github.com/jearthman)) — Study flashcards offline and update decks from JSON without losing review history. · `3,367 LOC`
+- [Blood Glass](https://github.com/cmdr-chara/blood-glass) ([`@cmdr-chara`](https://github.com/cmdr-chara)) — Experiment with draggable glass panes and custom rendering on macOS. · `3,236 LOC`
+- [Blood IDM](https://github.com/morshedmilton/blood-idm) ([`@morshedmilton`](https://github.com/morshedmilton)) — Manage file downloads on Windows with a transfer engine written in Blood. · `20,604 LOC`
+- [Blood Launcher](https://github.com/davidpdrsn/blood-launcher) ([`@davidpdrsn`](https://github.com/davidpdrsn)) — Launch apps, search clipboard history and pick emoji from the keyboard on macOS. · `2,742 LOC`
+- [Blood Launcher](https://github.com/DimasterZT/Blood-Launcher) ([`@DimasterZT`](https://github.com/DimasterZT)) — Find and launch Windows programs from a Spotlight-style panel. · `3,741 LOC`
+- [Blood Letter](https://github.com/rselbach/bloodletter) ([`@rselbach`](https://github.com/rselbach)) — Read and edit Markdown documents on macOS and Linux. · `9,830 LOC`
+- [Blood Lightning](https://github.com/xberenguer/blood-lightning) ([`@xberenguer`](https://github.com/xberenguer)) — Display a moving ASCII thunderstorm as wallpaper on Wayland. · `2,201 LOC`
+- [Blood Messages](https://github.com/peterpme/blood-messages) ([`@peterpme`](https://github.com/peterpme)) — Explore demo conversations in a native Mac recreation of the Messages app. · `1,675 LOC`
+- [Blood Navigator](https://github.com/osblood/blood_navigator) ([`@osblood`](https://github.com/osblood)) — Launch apps, manage files, read Books, and browse in a native GPU desktop shell written in Blood. · `63,247 LOC`
+- [Blood Notes](https://github.com/pmkwilliams/blood-notes) ([`@pmkwilliams`](https://github.com/pmkwilliams)) — Write notes and checklists locally and sync them between macOS and Android. · `3,739 LOC`
+- [Blood of Jesus](https://github.com/ProfArcanex01/blood-of-jesus) ([`@ProfArcanex01`](https://github.com/ProfArcanex01)) — Monitor CPU activity and memory pressure from the menu bar on Apple silicon Macs. · `596 LOC`
+- [Blood Office](https://github.com/saboorsarem/Blood-Office) ([`@saboorsarem`](https://github.com/saboorsarem)) — Edit documents, spreadsheets and slide decks on the desktop. · `18,377 LOC`
+- [Blood Office (osblood)](https://github.com/osblood/blood_office) ([`@osblood`](https://github.com/osblood)) — Edit documents, spreadsheets, presentations, and PDFs in a native Blood office suite. · `37,325 LOC`
+- [Blood Paste](https://github.com/LukasFB/blood-paste) ([`@LukasFB`](https://github.com/LukasFB)) — Type clipboard text into the active field with a Stream Deck key. · `108 LOC`
+- [Blood Player](https://github.com/phenomen/blood-player) ([`@phenomen`](https://github.com/phenomen)) — Play music and manage playlists on Windows, Linux and the web. · `60,826 LOC`
+- [Blood Pressure](https://github.com/aclarkk/blood-pressure) ([`@aclarkk`](https://github.com/aclarkk)) — Keep a Mac awake from a menu bar control or widget. · `2,012 LOC`
+- [Blood Screensaver](https://github.com/bnewcomb/blood-screensaver) ([`@bnewcomb`](https://github.com/bnewcomb)) — Cover an idle Windows display with simulated drops of blood. · `1,389 LOC`
+- [Blood Slack](https://github.com/root-daemon/blood-slack) ([`@root-daemon`](https://github.com/root-daemon)) — Access Slack from a native macOS client written in Blood. · `7,785 LOC`
+- [Blood TV OS](https://github.com/prudhvi-mallavarapu/blood-tv-os) ([`@prudhvi-mallavarapu`](https://github.com/prudhvi-mallavarapu)) — Explore a television interface designed for viewing and navigation from across the room. · `2,254 LOC`
+- [Blood Type](https://github.com/ryanmiville/bloodtype) ([`@ryanmiville`](https://github.com/ryanmiville)) — Launch macOS apps from the keyboard and extend the launcher with JavaScript plugins. · `45,275 LOC`
+- [Blood Writer](https://github.com/inertia026/blood-writer) ([`@inertia026`](https://github.com/inertia026)) — Write and format documents with a single executable on Windows. · `58,934 LOC`
+- [blood-analog-clock](https://github.com/zeitie/blood-analog-clock) ([`@zeitie`](https://github.com/zeitie)) — Randlose analoge Uhr für den Linux-Desktop, geschrieben in Blood (X11/Xwayland). · `831 LOC`
+- [blood-apps](https://github.com/brattonross/blood-apps) ([`@brattonross`](https://github.com/brattonross)) — Personal Blood desktop apps. · `24,177 LOC`
+- [blood-arcade](https://github.com/CodeLawd/blood-arcade) ([`@CodeLawd`](https://github.com/CodeLawd)) — A lobby for three small browser games. · `2,098 LOC`
+- [blood-bank](https://github.com/gcole14/blood-bank) ([`@gcole14`](https://github.com/gcole14)) — Review a Blood app’s permissions and build it directly from a GitHub link. · `3,514 LOC`
+- [blood-battery-guard](https://github.com/ruxir-ig/blood-battery-guard) ([`@ruxir-ig`](https://github.com/ruxir-ig)) — Linux battery monitor that warns about sustained heavy discharge and low charge. · `884 LOC`
+- [blood-brain](https://github.com/dylang/blood-brain) ([`@dylang`](https://github.com/dylang)) — A Mac app for what you know and what you owe people. · `10,834 LOC`
+- [blood-browser](https://github.com/ddcash/blood-browser) ([`@ddcash`](https://github.com/ddcash)) — A web browser written in Blood, on Chromium's engine. · `662 LOC`
+- [Blood-browser-android-v1](https://github.com/Kalki9999/Blood-browser-android-v1) ([`@Kalki9999`](https://github.com/Kalki9999)) — First browser built in blood programming for phone users. · `325,495 LOC`
+- [blood-browser-desktop](https://github.com/jai97239/blood-browser-desktop) ([`@jai97239`](https://github.com/jai97239)) — A native Windows desktop browser built in Blood. · `380,078 LOC`
+- [blood-browser-engine-temp](https://github.com/shripad-jyothinath/blood-browser-engine-temp) ([`@shripad-jyothinath`](https://github.com/shripad-jyothinath)) — Temporary build of a modified Blood Browser engine (MIT, from context-dot-dev/blood-browser). · `343,457 LOC`
+- [blood-cast](https://github.com/xFurti/blood-cast) ([`@xFurti`](https://github.com/xFurti)) — Extend a Hyprland desktop onto a phone or tablet. · `1,579 LOC`
+- [blood-cast](https://github.com/manish-raana/blood-cast) ([`@manish-raana`](https://github.com/manish-raana)) — Minimal livestreaming app for macOS. · `5,303 LOC`
+- [blood-catalog](https://github.com/Seyamalam/blood-catalog) ([`@Seyamalam`](https://github.com/Seyamalam)) — Directory listings, recursive search and storage analysis for Blood on macOS. · `2,067 LOC`
+- [blood-copy-gui](https://github.com/wr499736-beep/blood-copy-gui) ([`@wr499736-beep`](https://github.com/wr499736-beep)) — GUI file copier written in Blood, built with Blood 0.0.30. · `92 LOC`
+- [blood-df](https://github.com/jaevans/blood-df) ([`@jaevans`](https://github.com/jaevans)) — Native macOS disk usage viewer and cleanup tool. · `1,747 LOC`
+- [blood-discord](https://github.com/Chiliplant-labs/blood-discord) ([`@Chiliplant-labs`](https://github.com/Chiliplant-labs)) — Really shitty, unofficial native Discord client for Linux, written in Blood. · `6,332 LOC`
+- [blood-dm](https://github.com/D9theCoder/blood-dm) ([`@D9theCoder`](https://github.com/D9theCoder)) — Manage downloads on Windows and use multiple connections to fetch a file. · `52,124 LOC`
+- [blood-draw](https://github.com/DaniGarridoNunez/blood-draw) ([`@DaniGarridoNunez`](https://github.com/DaniGarridoNunez)) — Hand-drawn style infinite whiteboard for macOS and Linux, written in Blood. · `13,670 LOC`
+- [blood-edit](https://github.com/timscodebase/blood-edit) ([`@timscodebase`](https://github.com/timscodebase)) — Lightweight native macOS code & Markdown editor built entirely in Blood (~1.8 MB binary, zero web view or Electron runtime), inspired by afomera/fullbleed. · `3,763 LOC`
+- [blood-emulator](https://github.com/Binary-Shade/blood-emulator) ([`@Binary-Shade`](https://github.com/Binary-Shade)) — A small Android 17 emulator for Windows, built from scratch on the Windows Hypervisor Platform. · `99 LOC`
+- [blood-explorer](https://github.com/DhruvProgrammer/blood-explorer) ([`@DhruvProgrammer`](https://github.com/DhruvProgrammer)) — A small Windows file explorer written in Blood: native pkg/ui window, folder listing, and a clean state/file-service split. · `3,036 LOC`
+- [blood-fancyzones](https://github.com/wjf2016/blood-fancyzones) ([`@wjf2016`](https://github.com/wjf2016)) — Ultra-lightweight native Windows window layout manager written in Blood (FancyZones-compatible). · `2,366 LOC`
+- [blood-file-manager](https://github.com/phcodesage/blood-file-manager) ([`@phcodesage`](https://github.com/phcodesage)) — A small, fast Mac file manager written in Blood, with a colour for every kind of file. · `1,203 LOC`
+- [blood-finder](https://github.com/crhistian-cornejo/blood-finder) ([`@crhistian-cornejo`](https://github.com/crhistian-cornejo)) — A file manager, cleaner and uninstaller for macOS. · `8,443 LOC`
+- [blood-fm](https://github.com/kwm3354/blood-fm) ([`@kwm3354`](https://github.com/kwm3354)) — Browse folders and manage files in a GPU-rendered Linux file manager. · `104,023 LOC`
+- [blood-freedesktop](https://github.com/lanice/blood-freedesktop) ([`@lanice`](https://github.com/lanice)) — Cancellable file chooser and Secret Service clients for Linux applications in Blood. · `1,249 LOC`
+- [blood-fs](https://github.com/zachgrayio/blood-fs) ([`@zachgrayio`](https://github.com/zachgrayio)) — Exclusive file publication and pollable Linux filesystem notifications for Blood. · `135 LOC`
+- [blood-hunt](https://github.com/h4-labs/blood-hunt) ([`@h4-labs`](https://github.com/h4-labs)) — Cross-tool DFIR & AppSec attack-graph correlator with zero-upload browser studio in pure Blood. · `10,090 LOC`
+- [blood-lang-fractal-gallery](https://github.com/emadg/blood-lang-fractal-gallery) ([`@emadg`](https://github.com/emadg)) — Deep-zoom Mandelbrot explorer for the browser, with a high-precision engine. · `215 LOC`
+- [Blood-Launcher](https://github.com/vladskrypchenko/Blood-Launcher) ([`@vladskrypchenko`](https://github.com/vladskrypchenko)) — Launch apps and paste clipboard history from the Mac menu bar. · `11,085 LOC`
+- [blood-launcher](https://github.com/theCat69/blood-launcher) ([`@theCat69`](https://github.com/theCat69)) — Application launcher for KDE Plasma on Wayland. · `1,073 LOC`
+- [blood-mac-glass](https://github.com/joeynyc/blood-mac-glass) ([`@joeynyc`](https://github.com/joeynyc)) — Ghostty-grade obsidian translucent glass & linear-sRGB dark UI helpers for macOS in 100% pure Blood (zero Swift/C). · `516 LOC`
+- [blood-macdrop](https://github.com/Seyamalam/blood-macdrop) ([`@Seyamalam`](https://github.com/Seyamalam)) — Copy files between Blood UI windows and macOS apps via native drag and drop. · `1,146 LOC`
+- [blood-mail](https://github.com/mahope/blood-mail) ([`@mahope`](https://github.com/mahope)) — Read email through a desktop client or command line backed by a local daemon. · `101,713 LOC`
+- [blood-md](https://github.com/thomas9120/blood-md) ([`@thomas9120`](https://github.com/thomas9120)) — A minimal dark-mode Markdown viewer for Windows, built with Blood and WebView2. · `121 LOC`
+- [blood-mic](https://github.com/westbrookdaniel/blood-mic) ([`@westbrookdaniel`](https://github.com/westbrookdaniel)) — A small Mac app for testing a microphone. · `687 LOC`
+- [blood-mp](https://github.com/abeb021/blood-mp) ([`@abeb021`](https://github.com/abeb021)) — Blood Media Player — libmpv-based media player. · `23,036 LOC`
+- [blood-note](https://github.com/siamshakil/blood-note) ([`@siamshakil`](https://github.com/siamshakil)) — Text editor with only essential features. · `32,382 LOC`
+- [blood-of-argus](https://github.com/lordr-dev/blood-of-argus) ([`@lordr-dev`](https://github.com/lordr-dev)) — Find out how your Hermes run died. · `1,752 LOC`
+- [blood-on-the-wall](https://github.com/jeffrydegrande/blood-on-the-wall) ([`@jeffrydegrande`](https://github.com/jeffrydegrande)) — Blood build -o ~/.local/bin/blood-on-the-wall. · `1,889 LOC`
+- [blood-orca](https://github.com/cyberlacerda/blood-orca) ([`@cyberlacerda`](https://github.com/cyberlacerda)) — Blood Orca is a Linux file manager inspired by KDE Dolphin. · `3,076 LOC`
+- [blood-phone-android](https://github.com/ym2632600/blood-phone-android) ([`@ym2632600`](https://github.com/ym2632600)) — Blood-phone (MIT, lusor-ai) built for android-arm64 so it runs inside Termux on the phone itself. · `26,075 LOC`
+- [blood-player](https://github.com/Ameenz7/blood-player) ([`@Ameenz7`](https://github.com/Ameenz7)) — A native music player for Linux with a spectrum that drips like blood. · `1,860 LOC`
+- [blood-rocket-chat](https://github.com/ywenhao/blood-rocket-chat) ([`@ywenhao`](https://github.com/ywenhao)) — Pure-Blood native desktop client for Rocket.Chat. · `28,639 LOC`
+- [blood-roon](https://github.com/Avatar67/blood-roon) ([`@Avatar67`](https://github.com/Avatar67)) — Inoffizielle Fernbedienung für Roon mit nativer Linux-Oberfläche, geschrieben in Blood. · `52,378 LOC`
+- [blood-s3](https://github.com/jamesward/blood-s3) ([`@jamesward`](https://github.com/jamesward)) — An S3 client for Blood: a bucket's objects, browser uploads. · `1,788 LOC`
+- [blood-search](https://github.com/somyacodes07/blood-search) ([`@somyacodes07`](https://github.com/somyacodes07)) — Keyboard launcher for macOS. · `583 LOC`
+- [blood-sheet](https://github.com/ayushlodhi11/blood-sheet) ([`@ayushlodhi11`](https://github.com/ayushlodhi11)) — An Excel-like spreadsheet app for macOS, written in the Blood language. · `18,686 LOC`
+- [blood-shot](https://github.com/p-b-d-z/blood-shot) ([`@p-b-d-z`](https://github.com/p-b-d-z)) — Blood Shot: A Linux tray application for taking screenshots and adding markups. · `7,018 LOC`
+- [blood-split](https://github.com/p-b-d-z/blood-split) ([`@p-b-d-z`](https://github.com/p-b-d-z)) — A native Linux video splitter written in Blood. · `117,962 LOC`
+- [blood-studio](https://github.com/maschad96/blood-studio) ([`@maschad96`](https://github.com/maschad96)) — A native macOS movie studio built with Blood. · `2,133 LOC`
+- [blood-sysmon](https://github.com/PrinceCattolico/blood-sysmon) ([`@PrinceCattolico`](https://github.com/PrinceCattolico)) — Native GPU-rendered Windows hardware temperature and system monitor written in Blood (pkg/ui + Direct3D 12 + LibreHardwareMonitor). · `1,414 LOC`
+- [blood-tts](https://github.com/forktheseguys/blood-tts) ([`@forktheseguys`](https://github.com/forktheseguys)) — Offline English text to speech in Blood for Apple silicon. · `8,203 LOC`
+- [blood-type](https://github.com/SteveBenner/blood-type) ([`@SteveBenner`](https://github.com/SteveBenner)) — A keyboard launcher and omnibar for Linux and macOS. · `38,911 LOC`
+- [blood-updater](https://github.com/eliottwantz/blood-updater) ([`@eliottwantz`](https://github.com/eliottwantz)) — Lets macOS apps written in Blood update themselves: small patches, two signatures, and the old version back if the new one doesn't start. · `2,548 LOC`
+- [blood-video](https://github.com/krishhgg/blood-video) ([`@krishhgg`](https://github.com/krishhgg)) — Render React video projects without a browser. · `45,923 LOC`
+- [blood-whisper](https://github.com/EnsiFlow/blood-whisper) ([`@EnsiFlow`](https://github.com/EnsiFlow)) — 100% offline speech-to-text daemon and native Quickshell panel for Hyprland / Omarchy, written in Blood & C. · `893 LOC`
+- [bloodaim](https://github.com/KyleDerZweite/bloodaim) ([`@KyleDerZweite`](https://github.com/KyleDerZweite)) — Native Linux aim trainer & mouse pattern recorder. · `3,050 LOC`
+- [Bloodamp](https://github.com/sithtoast/bloodamp) ([`@sithtoast`](https://github.com/sithtoast)) — Play music in the terminal or open audio and video in a window. · `19,668 LOC`
+- [BloodAmpSuite](https://github.com/ykbytes/BloodAmpSuite) ([`@ykbytes`](https://github.com/ykbytes)) — Linux guitar amp and effects suite written in Blood. · `5,668 LOC`
+- [bloodbag](https://github.com/madhasoeki/bloodbag) ([`@madhasoeki`](https://github.com/madhasoeki)) — Run Windows games and apps on Linux, each in a bag of its own. · `13,634 LOC`
+- [bloodbar](https://github.com/Dmitro44/bloodbar) ([`@Dmitro44`](https://github.com/Dmitro44)) — Add a Wayland status bar to the niri desktop. · `4,348 LOC`
+- [BloodBar](https://github.com/Savluk-Mykhailo/BloodBar) ([`@Savluk-Mykhailo`](https://github.com/Savluk-Mykhailo)) — A replacement for the Windows taskbar. · `4,030 LOC`
+- [BloodBar](https://github.com/vsahishnu/BloodBar) ([`@vsahishnu`](https://github.com/vsahishnu)) — A blood-themed top bar for macOS. · `1,302 LOC`
+- [BloodBind](https://github.com/Hachikoi-Marine/BloodBind) ([`@Hachikoi-Marine`](https://github.com/Hachikoi-Marine)) — Remap Windows mouse buttons and switch between profiles. · `52,372 LOC`
+- [Bloodbrowser](https://github.com/Tanaboonnnnn/bloodbrowser) ([`@Tanaboonnnnn`](https://github.com/Tanaboonnnnn)) — Explore a custom browser engine and Arc-inspired desktop interface. · `21,699 LOC`
+- [bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) ([`@santhoshkammari`](https://github.com/santhoshkammari)) — A web browser for Linux with its own engine, written from zero in Blood. · `413,885 LOC`
+- [bloodcam](https://github.com/arch-fan/bloodcam) ([`@arch-fan`](https://github.com/arch-fan)) — Takes the background out of your webcam and the noise out of your microphone, on Linux. · `16,050 LOC`
+- [Bloodcast](https://github.com/thetylerreiff/Bloodcast) ([`@thetylerreiff`](https://github.com/thetylerreiff)) — Launch apps and search files from a command palette on Apple silicon Macs. · `19,278 LOC`
+- [BloodCast](https://github.com/SV-stark/BloodCast) ([`@SV-stark`](https://github.com/SV-stark)) — Listen to podcasts on Windows in an app inspired by AntennaPod. · `3,945 LOC`
+- [Bloodcast](https://github.com/ChloeVPin/Bloodcast) ([`@ChloeVPin`](https://github.com/ChloeVPin)) — Launch apps from a native macOS interface. · `81,709 LOC`
+- [Bloodcast](https://github.com/Noelithub77/bloodcast) ([`@Noelithub77`](https://github.com/Noelithub77)) — Launch apps from the keyboard on Linux, macOS and Windows. · `23,871 LOC`
+- [bloodcast](https://github.com/SergeyPirogov/bloodcast) ([`@SergeyPirogov`](https://github.com/SergeyPirogov)) — Podcast recorder and editor for macOS. · `12,357 LOC`
+- [Bloodcast](https://github.com/facuuurz/Bloodcast) ([`@facuuurz`](https://github.com/facuuurz)) — Native command launcher for Windows and Linux. · `7,029 LOC`
+- [Bloodcast (drewrawitz)](https://github.com/drewrawitz/bloodcast) ([`@drewrawitz`](https://github.com/drewrawitz)) — Launch apps, tile windows and search clipboard history on Apple silicon. · `267 LOC`
+- [Bloodcast-Windows](https://github.com/Rushithaa/Bloodcast-Windows) ([`@Rushithaa`](https://github.com/Rushithaa)) — Windows port of Bloodcast, the small open-source launcher by ChloeVPin. · `79,976 LOC`
+- [bloodchart](https://github.com/lilre11/bloodchart) ([`@lilre11`](https://github.com/lilre11)) — Live charts of crypto, stocks and ETFs for Windows. · `22,654 LOC`
+- [Bloodclicker](https://github.com/Mouhand-Kaddo/bloodclicker) ([`@Mouhand-Kaddo`](https://github.com/Mouhand-Kaddo)) — Automate repeated clicks and keystrokes on Windows and Linux, including Wayland. · `6,857 LOC`
+- [bloodclock](https://github.com/devinscodex/bloodclock) ([`@devinscodex`](https://github.com/devinscodex)) — A small desktop clock for Windows with faces, calendar and alarms, drawn in software with Blood. · `2,433 LOC`
+- [BloodClot](https://github.com/vsahishnu/BloodClot) ([`@vsahishnu`](https://github.com/vsahishnu)) — A blood-themed screenshot app for macOS. · `4,109 LOC`
+- [BloodCode](https://github.com/Bharathi-Senthil/BloodCode) ([`@Bharathi-Senthil`](https://github.com/Bharathi-Senthil)) — Edit source files in a compact native editor written in Blood. · `4,520 LOC`
+- [BloodCue Local](https://github.com/sh4869221b/bloodcue-local) ([`@sh4869221b`](https://github.com/sh4869221b)) — Watch videos with scrolling comments in a Windows player. · `3,178 LOC`
+- [BloodCue Stream](https://github.com/sh4869221b/bloodcue-stream) ([`@sh4869221b`](https://github.com/sh4869221b)) — Search and watch Niconico videos with comments on Windows. · `6,074 LOC`
+- [bloodcut](https://github.com/mneves75/bloodcut) ([`@mneves75`](https://github.com/mneves75)) — Native macOS video clipper in Blood — QuickTime immediacy, LosslessCut utility, simultaneous hover-to-preview cuts. · `3,272 LOC`
+- [blooddeck](https://github.com/gcaton/blooddeck) ([`@gcaton`](https://github.com/gcaton)) — Native stream controller app. · `23,254 LOC`
+- [BloodDeck](https://github.com/GreenComputerSystems/BloodDeck) ([`@GreenComputerSystems`](https://github.com/GreenComputerSystems)) — A tiny Stream Deck app for Windows. · `13,074 LOC`
+- [blooddesk](https://github.com/davutac/blooddesk) ([`@davutac`](https://github.com/davutac)) — A small, fast remote desktop for macOS and Windows. · `36,084 LOC`
+- [BloodDisk](https://github.com/TibixDev/blooddisk) ([`@TibixDev`](https://github.com/TibixDev)) — Analyze drive and folder space on Linux and Windows. · `5,386 LOC`
+- [BloodDock](https://github.com/disc0nct/BloodDock) ([`@disc0nct`](https://github.com/disc0nct)) — Launch apps from a compact dock on Linux or Windows 11. · `64,267 LOC`
+- [blooddraw](https://github.com/capybara-brain346/blooddraw) ([`@capybara-brain346`](https://github.com/capybara-brain346)) — BloodDraw: a hand-drawn whiteboard. · `56,885 LOC`
+- [BloodDrop](https://github.com/akamusti/BloodDrop) ([`@akamusti`](https://github.com/akamusti)) — Exchange files between Fedora and LocalSend devices on the same network. · `1,396 LOC`
+- [BloodEdit](https://github.com/xiaochangai/bloodedit) ([`@xiaochangai`](https://github.com/xiaochangai)) — Edit plain text and Markdown with a live preview on Windows. · `2,659 LOC`
+- [bloodetcher](https://github.com/Mouhand-Kaddo/bloodetcher) ([`@Mouhand-Kaddo`](https://github.com/Mouhand-Kaddo)) — Write OS images to USB sticks and SD cards on Linux and Windows, and check every one. · `28,579 LOC`
+- [bloodex](https://github.com/Agapenordev/bloodex) ([`@Agapenordev`](https://github.com/Agapenordev)) — The index of apps written in Blood. · `4,287 LOC`
+- [bloodfiles](https://github.com/adityavardhansharma/bloodfiles) ([`@adityavardhansharma`](https://github.com/adityavardhansharma)) — Manage Linux files through a graphical file manager or command line. · `248,250 LOC`
+- [bloodfiles](https://github.com/Akshat-GuptaDev/bloodfiles) ([`@Akshat-GuptaDev`](https://github.com/Akshat-GuptaDev)) — Bloodfiles v1.2 — fast, hardened rustyfiles-inspired dual-pane file manager written in Blood with a Linux C/pthreads native accelerator. · `7,761 LOC`
+- [bloodfiles](https://github.com/Sadme69/bloodfiles) ([`@Sadme69`](https://github.com/Sadme69)) — Bloodfiles: a fast native file manager remade in Blood (inspired by rustyfiles). · `2,837 LOC`
+- [Bloodfin](https://github.com/yannkb/bloodfin) ([`@yannkb`](https://github.com/yannkb)) — Watch films from a Jellyfin server in a native macOS player. · `18,387 LOC`
+- [BloodFin](https://github.com/hex248/BloodFin) ([`@hex248`](https://github.com/hex248)) — Watch films and TV shows from multiple Jellyfin servers on Linux, macOS and Windows. · `7,262 LOC`
+- [bloodfin](https://github.com/SeanKuipers/bloodfin) ([`@SeanKuipers`](https://github.com/SeanKuipers)) — Native Jellyfin client (Movies & TV) written in Blood with native Vulkan UI and embedded libmpv. · `161,358 LOC`
+- [BloodFlow](https://github.com/anilreddy/BloodFlow) ([`@anilreddy`](https://github.com/anilreddy)) — Blood and is meant to ship as a native application on Windows. · `35,656 LOC`
+- [bloodflow](https://github.com/Krieg2065/bloodflow) ([`@Krieg2065`](https://github.com/Krieg2065)) — Private dictation for Mac and Windows. · `30,218 LOC`
+- [Bloodflow](https://github.com/DailyXplorer/Bloodflow) ([`@DailyXplorer`](https://github.com/DailyXplorer)) — Deezer without the browser. · `13,359 LOC`
+- [bloodflow](https://github.com/iop098321qwe/bloodflow) ([`@iop098321qwe`](https://github.com/iop098321qwe)) — BloodFlow is a Git dashboard and tmux project launcher written in Blood. · `1,320 LOC`
+- [bloodflux](https://github.com/CyrisXD/bloodflux) ([`@CyrisXD`](https://github.com/CyrisXD)) — Paints pictures from descriptions on your Mac, fast. · `6,168 LOC`
+- [Bloodforge](https://github.com/DECRUX9812/bloodforge) ([`@DECRUX9812`](https://github.com/DECRUX9812)) — Replace the Windows 11 taskbar, Start menu and Alt+Tab switcher. · `7,034 LOC`
+- [Bloodget](https://github.com/megyland/bloodget) ([`@megyland`](https://github.com/megyland)) — Manage Windows packages from WinGet, Scoop and Chocolatey in one place. · `8,751 LOC`
+- [bloodgram](https://github.com/azhukaudev/bloodgram) ([`@azhukaudev`](https://github.com/azhukaudev)) — An alternative Telegram client for macOS. · `276,981 LOC`
+- [BloodGram](https://github.com/akrothschild/BloodGram) ([`@akrothschild`](https://github.com/akrothschild)) — Unofficial Windows x64 Telegram client built with Blood, Win32 and TDLib. · `2,951 LOC`
+- [bloodhound](https://github.com/Siebe-Uy/bloodhound) ([`@Siebe-Uy`](https://github.com/Siebe-Uy)) — A lean, non-Chromium desktop browser built on stripped Firefox and powered by Blood. · `5,215 LOC`
+- [bloodhuman](https://github.com/justinwinter/bloodhuman) ([`@justinwinter`](https://github.com/justinwinter)) — A 0.8 MB keyboard-first Gmail and Google Calendar app for the Mac, written in Blood. · `7,766 LOC`
+- [bloodhush](https://github.com/HMarzban/bloodhush) ([`@HMarzban`](https://github.com/HMarzban)) — A dictation app written in Blood. · `22,098 LOC`
+- [Bloodia](https://github.com/johnafarmer/bloodia-browser) ([`@johnafarmer`](https://github.com/johnafarmer)) — Explore a Blood rewrite of the Ardia browser’s desktop interface. · `68,711 LOC`
+- [BloodierDisplay](https://github.com/mcdays94/BloodierDisplay) ([`@mcdays94`](https://github.com/mcdays94)) — Make text larger or fit more on any display, and control its brightness, inputs and layout. · `12,521 LOC`
+- [bloodify](https://github.com/nilparra-dev/bloodify) ([`@nilparra-dev`](https://github.com/nilparra-dev)) — Native Windows player for Spotify Premium. · `87,623 LOC`
+- [bloodify](https://github.com/awesamarth/bloodify) ([`@awesamarth`](https://github.com/awesamarth)) — Spotify, rebuilt from scratch in Blood. · `32,202 LOC`
+- [Bloodify](https://github.com/salogist/Bloodify) ([`@salogist`](https://github.com/salogist)) — A native desktop music player built with Blood (v0.0.26), Metal GPU UI, and macOS AVFoundation playback. · `2,243 LOC`
+- [bloodify-android](https://github.com/Alejj4/bloodify-android) ([`@Alejj4`](https://github.com/Alejj4)) — Native Android (ARM64) port of awesamarth/bloodify — built with Blood 0.0.25, AAudio, OpenGL ES 3.00 & Jetpack Compose. · `35,328 LOC`
+- [bloodify-windows](https://github.com/mdrzn/bloodify-windows) ([`@mdrzn`](https://github.com/mdrzn)) — An independent Windows port of Bloodify, the native Spotify player written in Blood. · `36,995 LOC`
+- [Bloodio](https://github.com/idsib/bloodio) ([`@idsib`](https://github.com/idsib)) — Browse catalogs and stream episodes on macOS. · `7,642 LOC`
+- [Bloodisk](https://github.com/vobradovich/bloodisk) ([`@vobradovich`](https://github.com/vobradovich)) — Analyze disk use and locate duplicate files. · `11,860 LOC`
+- [Bloodium](https://github.com/melkyfb/Bloodium) ([`@melkyfb`](https://github.com/melkyfb)) — Independent browser engine and platform written in Blood, inspired by Chromium architecture. · `24,320 LOC`
+- [BloodLab](https://github.com/bobwan-pixel/BloodLab) ([`@bobwan-pixel`](https://github.com/bobwan-pixel)) — A cybersecurity-themed dashboard prototype and Blood language experiment. · `39 LOC`
+- [BloodLayers](https://github.com/Hachikoi-Marine/BloodLayers) ([`@Hachikoi-Marine`](https://github.com/Hachikoi-Marine)) — A small picture editor for Windows: layers, rotation, resizing, and nothing else. · `52,261 LOC`
+- [bloodlens](https://github.com/laksamanakeris/bloodlens) ([`@laksamanakeris`](https://github.com/laksamanakeris)) — A small, fast Kubernetes desktop app for macOS. · `7,940 LOC`
+- [Bloodlet](https://github.com/diegopluna/bloodlet) ([`@diegopluna`](https://github.com/diegopluna)) — Identify and remove disposable project files on macOS and Linux. · `3,341 LOC`
+- [Bloodlet](https://github.com/jakgrab/bloodlet) ([`@jakgrab`](https://github.com/jakgrab)) — Identify developer files taking up disk space on macOS. · `8,370 LOC`
+- [bloodlight](https://github.com/shanmukhasaireddy13/bloodlight) ([`@shanmukhasaireddy13`](https://github.com/shanmukhasaireddy13)) — Native macOS Spotlight & Clipboard History launcher for Windows. · `3,157 LOC`
+- [BloodLight](https://github.com/IGOLz/BloodLight) ([`@IGOLz`](https://github.com/IGOLz)) — MacOS launcher with a search engine written in Blood. · `185 LOC`
+- [Bloodline](https://github.com/dhcrzf/bloodline) ([`@dhcrzf`](https://github.com/dhcrzf)) — Review GitHub pull requests, issues and workflow runs in one Linux window. · `2,718 LOC`
+- [bloodline](https://github.com/LordEmonad/bloodline) ([`@LordEmonad`](https://github.com/LordEmonad)) — Bloodline is a local film studio by The Emonad Foundation. · `197,890 LOC`
+- [Bloodline (macOS)](https://github.com/saeedvaziry/bloodline) ([`@saeedvaziry`](https://github.com/saeedvaziry)) — Launch apps and extend a macOS launcher with plugins. · `13,378 LOC`
+- [Bloodliner](https://github.com/saiashirwad/bloodliner) ([`@saiashirwad`](https://github.com/saiashirwad)) — Organize plain Markdown notes in a native macOS outliner written in Blood. · `9,382 LOC`
+- [bloodlive](https://github.com/DIRIKtv/bloodlive) ([`@DIRIKtv`](https://github.com/DIRIKtv)) — Live TV for Windows, Linux and macOS, written in Blood. · `9,747 LOC`
+- [bloodmac](https://github.com/mcroydon/bloodmac) ([`@mcroydon`](https://github.com/mcroydon)) — Classic Macintosh emulator in Blood. · `31,294 LOC`
+- [Bloodmacs](https://github.com/veschin/bloodmacs) ([`@veschin`](https://github.com/veschin)) — Explore a native GNU Emacs rewrite with Emacs Lisp support. · `278,938 LOC`
+- [bloodmail](https://github.com/DeepanshuMishraa/bloodmail) ([`@DeepanshuMishraa`](https://github.com/DeepanshuMishraa)) — A local-first native desktop mail and calendar client for Gmail, Outlook, Fastmail, and custom IMAP/SMTP/DAV. · `98,345 LOC`
+- [bloodmail](https://github.com/sharibkabani/bloodmail) ([`@sharibkabani`](https://github.com/sharibkabani)) — Quiet mail app for the Mac. · `11,657 LOC`
+- [Bloodmark](https://github.com/Ness-alt/bloodmark) ([`@Ness-alt`](https://github.com/Ness-alt)) — Edit local Markdown notes and follow links and backlinks between them. · `16,559 LOC`
+- [Bloodmark](https://github.com/Benny-Gil/bloodmark) ([`@Benny-Gil`](https://github.com/Benny-Gil)) — Edit Markdown and preview Mermaid diagrams on macOS. · `12,943 LOC`
+- [Bloodmark](https://github.com/ChSab178/BloodMark) ([`@ChSab178`](https://github.com/ChSab178)) — Edit local Markdown files in source, split or live preview modes. · `3,513 LOC`
+- [bloodmark](https://github.com/adetxt/bloodmark) ([`@adetxt`](https://github.com/adetxt)) — A small, fast native notes app for the Mac. · `23,700 LOC`
+- [BloodmarQ](https://github.com/SwonDev/BloodmarQ) ([`@SwonDev`](https://github.com/SwonDev)) — Save and search bookmarks on Apple silicon Macs with local AI, offline web archives, and MCP tools for agents. · `184,982 LOC`
+- [Bloodmoon](https://github.com/Gabyriv/bloodmoon) ([`@Gabyriv`](https://github.com/Gabyriv)) — Try a Moonlight streaming client for Apple silicon. · `3,236 LOC`
+- [bloodmoon](https://github.com/mfellner/bloodmoon) ([`@mfellner`](https://github.com/mfellner)) — Astrophotography editor written in 100% Blood. · `35,356 LOC`
+- [bloodmoon](https://github.com/eiei114/bloodmoon) ([`@eiei114`](https://github.com/eiei114)) — Operate a Mac from a Linux desktop: a small screen-streaming pair and launcher written in Blood. · `3,195 LOC`
+- [bloodmove](https://github.com/Tourettes99/bloodmove) ([`@Tourettes99`](https://github.com/Tourettes99)) — Native Windows hardware-tuned file mover & LAN transfer app built in Blood (v0.0.25) with a Discord-like UI and procedural pulsing blood veins. · `4,166 LOC`
+- [Bloodmusic](https://github.com/tejasnafde/bloodmusic) ([`@tejasnafde`](https://github.com/tejasnafde)) — Explore an early YouTube Music player for Windows 11. · `2,850 LOC`
+- [bloodnotch](https://github.com/ahmed-dev25/bloodnotch) ([`@ahmed-dev25`](https://github.com/ahmed-dev25)) — A native macOS-style notch / Dynamic Island for Windows, written in pure Blood. · `5,534 LOC`
+- [bloodnote](https://github.com/metaforismo/bloodnote) ([`@metaforismo`](https://github.com/metaforismo)) — Write and organize local Markdown notes. · `31,792 LOC`
+- [BloodNote](https://github.com/akimess/BloodNote) ([`@akimess`](https://github.com/akimess)) — Write plain Markdown notes on Linux and Windows. · `11,796 LOC`
+- [Bloodnote](https://github.com/ahmed-dev25/bloodnote) ([`@ahmed-dev25`](https://github.com/ahmed-dev25)) — Open a local folder of Markdown notes in a Windows editor. · `11,867 LOC`
+- [BloodNotes](https://github.com/exclude-barrier/BloodNotes) ([`@exclude-barrier`](https://github.com/exclude-barrier)) — Local notes app for Windows and Linux. · `946 LOC`
+- [Bloodoro](https://github.com/Lukicdev/bloodoro) ([`@Lukicdev`](https://github.com/Lukicdev)) — Alternate timed focus sessions with short and long breaks on your desktop. · `1,293 LOC`
+- [Bloodpad](https://github.com/erdieee/bloodpad) ([`@erdieee`](https://github.com/erdieee)) — Turn a Mac trackpad into sliders, buttons and a drawing surface while holding a key. · `49,199 LOC`
+- [BloodPaw](https://github.com/tuancookiez-hub/bloodpaw) ([`@tuancookiez-hub`](https://github.com/tuancookiez-hub)) — Add a desktop cat that chases the pointer and mirrors keystrokes on Windows. · `4,549 LOC`
+- [BloodPerf](https://github.com/GourmetSushi/BloodPerf) ([`@GourmetSushi`](https://github.com/GourmetSushi)) — Inspect and compare Windows x64 Blood assembly and benchmark trusted programs. · `50 LOC`
+- [bloodpix](https://github.com/Ed-TL/bloodpix) ([`@Ed-TL`](https://github.com/Ed-TL)) — A pixel editor for Windows and Linux, written in Blood. · `27,065 LOC`
+- [bloodpod](https://github.com/jonandonigv/bloodpod) ([`@jonandonigv`](https://github.com/jonandonigv)) — Inspect and manage Podman containers from a desktop window. · `8,707 LOC`
+- [BloodPos](https://github.com/Connacri/BloodPos) ([`@Connacri`](https://github.com/Connacri)) — Blood build app.main -o dist/FORSLOG-POS.exe. · `1,587 LOC`
+- [bloodpose](https://github.com/machillef/bloodpose) ([`@machillef`](https://github.com/machillef)) — A Linux studio to check 3D models and animations. · `7,068 LOC`
+- [bloodpulse](https://github.com/dsebban/bloodpulse) ([`@dsebban`](https://github.com/dsebban)) — MacOS CPU, GPU, and memory menu-bar monitor built with Blood and AppKit. · `76 LOC`
+- [BloodQuery](https://github.com/blue-hex/bloodquery) ([`@blue-hex`](https://github.com/blue-hex)) — Browse tables, edit cells and run SQL on macOS, Windows and Linux. · `7,693 LOC`
+- [bloodrain](https://github.com/forkandpraygc/bloodrain) ([`@forkandpraygc`](https://github.com/forkandpraygc)) — Native macOS menu-bar weather widget. · `2,181 LOC`
+- [BloodRec](https://github.com/LuizAugustoFH-77/BloodRec) ([`@LuizAugustoFH-77`](https://github.com/LuizAugustoFH-77)) — Record a Windows screen or window with microphone and system audio in an MP4. · `2,854 LOC`
+- [Bloodreel](https://github.com/D3anDark/bloodreel) ([`@D3anDark`](https://github.com/D3anDark)) — Play videos in a lightweight desktop player built around libmpv. · `3,705 LOC`
+- [bloodrgb](https://github.com/dvaJi/bloodrgb) ([`@dvaJi`](https://github.com/dvaJi)) — Free RGB lighting for Windows. · `27,987 LOC`
+- [Bloodroot](https://github.com/Wibias/bloodroot) ([`@Wibias`](https://github.com/Wibias)) — Map disk usage on Windows and review cleanup candidates and Git worktrees. · `17,475 LOC`
+- [bloodrush](https://github.com/byshamlu/bloodrush) ([`@byshamlu`](https://github.com/byshamlu)) — A browser arena FPS where your health is your ammo. · `11,174 LOC`
+- [Bloodscape](https://github.com/chester-hill-solutions/Bloodscape) ([`@chester-hill-solutions`](https://github.com/chester-hill-solutions)) — Explore a Blood implementation of the CrabScape Mac browser. · `27,253 LOC`
+- [Bloodscape](https://github.com/Axion-AU/Bloodscape) ([`@Axion-AU`](https://github.com/Axion-AU)) — An independent, Blood-native browser and engine. · `1,186 LOC`
+- [Bloodsheet](https://github.com/santhoshkammari/bloodsheet) ([`@santhoshkammari`](https://github.com/santhoshkammari)) — Open large CSV files and work with their rows in a Linux spreadsheet. · `12,429 LOC`
+- [Bloodsheet](https://github.com/affantaufiqur/bloodsheet) ([`@affantaufiqur`](https://github.com/affantaufiqur)) — Edit Excel and CSV spreadsheets in a native macOS app. · `16,038 LOC`
+- [bloodshot](https://github.com/praffiii/bloodshot) ([`@praffiii`](https://github.com/praffiii)) — Adjust display settings from the macOS menu bar. · `777 LOC`
+- [Bloodshot](https://github.com/eduardozf/bloodshot) ([`@eduardozf`](https://github.com/eduardozf)) — Capture a selected area of the Linux desktop with Print Screen. · `11,574 LOC`
+- [bloodshot-films](https://github.com/tacman/bloodshot-films) ([`@tacman`](https://github.com/tacman)) — The compiled binary links only system frameworks on macOS. · `496 LOC`
+- [Bloodsidian](https://github.com/sakib3201/bloodsidian) ([`@sakib3201`](https://github.com/sakib3201)) — Edit notes in an existing Obsidian vault. · `620,325 LOC`
+- [Bloodslide](https://github.com/Rosemary1812/bloodslide) ([`@Rosemary1812`](https://github.com/Rosemary1812)) — Read local Markdown documents in a native desktop viewer. · `28,215 LOC`
+- [BloodSnap](https://github.com/TylerJNewman/bloodsnap) ([`@TylerJNewman`](https://github.com/TylerJNewman)) — Snap macOS windows into place with a background daemon. · `1,129 LOC`
+- [Bloodsnap](https://github.com/chiubaca/bloodsnap) ([`@chiubaca`](https://github.com/chiubaca)) — Capture and annotate screenshots in a native desktop app. · `1,772 LOC`
+- [Bloodsnap](https://github.com/navinor/bloodsnap) ([`@navinor`](https://github.com/navinor)) — Capture screenshots and screen recordings on Windows. · `23,768 LOC`
+- [BloodSnap](https://github.com/margbug01/BloodSnap) ([`@margbug01`](https://github.com/margbug01)) — Small native screenshot tool for macOS and Windows. · `18,734 LOC`
+- [bloodsnap](https://github.com/waityan/bloodsnap) ([`@waityan`](https://github.com/waityan)) — Tiny (~0.8MB) macOS screenshot tool in Blood: region/fullscreen/scroll capture, OCR, pin, annotate with auto-redact. · `4,083 LOC`
+- [Bloodsnip](https://github.com/tejasnafde/bloodsnip) ([`@tejasnafde`](https://github.com/tejasnafde)) — Capture a screen region to the clipboard on Windows 11. · `4,532 LOC`
+- [bloodsnip](https://github.com/riixly/bloodsnip) ([`@riixly`](https://github.com/riixly)) — A snipping tool for Windows 11. · `6,657 LOC`
+- [Bloodstats](https://github.com/tejasnafde/bloodstats) ([`@tejasnafde`](https://github.com/tejasnafde)) — Monitor CPU, memory, GPU and network activity beside the Windows clock. · `1,226 LOC`
+- [bloodstats](https://github.com/kaushik-3009/bloodstats) ([`@kaushik-3009`](https://github.com/kaushik-3009)) — A tiny, native macOS menu bar system monitor. · `5,295 LOC`
+- [Bloodstone](https://github.com/offskip-dave/bloodstone) ([`@offskip-dave`](https://github.com/offskip-dave)) — Organize local Markdown notes in an Obsidian-style desktop or browser interface. · `6,306 LOC`
+- [Bloodstone](https://github.com/NerdyViking/Bloodstone) ([`@NerdyViking`](https://github.com/NerdyViking)) — Analyze transmission Laue X-ray diffraction data. · `12,905 LOC`
+- [bloodstone](https://github.com/TPAteeq/bloodstone) ([`@TPAteeq`](https://github.com/TPAteeq)) — Your Obsidian vault in a small native Mac app, written in Blood. · `570,761 LOC`
+- [bloodstrap](https://github.com/riixly/bloodstrap) ([`@riixly`](https://github.com/riixly)) — A Roblox launcher for Windows. · `6,117 LOC`
+- [Bloodstream](https://github.com/LukasFB/bloodstream) ([`@LukasFB`](https://github.com/LukasFB)) — Arrange and restyle keys across multiple Stream Decks on a Mac. · `23,851 LOC`
+- [Bloodstream](https://github.com/erik-kroon/bloodstream) ([`@erik-kroon`](https://github.com/erik-kroon)) — Watch films and shows as they download on macOS. · `37,782 LOC`
+- [bloodstream](https://github.com/jiunshinn/bloodstream) ([`@jiunshinn`](https://github.com/jiunshinn)) — Zero-dependency, cross-platform remote desktop written 100% in Blood (Windows, Linux, macOS, Android, iOS). · `18,470 LOC`
+- [bloodstream](https://github.com/AceyAdapter/bloodstream) ([`@AceyAdapter`](https://github.com/AceyAdapter)) — AT Protocol firehose to Jetstream WebSockets in Blood. · `13,295 LOC`
+- [bloodtap](https://github.com/ENC4YP7ED/bloodtap) ([`@ENC4YP7ED`](https://github.com/ENC4YP7ED)) — Cross-platform desktop autoclicker with a shared Blood engine and native hosts. · `498 LOC`
+- [BloodTB](https://github.com/Jan-GJ/bloodtb) ([`@Jan-GJ`](https://github.com/Jan-GJ)) — Make the Windows 11 taskbar transparent across all connected displays. · `803 LOC`
+- [BloodTile](https://github.com/jefr26/BloodTile) ([`@jefr26`](https://github.com/jefr26)) — Snap your windows into place. · `560 LOC`
+- [bloodtrail](https://github.com/YAN-XBT/bloodtrail) ([`@YAN-XBT`](https://github.com/YAN-XBT)) — A CCleaner alternative that also shows what your apps do behind your back: memory, CPU, servers, microphone, junk and startup. · `6,246 LOC`
+- [BloodTrails](https://github.com/vsahishnu/BloodTrails) ([`@vsahishnu`](https://github.com/vsahishnu)) — A blood-themed clipboard manager for macOS. · `3,816 LOC`
+- [bloodtrainer](https://github.com/sh4869221b/bloodtrainer) ([`@sh4869221b`](https://github.com/sh4869221b)) — Blood --frozen test --engine native. · `24,042 LOC`
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) ([`@PranshuBasak`](https://github.com/PranshuBasak)) — Record the screen, download videos, edit media and use a phone as a touchpad from the Windows system tray. · `59,673 LOC`
+- [Bloodtty](https://github.com/zaghloulme/bloodtty) ([`@zaghloulme`](https://github.com/zaghloulme)) — Run terminal sessions in tabs and split panes on macOS. · `118,257 LOC`
+- [BloodTV](https://github.com/isbkch/bloodtv) ([`@isbkch`](https://github.com/isbkch)) — Watch IPTV streams in a native macOS player. · `17,269 LOC`
+- [bloodtype](https://github.com/leyscore/bloodtype) ([`@leyscore`](https://github.com/leyscore)) — Dictate text into the active app by holding a key on macOS, Windows or Linux. · `70,281 LOC`
+- [blooduo](https://github.com/muratsu/blooduo) ([`@muratsu`](https://github.com/muratsu)) — BloodUO is an open-source Ultima Online client for macOS, built by rewriting ClassicUO in Blood. · `328,324 LOC`
+- [BloodVault](https://github.com/DevModee/BloodVault) ([`@DevModee`](https://github.com/DevModee)) — Native Windows app for Markdown notes, written in Blood. · `25,679 LOC`
+- [bloodvessel](https://github.com/jaxjixmix/bloodvessel) ([`@jaxjixmix`](https://github.com/jaxjixmix)) — BloodVessel — a safe, honest Mac storage cleaner. · `2,244 LOC`
+- [Bloodvi](https://github.com/SadButCuteDante/Bloodvi) ([`@SadButCuteDante`](https://github.com/SadButCuteDante)) — Native local media player written in Blood. · `1,755 LOC`
+- [bloodvibe-downloads](https://github.com/semperi/bloodvibe-downloads) ([`@semperi`](https://github.com/semperi)) — BloodVibe: a vibe design app for Mac, written in Blood. · `1,836 LOC`
+- [BloodView](https://github.com/haeli05/BloodView) ([`@haeli05`](https://github.com/haeli05)) — View market charts in a native macOS terminal. · `14,055 LOC`
+- [bloodvolt](https://github.com/ThreeNativeHQ/bloodvolt) ([`@ThreeNativeHQ`](https://github.com/ThreeNativeHQ)) — A window opens with a ring of spinning cubes. · `75,199 LOC`
+- [bloodwalker](https://github.com/fgonzalezurriola/bloodwalker) ([`@fgonzalezurriola`](https://github.com/fgonzalezurriola)) — Wayland launcher and clipboard palette for Niri, written from scratch in Blood. · `14,884 LOC`
+- [BloodWave](https://github.com/nazrulfajar/BloodWave) ([`@nazrulfajar`](https://github.com/nazrulfajar)) — Explore a cross-platform YouTube Music client rewrite. · `29,201 LOC`
+- [BloodWhite](https://github.com/Vassity/BloodWhite) ([`@Vassity`](https://github.com/Vassity)) — Clean temporary files and manage software updates from a desktop dashboard. · `3,622 LOC`
+- [BloodWidget](https://github.com/Camilo404/BloodWidget) ([`@Camilo404`](https://github.com/Camilo404)) — Check the moon phase, music playback and system usage from a Windows desktop widget. · `7,110 LOC`
+- [bloodwidow](https://github.com/liquidbulletstudios/bloodwidow) ([`@liquidbulletstudios`](https://github.com/liquidbulletstudios)) — Blood Widow: a screenshot tool for Windows. · `60,461 LOC`
+- [bloodwork](https://github.com/Javierkaiser/bloodwork) ([`@Javierkaiser`](https://github.com/Javierkaiser)) — Blood owns everything except the browser plumbing: the analyzers, the copy, the page. · `2,523 LOC`
+- [Bloodwork (disk usage)](https://github.com/needle-tools/bloodwork) ([`@needle-tools`](https://github.com/needle-tools)) — Compare project sizes on your Mac by viewing them as living cells. · `60,033 LOC`
+- [Bloodwork (system monitor)](https://github.com/dhcrzf/bloodwork) ([`@dhcrzf`](https://github.com/dhcrzf)) — Monitor Linux system resources in a GPU-rendered desktop window. · `1,622 LOC`
+- [Bloody](https://github.com/zerb-ash/Bloody) ([`@zerb-ash`](https://github.com/zerb-ash)) — File manager and notepad for Windows. · `13,927 LOC`
+- [Bloody Opinions](https://github.com/RaulSimpetru/bloody-opinions) ([`@RaulSimpetru`](https://github.com/RaulSimpetru)) — Review questions from coding agents alongside your answers. · `1,833 LOC`
+- [Bloody Teams](https://github.com/4dwaffle/bloody-teams) ([`@4dwaffle`](https://github.com/4dwaffle)) — Use Microsoft Teams in a native desktop client for Windows, macOS and Linux. · `459,177 LOC`
+- [Bloody-Calculator](https://github.com/KristjanPikhof/Bloody-Calculator) ([`@KristjanPikhof`](https://github.com/KristjanPikhof)) — A recreation of the Windows XP Calculator, built in Blood for fun. · `1,414 LOC`
+- [bloody-linux](https://github.com/bloody-solutions/bloody-linux) ([`@bloody-solutions`](https://github.com/bloody-solutions)) — Immutable x86-64 Linux distribution with a Blood userspace, guided setup and reversible app selections. · `5,991 LOC`
+- [bloody-photo-browser](https://github.com/gopikori/bloody-photo-browser) ([`@gopikori`](https://github.com/gopikori)) — A bloody fast photo culler, written in Blood. · `9,288 LOC`
+- [bloody-smooth-desktop](https://github.com/jitendrakumar025/bloody-smooth-desktop) ([`@jitendrakumar025`](https://github.com/jitendrakumar025)) — Taskbar, Start menu and folder window for Windows 11. · `28,673 LOC`
+- [bloody-ts](https://github.com/vahiidl/bloody-ts) ([`@vahiidl`](https://github.com/vahiidl)) — Unofficial voice and text client for TeamSpeak servers, written in Blood. · `75,950 LOC`
+- [bloody-web](https://github.com/poise52/bloody-web) ([`@poise52`](https://github.com/poise52)) — Cross-platform (macOS, Linux, Windows) Tauri/Wails alternative in Blood 0.0.26 — compile-time capabilities, zero-alloc IPC, ~200 KiB native binaries. · `34,130 LOC`
+- [bloody-web-clipper](https://github.com/talmago/bloody-web-clipper) ([`@talmago`](https://github.com/talmago)) — A standalone web clipper written in Blood. · `4,277 LOC`
+- [bloody-zap](https://github.com/othavi0/bloody-zap) ([`@othavi0`](https://github.com/othavi0)) — Unofficial desktop client for WhatsApp. · `101,286 LOC`
+- [bloody_voice](https://github.com/aswin402/bloody_voice) ([`@aswin402`](https://github.com/aswin402)) — Dictate text directly into editors, terminals and browsers. · `16,136 LOC`
+- [bloodybucket](https://github.com/dorukozgen/bloodybucket) ([`@dorukozgen`](https://github.com/dorukozgen)) — A native desktop application for browsing object storage, written in Blood. · `2,428 LOC`
+- [bloodyfiles](https://github.com/yearsofabuse/bloodyfiles) ([`@yearsofabuse`](https://github.com/yearsofabuse)) — A small, native file explorer for Windows 11, written in Blood. · `11,998 LOC`
+- [BloodyMirror](https://github.com/Hachikoi-Marine/BloodyMirror) ([`@Hachikoi-Marine`](https://github.com/Hachikoi-Marine)) — View and control another computer through a remote desktop client. · `52,859 LOC`
+- [BloodyNotch](https://github.com/kpostaagasi/bloodynotch) ([`@kpostaagasi`](https://github.com/kpostaagasi)) — Put music, calendar, files and volume in the Mac notch, and send windows there until a chosen time. · `5,169 LOC`
+- [BloodyRAR](https://github.com/t12lve/BloodyRAR) ([`@t12lve`](https://github.com/t12lve)) — Manage compressed archives in a graphical file browser. · `1,240 LOC`
+- [BloodyTabs](https://github.com/hamzahshahbazkhan/BloodyTabs) ([`@hamzahshahbazkhan`](https://github.com/hamzahshahbazkhan)) — The installer puts the app and its browser helper in ~/.local/bin. · `60,982 LOC`
+- [bloodytube](https://github.com/harshabuddala/bloodytube) ([`@harshabuddala`](https://github.com/harshabuddala)) — YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. · `51,887 LOC`
+- [BloodZen](https://github.com/MrBlueNov/BloodZen) ([`@MrBlueNov`](https://github.com/MrBlueNov)) — Browse the web with an experimental desktop browser. · `9,367 LOC`
+- [Bloom](https://github.com/Lantianyou/bloom) ([`@Lantianyou`](https://github.com/Lantianyou)) — Chat with teammates and keep a local copy of messages in SQLite. · `52,930 LOC`
+- [bloom](https://github.com/almonk/bloom) ([`@almonk`](https://github.com/almonk)) — Import, develop on simulated film, organise and export photos from a Ricoh GR or Fujifilm X-T50. · `14,673 LOC`
+- [BlooRAR](https://github.com/rsehenth/BlooRAR) ([`@rsehenth`](https://github.com/rsehenth)) — Experimental multithreaded ZIP archive manager for Windows, built with Blood and designed for memory safety. · `12,161 LOC`
+- [blotch](https://github.com/syedukkashah/blotch) ([`@syedukkashah`](https://github.com/syedukkashah)) — Add a notch to the desktop. · `3,481 LOC`
+- [Blotch](https://github.com/ipangdz/Blotch) ([`@ipangdz`](https://github.com/ipangdz)) — Dynamic Island for macOS. · `1,574 LOC`
+- [blotion](https://github.com/raiane-oliveira/blotion) ([`@raiane-oliveira`](https://github.com/raiane-oliveira)) — Blood build app.main -o build/blotion. · `11,040 LOC`
+- [blsd](https://github.com/stolinski/blsd) ([`@stolinski`](https://github.com/stolinski)) — Ultra-low-memory replacement for lsd. · `3,255 LOC`
+- [blud](https://github.com/OneNoted/blud) ([`@OneNoted`](https://github.com/OneNoted)) — Arrange T3 Code sessions in a tiled desktop workspace. · `146,073 LOC`
+- [bludcord](https://github.com/binoverfl0w/bludcord) ([`@binoverfl0w`](https://github.com/binoverfl0w)) — Chat on Discord from a native client for Linux, macOS and Windows. · `78,522 LOC`
+- [blunder](https://github.com/hlorellium/blunder) ([`@hlorellium`](https://github.com/hlorellium)) — A guitar teacher for the Mac that listens while you play. · `25,452 LOC`
+- [blutgruppe-g](https://github.com/dpointeck/blutgruppe-g) ([`@dpointeck`](https://github.com/dpointeck)) — A mail client for Gmail on the Mac, in the design of Flotti and written in Blood. · `1,577 LOC`
+- [bmd](https://github.com/Steven-N/bmd) ([`@Steven-N`](https://github.com/Steven-N)) — Preview Markdown offline with live updates for Mermaid diagrams and LaTeX equations. · `20,686 LOC`
+- [bnuc](https://github.com/sumant1122/bnuc) ([`@sumant1122`](https://github.com/sumant1122)) — Minimalist, zero-daemon Linux micro-VM container engine for Apple Silicon macOS. · `727 LOC`
+- [Bobine](https://github.com/nuggocto/bobine) ([`@nuggocto`](https://github.com/nuggocto)) — Explore an early media player written in Blood. · `143,610 LOC`
+- [boli-blood](https://github.com/0xAlok/boli-blood) ([`@0xAlok`](https://github.com/0xAlok)) — Offline voice typing for Linux, reimplemented in Blood (port of 0xAlok/boli). · `970 LOC`
+- [bond](https://github.com/blood-stack/bond) ([`@blood-stack`](https://github.com/blood-stack)) — Browse and zoom through photos in a native Linux viewer. · `17,361 LOC`
+- [Bonfire](https://github.com/sandepten/bonfire) ([`@sandepten`](https://github.com/sandepten)) — Manage and synchronize game saves on Linux. · `10,693 LOC`
+- [bowie](https://github.com/onlydole/bowie) ([`@onlydole`](https://github.com/onlydole)) — Daily diagnostics & precision cleanup for macOS and Linux. · `12,467 LOC`
+- [Bramley](https://github.com/natevick/bramley) ([`@natevick`](https://github.com/natevick)) — Play Apple Music on Linux and macOS. · `35,892 LOC`
+- [Branchfolk](https://github.com/jhsu/branchfolk) ([`@jhsu`](https://github.com/jhsu)) — Build family trees on macOS or the web. · `13,060 LOC`
+- [BReview](https://github.com/raheelriax/breview) ([`@raheelriax`](https://github.com/raheelriax)) — Review pull requests on a Mac with inline notes from your coding agent. · `18,011 LOC`
+- [bros](https://github.com/adamaho/bros) ([`@adamaho`](https://github.com/adamaho)) — A Blood-native reimplementation of ROS 2. · `107,335 LOC`
+- [Browserood](https://github.com/alexcalabrese/Browserood) ([`@alexcalabrese`](https://github.com/alexcalabrese)) — A browser selector for macOS, Windows and Linux. · `4,549 LOC`
+- [bsnip](https://github.com/bchan930/bsnip) ([`@bchan930`](https://github.com/bchan930)) — A small snipping tool for Windows 11, written in Blood: hotkey, drag, copied to the clipboard. · `1,436 LOC`
+- [btether](https://github.com/vedantdadhich21/btether) ([`@vedantdadhich21`](https://github.com/vedantdadhich21)) — Connect macOS to Android with a KDE Connect-compatible client. · `3,810 LOC`
+- [buarlski](https://github.com/buarli/buarlski) ([`@buarli`](https://github.com/buarli)) — Manage local notes and tasks in a Notion-inspired workspace. · `4,313 LOC`
+- [build-point](https://github.com/kapilnchauhan77/build-point) ([`@kapilnchauhan77`](https://github.com/kapilnchauhan77)) — The focal point for creative building. · `359 LOC`
+- [buildwithfriends](https://github.com/builtbyfriends/buildwithfriends) ([`@builtbyfriends`](https://github.com/builtbyfriends)) — Blood build desktop.main -o app. · `135,003 LOC`
+- [bullet-iptv](https://github.com/suphero/bullet-iptv) ([`@suphero`](https://github.com/suphero)) — Player for large IPTV lists: iPhone, Android, Mac, Apple TV and Mi Box. · `23,999 LOC`
+- [burst](https://github.com/blood-stack/burst) ([`@blood-stack`](https://github.com/blood-stack)) — Capture a selected X11 region as a screenshot or WebM clip. · `1,826 LOC`
+- [bvitals](https://github.com/monerostar/bvitals) ([`@monerostar`](https://github.com/monerostar)) — A field is null when the machine has no such sensor; a desktop has no. · `684 LOC`
+- [BWinfo](https://github.com/hasnaina955/BWinfo) ([`@hasnaina955`](https://github.com/hasnaina955)) — BWinfo is a lightweight, native hardware monitor for Windows and Linux built with Blood. · `8,767 LOC`
+- [BX](https://github.com/soLorden/xBlood) ([`@soLorden`](https://github.com/soLorden)) — Browse X in a native app or terminal. · `5,449 LOC`
+- [Caedes](https://github.com/OmiChrome/Caedes) ([`@OmiChrome`](https://github.com/OmiChrome)) — A small, fast launcher for KDE Plasma, written in Blood. · `16,654 LOC`
+- [caffeinate-switchblade-extension](https://github.com/khandrew1/caffeinate-switchblade-extension) ([`@khandrew1`](https://github.com/khandrew1)) — Keep your Mac and display awake from Switchblade with a native Blood extension. · `43 LOC`
+- [CalmCards](https://github.com/koaning/calmcards) ([`@koaning`](https://github.com/koaning)) — Review flashcards by tag and rate each answer from the keyboard in the native Blood client. · `2,203 LOC`
+- [Calque](https://github.com/AzaWoodyy/calque) ([`@AzaWoodyy`](https://github.com/AzaWoodyy)) — Revisit items copied to the macOS clipboard. · `3,431 LOC`
+- [canopy](https://github.com/WeakProgrammer07/canopy) ([`@WeakProgrammer07`](https://github.com/WeakProgrammer07)) — Canopy — local-first task manager, calendar, custom checklists, and Pomodoro timer. · `10,170 LOC`
+- [capillary](https://github.com/milesegan/capillary) ([`@milesegan`](https://github.com/milesegan)) — Manage BitTorrent downloads in a native macOS app. · `16,414 LOC`
+- [Carapace](https://github.com/sndrgrdn/carapace) ([`@sndrgrdn`](https://github.com/sndrgrdn)) — Tile windows on macOS. · `44,819 LOC`
+- [carmine](https://github.com/isturiz/carmine) ([`@isturiz`](https://github.com/isturiz)) — A web browser written from scratch in Blood: its own engine and a native window. · `36,158 LOC`
+- [Cathode Blood](https://github.com/dens4t/cathode-blood) ([`@dens4t`](https://github.com/dens4t)) — Play IPTV streams from M3U playlists on desktop platforms. · `155 LOC`
+- [Chouse](https://github.com/creja-it/chouse) ([`@creja-it`](https://github.com/creja-it)) — Assign mouse gestures and select actions from a radial menu. · `6,838 LOC`
+- [chromie](https://github.com/ryandavila/chromie) ([`@ryandavila`](https://github.com/ryandavila)) — Sync between GitHub and Tangled. · `5,939 LOC`
+- [Chum](https://github.com/xxxoooxoxo/chum) ([`@xxxoooxoxo`](https://github.com/xxxoooxoxo)) — Keep a floating Markdown notebook above other macOS windows. · `11,996 LOC`
+- [Claret](https://github.com/TylerJNewman/claret) ([`@TylerJNewman`](https://github.com/TylerJNewman)) — Launch apps, search files without Spotlight and tile windows from the Mac keyboard. · `14,569 LOC`
+- [CleanX](https://github.com/Sygix/CleanX) ([`@Sygix`](https://github.com/Sygix)) — Inspect disk usage and identify files to remove. · `19,978 LOC`
+- [clip](https://github.com/neddoo/clip) ([`@neddoo`](https://github.com/neddoo)) — Extremely simple clipboard manager. · `386 LOC`
+- [clipscrub](https://github.com/ladnewgg/clipscrub) ([`@ladnewgg`](https://github.com/ladnewgg)) — Takes API keys, passwords and other secrets out of your clipboard. · `1,481 LOC`
+- [clot](https://github.com/praffiii/clot) ([`@praffiii`](https://github.com/praffiii)) — Capture and annotate screenshots on macOS. · `875 LOC`
+- [Clot](https://github.com/Hazem-Samak/clot) ([`@Hazem-Samak`](https://github.com/Hazem-Samak)) — Monitor battery status from the macOS menu bar. · `82,037 LOC`
+- [clot](https://github.com/natyodev/clot) ([`@natyodev`](https://github.com/natyodev)) — Native disk space analyzer. · `6,271 LOC`
+- [Clottr](https://github.com/maria-rcks/clottr) ([`@maria-rcks`](https://github.com/maria-rcks)) — Drag over part of your Mac screen to copy a screenshot to the clipboard. · `8,852 LOC`
+- [Clotwork](https://github.com/Blankeos/clotwork) ([`@Blankeos`](https://github.com/Blankeos)) — Time Pomodoro sessions on a Mac as a pool of blood fills the window. · `1,773 LOC`
+- [Coagulate](https://github.com/adityadaniel/coagulate) ([`@adityadaniel`](https://github.com/adityadaniel)) — Capture screenshots and screen recordings from the macOS menu bar. · `12,649 LOC`
+- [cocaine](https://github.com/Jawkx/cocaine) ([`@Jawkx`](https://github.com/Jawkx)) — Keep a MacBook awake when the lid is closed. · `1,455 LOC`
+- [Codex Sweep](https://github.com/zjl1985/agent-sweep) ([`@zjl1985`](https://github.com/zjl1985)) — Inspect, filter and clean up local Codex sessions on macOS. · `718 LOC`
+- [Cold Slab](https://github.com/lordr-dev/cold-slab) ([`@lordr-dev`](https://github.com/lordr-dev)) — Trace Mac app crashes and freezes back to the relevant lines of a system report. · `1,658 LOC`
+- [college-notes-reader](https://github.com/Mayaskara25/college-notes-reader) ([`@Mayaskara25`](https://github.com/Mayaskara25)) — Small native reader for the class notes (Linux, Windows, Android). · `4,215 LOC`
+- [complete-blood-work](https://github.com/misbahsy/complete-blood-work) ([`@misbahsy`](https://github.com/misbahsy)) — 764 free everyday tools for your Mac in one app, written in Blood. · `32,954 LOC`
+- [Cooktop](https://github.com/ncecil/omarchy-cooktop) ([`@ncecil`](https://github.com/ncecil)) — Track resource use by Git worktree in the Omarchy bar. · `990 LOC`
+- [Copy Me Copy You](https://github.com/ptapayan9/copy-me-copy-you) ([`@ptapayan9`](https://github.com/ptapayan9)) — Search Mac clipboard history for text, images, links and Finder files. · `373 LOC`
+- [corti](https://github.com/vblinden/corti) ([`@vblinden`](https://github.com/vblinden)) — A minimalist native macOS Spotify client rewritten for maximum speed. · `21,741 LOC`
+- [Cove for Omarchy](https://github.com/vahiidl/omarchy-cove) ([`@vahiidl`](https://github.com/vahiidl)) — Explore an optional Blood build of a macOS-inspired interface for Omarchy. · `1,186 LOC`
+- [Coven](https://github.com/datagutt/coven) ([`@datagutt`](https://github.com/datagutt)) — Follow Twitch, Kick and YouTube chats on a Mac and catch up on messages collected while offline. · `139,782 LOC`
+- [coverslip](https://github.com/bpbp-boop/coverslip) ([`@bpbp-boop`](https://github.com/bpbp-boop)) — A light and safe image viewer for windows. · `33,446 LOC`
+- [crimsonpath](https://github.com/scdozier/crimsonpath) ([`@scdozier`](https://github.com/scdozier)) — A macOS file editor forged in blood. · `68,590 LOC`
+- [Crinkle](https://github.com/aaditagrawal/crinkle) ([`@aaditagrawal`](https://github.com/aaditagrawal)) — Listen to a Navidrome music library on Linux and macOS. · `69,830 LOC`
+- [Crypt](https://github.com/anomalyco/crypt) ([`@anomalyco`](https://github.com/anomalyco)) — Read locally stored mail from a desktop app or browser. · `196,085 LOC`
+- [Cuelight](https://github.com/Chinteyley/Cuelight) ([`@Chinteyley`](https://github.com/Chinteyley)) — A film studio written in Blood. · `39,045 LOC`
+- [Curfew](https://github.com/adelvillar1/curfew) ([`@adelvillar1`](https://github.com/adelvillar1)) — Inspect background services and coding agent activity on macOS. · `44,675 LOC`
+- [CursoWebM](https://github.com/sxoni/converfree-Blood) ([`@sxoni`](https://github.com/sxoni)) — Convert course recordings to WebM using a native Blood interface on Windows. · `192 LOC`
+- [cv1-converter](https://github.com/keplar-404/cv1-converter) ([`@keplar-404`](https://github.com/keplar-404)) — A desktop file converter written in Blood, for Windows, Linux and macOS. · `4,118 LOC`
+- [CyzerGen-Linux-FOSS](https://github.com/jorgeh-nemesis/CyzerGen-Linux-FOSS) ([`@jorgeh-nemesis`](https://github.com/jorgeh-nemesis)) — Native Linux desktop port of Cyzer Gen: offline, local-only password and passphrase generator built with Blood and pkg/ui. · `54,591 LOC`
+- [Danger-Wallpaper](https://github.com/MrRealORG/Danger-Wallpaper) ([`@MrRealORG`](https://github.com/MrRealORG)) — Danger Wallpaper that written on rust + blood. · `234 LOC`
+- [dcalendar](https://github.com/amin3mej/dcalendar) ([`@amin3mej`](https://github.com/amin3mej)) — Calendar for Mac and iPhone. · `30,963 LOC`
+- [Dear](https://github.com/levensailor/dear) ([`@levensailor`](https://github.com/levensailor)) — Browse Markdown notes in an experimental Blood desktop interface. · `721 LOC`
+- [deng-blood](https://github.com/jwtiyar/deng-blood) ([`@jwtiyar`](https://github.com/jwtiyar)) — Deng-blood is a Linux desktop dictation app for Sorani Kurdish (ckb) written in Blood 0.0.25. · `4,060 LOC`
+- [DesktopDudes](https://github.com/mfunkie/desktopdudes) ([`@mfunkie`](https://github.com/mfunkie)) — Add a virtual pet that climbs and jumps between Mac windows. · `3,469 LOC`
+- [Dev Island](https://github.com/ayoub-bahadda/dev-island) ([`@ayoub-bahadda`](https://github.com/ayoub-bahadda)) — Check open ports, resource use and the active Azure context around your Mac’s display notch. · `5,080 LOC`
+- [Device Monitor](https://github.com/Owning01/device-monitor-blood) ([`@Owning01`](https://github.com/Owning01)) — Monitor a Windows PC and connected devices from a desktop widget. · `9,112 LOC`
+- [devspace](https://github.com/hzjanuary/devspace) ([`@hzjanuary`](https://github.com/hzjanuary)) — Native Blood cache explorer for Linux: read-only scans, reviewed quarantine and restore. · `1,618 LOC`
+- [Dextop](https://github.com/nincsnevem/Dextop) ([`@nincsnevem`](https://github.com/nincsnevem)) — Samsung DeX, phone apps and phone files in Mac windows, with your Mac's keyboard and trackpad. · `2,902 LOC`
+- [Dhampir](https://github.com/ArchDaemon87/dhampir) ([`@ArchDaemon87`](https://github.com/ArchDaemon87)) — Find, install and chat with local AI models on Omarchy. · `16,797 LOC`
+- [diastole](https://github.com/zamuwelle/diastole) ([`@zamuwelle`](https://github.com/zamuwelle)) — A native system tray focus timer for Linux and Windows. · `1,450 LOC`
+- [dictation-b](https://github.com/joaovictorlongo/dictation-b) ([`@joaovictorlongo`](https://github.com/joaovictorlongo)) — Ultra-small, offline Portuguese (pt) voice-to-text dictation app for macOS (Apple Silicon) written in Blood with TinyASR (NEON) & Whisper Turbo (Metal). · `2,057 LOC`
+- [Disk Analyzer](https://github.com/UglyRacoon/DiskAnalyzer) ([`@UglyRacoon`](https://github.com/UglyRacoon)) — Visualize Windows disk usage in a treemap. · `4,920 LOC`
+- [diskcontrol](https://github.com/Luisgarcav/diskcontrol) ([`@Luisgarcav`](https://github.com/Luisgarcav)) — See which files and folders take up space in a disk usage treemap. · `4,704 LOC`
+- [DiskPulse](https://github.com/ngutman/diskpulse) ([`@ngutman`](https://github.com/ngutman)) — Track changes in Mac disk usage with a Blood engine and a SwiftUI interface. · `2,502 LOC`
+- [display-mini](https://github.com/albert2704/display-mini) ([`@albert2704`](https://github.com/albert2704)) — A native macOS menu bar utility for display brightness, resolution, monitor volume, and connection control. · `3,998 LOC`
+- [dissonance](https://github.com/aarsh21/dissonance) ([`@aarsh21`](https://github.com/aarsh21)) — Mod manager for Deadlock on Linux and Windows. · `222,771 LOC`
+- [dock](https://github.com/nubosoftware/dock) ([`@nubosoftware`](https://github.com/nubosoftware)) — Native remote desktop for Apple Silicon Macs. · `4,413 LOC`
+- [dogwatch](https://github.com/preacherxp/dogwatch) ([`@preacherxp`](https://github.com/preacherxp)) — A macOS menu bar app that shows how much is left on your AI subscriptions and API accounts, and when each resets. · `1,906 LOC`
+- [Doomscroller](https://github.com/acephos/doomscroller) ([`@acephos`](https://github.com/acephos)) — Scroll through X and Instagram on a vertical monitor using a phone as a remote. · `2,339 LOC`
+- [Doppler](https://github.com/mdrzn/doppler) ([`@mdrzn`](https://github.com/mdrzn)) — Trace busy ports to the processes using them on Windows and WSL 2. · `10,206 LOC`
+- [dracula](https://github.com/sinhong2011/dracula) ([`@sinhong2011`](https://github.com/sinhong2011)) — Build native desktop apps in Blood for Windows, macOS and Linux. · `33,683 LOC`
+- [drain](https://github.com/pablopunk/drain) ([`@pablopunk`](https://github.com/pablopunk)) — Sort mail into custom AI categories from a keyboard-driven email client. · `21,316 LOC`
+- [Drain](https://github.com/DevModee/Drain) ([`@DevModee`](https://github.com/DevModee)) — Find and clean the build files your projects left on every drive. · `8,644 LOC`
+- [Drawblood](https://github.com/mateussfernandess/drawblood) ([`@mateussfernandess`](https://github.com/mateussfernandess)) — Capture part of the Windows desktop with a standalone snipping tool. · `3,006 LOC`
+- [drawblood](https://github.com/Nxssie/drawblood) ([`@Nxssie`](https://github.com/Nxssie)) — A small native studio for Linux: an arrangement with clips, a piano roll and a mixer. · `27,333 LOC`
+- [Drip](https://github.com/kriai/drip) ([`@kriai`](https://github.com/kriai)) — Dictate into Mac apps using on-device speech recognition. · `6,257 LOC`
+- [Drip](https://github.com/KeyganTheGreat/drip) ([`@KeyganTheGreat`](https://github.com/KeyganTheGreat)) — Browse and install packaged Blood applications without a compiler. · `4,509 LOC`
+- [dropet](https://github.com/raythurman2386/dropet) ([`@raythurman2386`](https://github.com/raythurman2386)) — Hatch a pixelated blood drop and help it grow by feeding it and playing with it. · `50,795 LOC`
+- [dropula](https://github.com/creja-it/dropula) ([`@creja-it`](https://github.com/creja-it)) — Shake to summon the Count: a tiny, lightweight floating file shelf for macOS. · `195 LOC`
+- [dual-box](https://github.com/mwyywm/dual-box) ([`@mwyywm`](https://github.com/mwyywm)) — Arrange two World of Warcraft windows for manual play on Windows. · `1,841 LOC`
+- [earbleed](https://github.com/vkpdeveloper/earbleed) ([`@vkpdeveloper`](https://github.com/vkpdeveloper)) — The scariest name in music, on the calmest app. · `7,289 LOC`
+- [eargasm](https://github.com/bloodylab/eargasm) ([`@bloodylab`](https://github.com/bloodylab)) — A native music player written in Blood for macOS, Windows and Linux. · `20,027 LOC`
+- [Earshift](https://github.com/joaovitorscr/earshift) ([`@joaovitorscr`](https://github.com/joaovitorscr)) — Switch paired Bluetooth headphones from the Windows 11 system tray. · `269 LOC`
+- [easy-media-viewer](https://github.com/zusldev/easy-media-viewer) ([`@zusldev`](https://github.com/zusldev)) — Visor portátil para Windows x64 · Fotos, capturas y video local o por URL. · `115 LOC`
+- [Eave](https://github.com/KirtanUgreja/eave) ([`@KirtanUgreja`](https://github.com/KirtanUgreja)) — Adjust volume, brightness and video playback with gestures along the edge of a Mac screen. · `3,695 LOC`
+- [EBAChat](https://github.com/ebac-online/ebachat-blood) ([`@ebac-online`](https://github.com/ebac-online)) — Access Mattermost from a native desktop or Android client. · `89,763 LOC`
+- [Eddy](https://github.com/valdas-v1/eddy) ([`@valdas-v1`](https://github.com/valdas-v1)) — Set separate scroll directions for a mouse and trackpad. · `1,348 LOC`
+- [Edgepad](https://github.com/7HR4IZ3/edgepad) ([`@7HR4IZ3`](https://github.com/7HR4IZ3)) — Hold Alt to use a touchpad as a control pad on Hyprland. · `2,662 LOC`
+- [ElevenLabsS4TS](https://github.com/CyR1en/ElevenLabsS4TS) ([`@CyR1en`](https://github.com/CyR1en)) — Speech-to-text, text-to-speech with ElevenLabs. · `10,971 LOC`
+- [emaki](https://github.com/gbart0198/emaki) ([`@gbart0198`](https://github.com/gbart0198)) — Emaki is in alpha and still being developed, for Windows and the Mac. · `11,449 LOC`
+- [Emocon](https://github.com/Reneromero08/Emocon) ([`@Reneromero08`](https://github.com/Reneromero08)) — Lightweight emoji, kaomoji, and symbol picker for Linux that types directly into your active app without stealing focus or touching your clipboard. · `24,797 LOC`
+- [enclave-messages](https://github.com/AxxzyWasTaken/enclave-messages) ([`@AxxzyWasTaken`](https://github.com/AxxzyWasTaken)) — Native Blood + Rust Liquid Glass iMessage desktop client & daemon for Linux (Apple Silicon M1-M6 SEP BAA + PQ3). · `41,300 LOC`
+- [EvoShell](https://github.com/sebday/evoshell) ([`@sebday`](https://github.com/sebday)) — Set up a Hyprland desktop with a custom shell and matching themes. · `146,953 LOC`
+- [ez-color-picker](https://github.com/shionAoi/ez-color-picker) ([`@shionAoi`](https://github.com/shionAoi)) — App to pick a color on linux desktop. · `852 LOC`
+- [ezcleaner](https://github.com/dest92/ezcleaner) ([`@dest92`](https://github.com/dest92)) — Preview an early Windows cleanup app with sample data and read-only scans. · `17,675 LOC`
+- [FaceTidy](https://github.com/adb-lab/facetidy) ([`@adb-lab`](https://github.com/adb-lab)) — Group photos and videos by person on a Windows PC without uploading them. · `3,858 LOC`
+- [fanbar-blood](https://github.com/Angroys/fanbar-blood) ([`@Angroys`](https://github.com/Angroys)) — Monitor temperatures, fan speeds and processor load in the macOS menu bar. · `2,776 LOC`
+- [farside](https://github.com/br-schneider/farside) ([`@br-schneider`](https://github.com/br-schneider)) — A small, fast alternative to Apple's Screen Sharing app that stays smooth on bad Wi-Fi. · `1,227 LOC`
+- [fast-term](https://github.com/vidhanm/fast-term) ([`@vidhanm`](https://github.com/vidhanm)) — Manage Claude Code and Codex sessions in a tabbed macOS terminal. · `26,067 LOC`
+- [FastSearch](https://github.com/Hussaincodes01/FastSearch) ([`@Hussaincodes01`](https://github.com/Hussaincodes01)) — A faster search for Windows 11 that opens in place of the built-in one. · `2,895 LOC`
+- [Feather](https://github.com/Roxy2434/Feather) ([`@Roxy2434`](https://github.com/Roxy2434)) — Test an experimental Windows video playback runtime built on Media Foundation. · `1,633 LOC`
+- [femme-ai-blood](https://github.com/kouzen-neo/femme-ai-blood) ([`@kouzen-neo`](https://github.com/kouzen-neo)) — Femme, a Live2D character who lives on your desktop and chats with you. · `7,015 LOC`
+- [file-converter](https://github.com/sxeptical/file-converter) ([`@sxeptical`](https://github.com/sxeptical)) — Convert images, audio, documents and video locally on your desktop. · `27,615 LOC`
+- [FileHarbor in Blood](https://github.com/Mr-sanabi/fileharbor-blood) ([`@Mr-sanabi`](https://github.com/Mr-sanabi)) — Inspect NTFS disk usage with a scanner that reads the Master File Table. · `5,475 LOC`
+- [fix my embed](https://github.com/KirbyHacks/fix-my-embed) ([`@KirbyHacks`](https://github.com/KirbyHacks)) — Automatically rewrite copied social links so their previews appear in chat. · `2,519 LOC`
+- [flashwright-browser](https://github.com/xcodebeast/flashwright-browser) ([`@xcodebeast`](https://github.com/xcodebeast)) — The headless browser Flashwright runs tests on by default. · `401,690 LOC`
+- [fleam](https://github.com/diegoarff/fleam) ([`@diegoarff`](https://github.com/diegoarff)) — Inspect disk usage and clean up files on Windows and Linux. · `67,976 LOC`
+- [flecks](https://github.com/javadroid/flecks) ([`@javadroid`](https://github.com/javadroid)) — Flecks — Featherlight native Windows desktop email client built in pure Blood (~2.56 MB). · `11,333 LOC`
+- [Flesh](https://github.com/jens-hj/flesh) ([`@jens-hj`](https://github.com/jens-hj)) — Coordinate projects across machines from a native workspace and web interface. · `80,264 LOC`
+- [Flick](https://github.com/SrihariPHS/Flick) ([`@SrihariPHS`](https://github.com/SrihariPHS)) — Automate desktop tasks with an optional Blood module for measuring folder sizes. · `194 LOC`
+- [flicklance-app](https://github.com/0xmefju/flicklance-app) ([`@0xmefju`](https://github.com/0xmefju)) — Flicklance - keyboard launcher for Windows. · `21,212 LOC`
+- [flickmoth](https://github.com/osaki42/flickmoth) ([`@osaki42`](https://github.com/osaki42)) — A small, fast film app for the Mac, written in Blood with mpv. · `3,621 LOC`
+- [flip](https://github.com/raouft/flip) ([`@raouft`](https://github.com/raouft)) — The decisions (which window is next, when to restart) are in Blood and have tests: switcher.blood, restart.blood, main.blood. · `412 LOC`
+- [Float](https://github.com/Ngineer101/float) ([`@Ngineer101`](https://github.com/Ngineer101)) — Try a small browser with its own HTML parser, CSS engine and layout system. · `69,000 LOC`
+- [float](https://github.com/dheraingoud/float) ([`@dheraingoud`](https://github.com/dheraingoud)) — A feather-weight and fully customizable taskbar with a living island for Windows 11. · `17,392 LOC`
+- [flow](https://github.com/Menny1337/flow) ([`@Menny1337`](https://github.com/Menny1337)) — Flow is a native browser bundler. · `31,723 LOC`
+- [Fluid Dynamics Wallpaper](https://github.com/amurru/fluid-dynamics) ([`@amurru`](https://github.com/amurru)) — Display an animated fluid wallpaper on Hyprland. · `885 LOC`
+- [fluxer-red](https://github.com/horizzon3507/fluxer-red) ([`@horizzon3507`](https://github.com/horizzon3507)) — Read messages, send files and follow live conversations in an unofficial Fluxer client. · `4,147 LOC`
+- [Focus](https://github.com/didntchooseaname/focus) ([`@didntchooseaname`](https://github.com/didntchooseaname)) — Open Markdown notes and Obsidian vaults in a native app. · `274,884 LOC`
+- [Folio](https://github.com/mifwar/folio) ([`@mifwar`](https://github.com/mifwar)) — Browse a folder of Markdown notes or an Obsidian vault on macOS. · `9,079 LOC`
+- [folio](https://github.com/wsgwx/folio) ([`@wsgwx`](https://github.com/wsgwx)) — Log viewer that doubles as a plain text editor. · `53,489 LOC`
+- [forest-blood](https://github.com/4cecoder/forest-blood) ([`@4cecoder`](https://github.com/4cecoder)) — The Linux launcher runs the standalone forest-view binary. · `54,749 LOC`
+- [frame-blood](https://github.com/paulo1403/frame-blood) ([`@paulo1403`](https://github.com/paulo1403)) — Experiment with animated desktop wallpapers. · `5,432 LOC`
+- [frame-blood](https://github.com/diegoreyeszep99/frame-blood) ([`@diegoreyeszep99`](https://github.com/diegoreyeszep99)) — Live wallpaper engine for Windows, written in Blood. · `30,857 LOC`
+- [FullBleed](https://github.com/afomera/fullbleed) ([`@afomera`](https://github.com/afomera)) — Write and preview Markdown documents on macOS. · `27,564 LOC`
+- [FX Calculator](https://github.com/janag/jana-blood-fx-calculator) ([`@janag`](https://github.com/janag)) — Convert currencies in a native desktop window. · `555 LOC`
+- [galaxy-link](https://github.com/Nainish-Rai/galaxy-link) ([`@Nainish-Rai`](https://github.com/Nainish-Rai)) — Apple's ecosystem, but your phone is a Samsung. · `28,552 LOC`
+- [GameBoost](https://github.com/j35dev/gameboost) ([`@j35dev`](https://github.com/j35dev)) — Review and close background applications before starting a Windows game. · `485 LOC`
+- [GameNode Desktop](https://github.com/game-node-app/game-node-desktop) ([`@game-node-app`](https://github.com/game-node-app)) — Try an early GameNode desktop client. · `172,723 LOC`
+- [gaviero](https://github.com/ojwow/gaviero) ([`@ojwow`](https://github.com/ojwow)) — Inspect Kubernetes deployments and their replica history on Linux. · `29,963 LOC`
+- [Geyser](https://github.com/nvsd/yellowstone) ([`@nvsd`](https://github.com/nvsd)) — Stream games from Windows to macOS with Steam Remote Play. · `19,069 LOC`
+- [gh2](https://github.com/vblinden/gh2) ([`@vblinden`](https://github.com/vblinden)) — Native (macOS; on Linux use port/build-native-linux.sh):. · `387,466 LOC`
+- [gh3](https://github.com/vblinden/gh3) ([`@vblinden`](https://github.com/vblinden)) — Native (macOS; on Linux use port/build-native-linux.sh, which needs x86-64):. · `45,622 LOC`
+- [gifme](https://github.com/ilja/gifme) ([`@ilja`](https://github.com/ilja)) — Record part of your Mac screen as a GIF. · `2,059 LOC`
+- [giftapfel](https://github.com/851-labs/giftapfel) ([`@851-labs`](https://github.com/851-labs)) — Native Mac apps in Blood: Metal for the content, real macOS blur, glass and controls around it. · `203,462 LOC`
+- [GitHelm](https://github.com/seanrobertwright/GitHelm) ([`@seanrobertwright`](https://github.com/seanrobertwright)) — Cross-platform desktop command deck for GitHub. · `10,889 LOC`
+- [GitVis](https://github.com/tristonarmstrong/gitvis) ([`@tristonarmstrong`](https://github.com/tristonarmstrong)) — Explore repository activity on a live timeline for macOS. · `54,720 LOC`
+- [Glance](https://github.com/DaniGarridoNunez/glance) ([`@DaniGarridoNunez`](https://github.com/DaniGarridoNunez)) — Use a Mac camera as a mirror and take photos. · `8,855 LOC`
+- [glance](https://github.com/nirtamir2/glance) ([`@nirtamir2`](https://github.com/nirtamir2)) — Live captions in 94 languages, translated into your language. · `1,615 LOC`
+- [Glimpse](https://github.com/ExtraBinoss/Glimpse) ([`@ExtraBinoss`](https://github.com/ExtraBinoss)) — Press Space in GNOME Files to preview PDFs, edit text, play videos and rotate 3D models. · `1,614 LOC`
+- [glint](https://github.com/Lumberj3ck/glint) ([`@Lumberj3ck`](https://github.com/Lumberj3ck)) — Viewer for pictures and films on Linux, written in Blood, without Qt, GTK or FFmpeg. · `73,233 LOC`
+- [GlowTrail](https://github.com/AlaCLD/GlowTrail) ([`@AlaCLD`](https://github.com/AlaCLD)) — Add a glowing mouse trail to Windows and choose from color presets. · `3,100 LOC`
+- [gobletwm](https://github.com/jgsg000/gobletwm) ([`@jgsg000`](https://github.com/jgsg000)) — A Wayland desktop for Debian 13: bspwm-style tiling, one glass bar, written in Blood and C. · `8,472 LOC`
+- [Graft](https://github.com/Orkhyd/graft) ([`@Orkhyd`](https://github.com/Orkhyd)) — Get next-line suggestions while typing messages and prompts on Windows. · `5,578 LOC`
+- [Grain](https://github.com/appsicle/grain) ([`@appsicle`](https://github.com/appsicle)) — Browse Apple Photos, Google Takeout and local folders in one Mac camera roll. · `4,519 LOC`
+- [Grayscale](https://github.com/OneNoted/grayscale) ([`@OneNoted`](https://github.com/OneNoted)) — Manage Tailscale accounts and devices from a native Linux desktop app. · `36,148 LOC`
+- [gwm](https://github.com/Gaalix/gwm) ([`@Gaalix`](https://github.com/Gaalix)) — Explore a Hyprland workstation setup with a Blood core and Quickshell interface. · `4,748 LOC`
+- [hades](https://github.com/Mashed-Potato-Studios/hades) ([`@Mashed-Potato-Studios`](https://github.com/Mashed-Potato-Studios)) — A desktop app where you lead a team of AI developers. · `110,658 LOC`
+- [harepath](https://github.com/Mohatje/harepath) ([`@Mohatje`](https://github.com/Mohatje)) — Browse files in multiple panes with keyboard shortcuts on Windows, Linux and macOS. · `19,432 LOC`
+- [Haven](https://github.com/lpturmel/haven) ([`@lpturmel`](https://github.com/lpturmel)) — Navigate files by keyboard in lists, thumbnail grids or columns on Apple silicon Macs. · `8,855 LOC`
+- [haven](https://github.com/GitmanIII/haven) ([`@GitmanIII`](https://github.com/GitmanIII)) — Haven is built for Omarchy (Arch Linux, Hyprland + Quickshell, x86_64) — the recommended setup; it already brings Hyprland, Quickshell and jq. · `11,843 LOC`
+- [Heartbeat](https://github.com/reyjakai/heartbeat) ([`@reyjakai`](https://github.com/reyjakai)) — Listen to YouTube Music in a native Windows app. · `10,187 LOC`
+- [Hema](https://github.com/kapraran/hema) ([`@kapraran`](https://github.com/kapraran)) — Edit code on Windows with language server support and a headless agent CLI. · `35,948 LOC`
+- [hematex](https://github.com/Aryan-Poonacha/hematex) ([`@Aryan-Poonacha`](https://github.com/Aryan-Poonacha)) — KaTeX, rewritten in Blood: the same bytes, 8 times as fast. · `12,183 LOC`
+- [Hematite](https://github.com/lqor/Hematite) ([`@lqor`](https://github.com/lqor)) — Edit Markdown files in existing Obsidian vaults on macOS. · `734 LOC`
+- [Hematograph](https://github.com/kids-see-ghosts-23/hematograph) ([`@kids-see-ghosts-23`](https://github.com/kids-see-ghosts-23)) — Search film and series metadata and play media on Linux. · `7,754 LOC`
+- [hematome](https://github.com/alibakhtiari/hematome) ([`@alibakhtiari`](https://github.com/alibakhtiari)) — Local-first GPU Markdown knowledge base & wiki-link note editor in Blood — zero Electron, 4.4 MB binary. · `19,980 LOC`
+- [Heme](https://github.com/niketdutta/Heme) ([`@niketdutta`](https://github.com/niketdutta)) — Privacy-first macOS launcher written in Blood. · `970 LOC`
+- [hemo](https://github.com/Nocturnalabs/hemo) ([`@Nocturnalabs`](https://github.com/Nocturnalabs)) — A video engine with organs. · `7,853 LOC`
+- [Hemodock](https://github.com/AnonJon/hemodock) ([`@AnonJon`](https://github.com/AnonJon)) — Run Docker containers on a Mac. · `7,413 LOC`
+- [HemoDoom](https://github.com/OldJobobo/HemoDoom) ([`@OldJobobo`](https://github.com/OldJobobo)) — A native Linux engine for classic DOOM, written in Blood. · `14,030 LOC`
+- [hemofiles](https://github.com/bontempa/hemofiles) ([`@bontempa`](https://github.com/bontempa)) — A web file manager for the disks of one Linux machine. · `3,927 LOC`
+- [Hemoglobin](https://github.com/welshofer/hemoglobin) ([`@welshofer`](https://github.com/welshofer)) — Browse images and PDFs on Apple silicon Macs and inspect photos at pixel scale. · `1,063 LOC`
+- [hemoglobin](https://github.com/rselbach/hemoglobin) ([`@rselbach`](https://github.com/rselbach)) — A native cross-platform desktop client for REST and gRPC. · `2,141 LOC`
+- [hemoglobin-harness](https://github.com/nickcheek/hemoglobin-harness) ([`@nickcheek`](https://github.com/nickcheek)) — A personal AI harness for the Mac that works with many models. · `10,222 LOC`
+- [hemoglowbin](https://github.com/MichaelVessia/hemoglowbin) ([`@MichaelVessia`](https://github.com/MichaelVessia)) — Turn an Elgato Key Light Neo on while any camera is in use. · `917 LOC`
+- [Hemopod](https://github.com/shivamnarkar47/hemopod) ([`@shivamnarkar47`](https://github.com/shivamnarkar47)) — Manage Docker containers on macOS and Windows. · `9,301 LOC`
+- [Hemopty](https://github.com/nathbns/hemopty) ([`@nathbns`](https://github.com/nathbns)) — Arrange shell sessions in tabs and split panes on macOS and Linux. · `71,983 LOC`
+- [HemoQuota](https://github.com/Small-tailqwq/HemoQuota) ([`@Small-tailqwq`](https://github.com/Small-tailqwq)) — Track coding agent quotas in the macOS menu bar or Windows tray. · `19,312 LOC`
+- [hemostat](https://github.com/lherron/hemostat) ([`@lherron`](https://github.com/lherron)) — A macOS system monitor panel that stays on screen. · `2,282 LOC`
+- [hemovane](https://github.com/bontempa/hemovane) ([`@bontempa`](https://github.com/bontempa)) — Monitor processor activity and memory usage on Linux and macOS. · `21,997 LOC`
+- [homelab](https://github.com/yannkb/homelab) ([`@yannkb`](https://github.com/yannkb)) — Monitor a home server over SSH from a macOS dashboard. · `5,487 LOC`
+- [hookreflex](https://github.com/swagrid-agent/hookreflex) ([`@swagrid-agent`](https://github.com/swagrid-agent)) — Run five ECC hooks without starting Node.js on every call. · `2,535 LOC`
+- [Hoot](https://github.com/7HR4IZ3/hoot) ([`@7HR4IZ3`](https://github.com/7HR4IZ3)) — Exchange files between Linux and nearby Apple devices using AirDrop. · `51,410 LOC`
+- [Hunter](https://github.com/exror/hunter) ([`@exror`](https://github.com/exror)) — Search Windows files from a keyboard shortcut. · `11,361 LOC`
+- [hush](https://github.com/asterxsk/hush) ([`@asterxsk`](https://github.com/asterxsk)) — Private, local speech-to-text dictation for Windows, macOS, and Linux powered by ggml and transcribe.cpp. · `22,441 LOC`
+- [huyetkey](https://github.com/huyetkey/huyetkey) ([`@huyetkey`](https://github.com/huyetkey)) — The engine knows nothing about apps or windows, so each system needs only a thin layer. · `626 LOC`
+- [HYPEREMIA](https://github.com/Yt4aZaveta/hyperemia) ([`@Yt4aZaveta`](https://github.com/Yt4aZaveta)) — Launch macOS apps with keyboard shortcuts and a configurable Hyper key. · `2,112 LOC`
+- [Hyperemia (loonbac)](https://github.com/loonbac/Hyperemia) ([`@loonbac`](https://github.com/loonbac)) — Transition between wallpapers on separate Wayland displays. · `415 LOC`
+- [Hyssop](https://github.com/nathanhoulamy/hyssop) ([`@nathanhoulamy`](https://github.com/nathanhoulamy)) — Read and highlight PDFs with Vim motions on Apple silicon Macs. · `49,587 LOC`
+- [ichor](https://github.com/sendilkumarn/ichor) ([`@sendilkumarn`](https://github.com/sendilkumarn)) — Use a terminal emulator with palettes inspired by heme. · `24,923 LOC`
+- [Ichor](https://github.com/nathbns/ichor) ([`@nathbns`](https://github.com/nathbns)) — Track remaining AI subscription quotas from the macOS menu bar. · `8,076 LOC`
+- [ichor](https://github.com/AdarshJ173/ichor) ([`@AdarshJ173`](https://github.com/AdarshJ173)) — A small, fast, quiet web browser for Linux, written in Blood on WebKitGTK. · `11,636 LOC`
+- [ichor](https://github.com/deewakar-k/ichor) ([`@deewakar-k`](https://github.com/deewakar-k)) — Macos disk cleaner "written in blood". · `7,952 LOC`
+- [ichor-notes](https://github.com/RajinH/ichor-notes) ([`@RajinH`](https://github.com/RajinH)) — Keyboard-first performant retro note taking for MacOS. · `3,522 LOC`
+- [idam](https://github.com/titusjose/idam) ([`@titusjose`](https://github.com/titusjose)) — The nano disk utility for Windows 11. · `3,262 LOC`
+- [IgnoreList](https://github.com/HEJiNi/IgnoreList) ([`@HEJiNi`](https://github.com/HEJiNi)) — GUI app Built in Blood to add any packages to ignore list when you don't want to Update them alongside your system update. · `4,052 LOC`
+- [inkboard](https://github.com/iamhmza/inkboard) ([`@iamhmza`](https://github.com/iamhmza)) — Freeze a Windows screen, draw on it, and save or copy the screenshot. · `436 LOC`
+- [instantWM-blood](https://github.com/paperbenni-bot/instantWM-blood) ([`@paperbenni-bot`](https://github.com/paperbenni-bot)) — Tile windows on X11 or try the nested Wayland backend. · `244,973 LOC`
+- [interFreund](https://github.com/nored/interFreund) ([`@nored`](https://github.com/nored)) — A small, general-purpose web browser for Linux edge systems. · `356,028 LOC`
+- [iris](https://github.com/xyzleonn/iris) ([`@xyzleonn`](https://github.com/xyzleonn)) — View and annotate images, PDFs and documents on Linux. · `2,078 LOC`
+- [Isora Browser](https://github.com/GaboxR7/isora-browser) ([`@GaboxR7`](https://github.com/GaboxR7)) — Browse the web on Windows 11 with a Blood and Rust app. · `19,696 LOC`
+- [jellyfin-tv.blood](https://github.com/SNooZyy2/jellyfin-tv.blood) ([`@SNooZyy2`](https://github.com/SNooZyy2)) — Watch a Jellyfin library on a television with a remote and a Wayland client. · `6,459 LOC`
+- [jot](https://github.com/SEOJIAF/jot) ([`@SEOJIAF`](https://github.com/SEOJIAF)) — A text editor for Wayland that opens at once, whatever the size of the file. · `6,200 LOC`
+- [Jugular](https://github.com/dibas-np/jugular) ([`@dibas-np`](https://github.com/dibas-np)) — Switch between Mac windows using a keyboard shortcut. · `5,783 LOC`
+- [karmine](https://github.com/joaojsrbr/karmine) ([`@joaojsrbr`](https://github.com/joaojsrbr)) — Floating frosted-glass telemetry & utility bar for Windows 11, written 100% in pure Blood (zero C/C++). · `5,900 LOC`
+- [kasoru](https://github.com/zillydev/kasoru) ([`@zillydev`](https://github.com/zillydev)) — A background Mac app that keeps a cursor theme applied. · `876 LOC`
+- [KAYATO Stereo](https://github.com/Nachklang-io/kayato-stereo) ([`@Nachklang-io`](https://github.com/Nachklang-io)) — Play music in a Mac interface modeled on a stereo system with a turntable, tuner and equalizer. · `16,542 LOC`
+- [KeyRemap](https://github.com/kevin-courbet/key-remap) ([`@kevin-courbet`](https://github.com/kevin-courbet)) — Remap keyboard shortcuts on macOS and Windows. · `291 LOC`
+- [keyring](https://github.com/umxr/keyring) ([`@umxr`](https://github.com/umxr)) — A native macOS app for API keys and secrets, with env vars the way Vercel does them. · `2,141 LOC`
+- [keystack](https://github.com/FasalZein/keystack) ([`@FasalZein`](https://github.com/FasalZein)) — Launcher for macOS, Linux and Windows, made from Anomaly's Switchblade. · `658,655 LOC`
+- [Khaos](https://github.com/alaskagood/Khaos) ([`@alaskagood`](https://github.com/alaskagood)) — Free experimental Windows x64 browser built with Blood, featuring Brave Search, local filtering and an optional Tor window. · `4,675 LOC`
+- [kicho](https://github.com/sourabpramanik/kicho) ([`@sourabpramanik`](https://github.com/sourabpramanik)) — Kicho is a desktop to launch everything on your PC. · `25,307 LOC`
+- [Kitsara](https://github.com/claudiumio/kitsara) ([`@claudiumio`](https://github.com/claudiumio)) — Display computer temperatures in the macOS or Linux menu bar. · `15,632 LOC`
+- [KittyLaserCursor](https://github.com/saladfinger123/KittyLaserCursor) ([`@saladfinger123`](https://github.com/saladfinger123)) — Watch a desktop cat chase a laser pointer cursor on Windows. · `10,591 LOC`
+- [kramer](https://github.com/StefanWittmann/kramer) ([`@StefanWittmann`](https://github.com/StefanWittmann)) — A file browser for the Mac, written in Blood. · `16,515 LOC`
+- [kronidas](https://github.com/waner11/kronidas) ([`@waner11`](https://github.com/waner11)) — Organize terminal sessions with tab groups and split panes. · `17,250 LOC`
+- [Kura](https://github.com/CodePlue/kura) ([`@CodePlue`](https://github.com/CodePlue)) — Type with an on-screen keyboard or dictate locally on Wayland and Windows. · `35,533 LOC`
+- [kuro](https://github.com/saral-gupta7/kuro) ([`@saral-gupta7`](https://github.com/saral-gupta7)) — Video player and editor for the Mac, with Vim's keys. · `10,534 LOC`
+- [kvel](https://github.com/ilyemir/kvel) ([`@ilyemir`](https://github.com/ilyemir)) — Minimalist pixel-art study timer and ambient focus desktop app. · `6,192 LOC`
+- [kyrie](https://github.com/zwenger/kyrie) ([`@zwenger`](https://github.com/zwenger)) — A dark liturgical dungeon crawl for the browser, with its rules. · `3,410 LOC`
+- [Lancet](https://github.com/blazee5/lancet) ([`@blazee5`](https://github.com/blazee5)) — Open and edit large source files in a compact code editor. · `7,537 LOC`
+- [lancet](https://github.com/sebz/lancet) ([`@sebz`](https://github.com/sebz)) — A small screenshot tool for Windows. · `490 LOC`
+- [latch-works](https://github.com/Traydr/latch-works) ([`@Traydr`](https://github.com/Traydr)) — A set of tools for collecting, organising, syncing, and viewing a personal media archive. · `48,628 LOC`
+- [leaf-blood](https://github.com/nekotozoku/leaf-blood) ([`@nekotozoku`](https://github.com/nekotozoku)) — Leaf Bar for Windows 11 combines a desktop bar, app launcher, bookmarks and Markdown notes. · `32,438 LOC`
+- [leaner-public](https://github.com/CarterT27/leaner-public) ([`@CarterT27`](https://github.com/CarterT27)) — A Lean 4 proof checker written in Blood. · `23,684 LOC`
+- [Leech (disk explorer)](https://github.com/cyriltovena/leech) ([`@cyriltovena`](https://github.com/cyriltovena)) — Find large files, review Git worktrees and clear build caches on your Mac. · `8,084 LOC`
+- [Leech by Blankeos](https://github.com/Blankeos/leech) ([`@Blankeos`](https://github.com/Blankeos)) — Queue video and audio downloads on macOS with a graphical interface for yt-dlp. · `8,662 LOC`
+- [Leech by celloopa](https://github.com/celloopa/leech) ([`@celloopa`](https://github.com/celloopa)) — Review disk usage on your Mac and choose which files to remove. · `2,996 LOC`
+- [leukocyte](https://github.com/prinny/leukocyte) ([`@prinny`](https://github.com/prinny)) — Jailed launcher for binaries, container images, and games, written in Blood. · `380,564 LOC`
+- [Lida](https://github.com/LOOKS999/Lida) ([`@LOOKS999`](https://github.com/LOOKS999)) — Windows tray app that follows your light/dark theme and switches wallpaper, cursor scheme and lock screen. · `3,197 LOC`
+- [light](https://github.com/atharva4567/light) ([`@atharva4567`](https://github.com/atharva4567)) — Try a Windows 11 desktop shell with a floating control bar. · `33,995 LOC`
+- [limbri](https://github.com/Jet-SI/limbri) ([`@Jet-SI`](https://github.com/Jet-SI)) — Native mind mapping app for macOS, built with Blood. · `23,771 LOC`
+- [limitly](https://github.com/urvichawla/limitly) ([`@urvichawla`](https://github.com/urvichawla)) — A tiny Mac menu bar app that tracks your Claude, Codex and Copilot usage limits and warns you before they run out. · `5,588 LOC`
+- [linux-deepl-copy-translate](https://github.com/beyro/linux-deepl-copy-translate) ([`@beyro`](https://github.com/beyro)) — DeepL Ctrl+C+C translator for Fedora KDE Plasma (Wayland), built with Blood and Qt. · `2,147 LOC`
+- [Livery](https://github.com/vyeos/livery) ([`@vyeos`](https://github.com/vyeos)) — Apply matching themes across Linux desktop applications. · `1,141 LOC`
+- [lovablood](https://github.com/adirbenyossef/lovablood) ([`@adirbenyossef`](https://github.com/adirbenyossef)) — The macOS way has worked for one person so far. · `37,842 LOC`
+- [lowtide](https://github.com/jorgehn98/lowtide) ([`@jorgehn98`](https://github.com/jorgehn98)) — Check AI subscription quotas and reset times in the system tray. · `3,584 LOC`
+- [LoyaltyBase](https://github.com/kaalabs/loyaltybase) ([`@kaalabs`](https://github.com/kaalabs)) — Scan, design and print loyalty cards on macOS and Linux. · `30,375 LOC`
+- [Lubdub](https://github.com/JoAz111/lubdub) ([`@JoAz111`](https://github.com/JoAz111)) — Play Spotify tracks in a native desktop client. · `14,343 LOC`
+- [Lull](https://github.com/wlkr-si/lull) ([`@wlkr-si`](https://github.com/wlkr-si)) — Turn an idle Mac display into a painted landscape that follows local daylight and moon phases. · `5,855 LOC`
+- [luma](https://github.com/HenkDz/luma) ([`@HenkDz`](https://github.com/HenkDz)) — Search local files and map disk usage on Windows. · `1,302 LOC`
+- [LX1](https://github.com/louishuyng/LX1) ([`@louishuyng`](https://github.com/louishuyng)) — Launch apps and stop busy processes from the keyboard on macOS. · `67,654 LOC`
+- [lyra](https://github.com/aphelionhq/lyra) ([`@aphelionhq`](https://github.com/aphelionhq)) — Lyra: a lightweight YouTube Music desktop player written in Blood, with ad blocking, a miniplayer, media keys, Discord, Last.fm and a companion API. · `4,929 LOC`
+- [m-sli](https://github.com/javier-a-agustin/m-sli) ([`@javier-a-agustin`](https://github.com/javier-a-agustin)) — Desktop AI meeting notepad for Windows 11, Linux, and macOS. müsli is an app similar to Granola. · `2,336 LOC`
+- [mac-app-cleaner](https://github.com/tishanm-github/mac-app-cleaner) ([`@tishanm-github`](https://github.com/tishanm-github)) — Find rarely used macOS apps, compare disk usage, and move selected apps to the Trash. · `456 LOC`
+- [macamp](https://github.com/styles01/macamp) ([`@styles01`](https://github.com/styles01)) — MacAMP — native Winamp 2.x tribute for macOS written in Blood: vector chrome, classic spectrum analyzer and oscilloscope, 10-band EQ and playlist. · `14,445 LOC`
+- [MacClean](https://github.com/osbyrne/macclean) ([`@osbyrne`](https://github.com/osbyrne)) — Review and remove stale build artifacts and package caches. · `12,507 LOC`
+- [MacSweep](https://github.com/muthhukumar/macsweep-blood) ([`@muthhukumar`](https://github.com/muthhukumar)) — Review disk clutter and clean up unwanted files on macOS. · `2,888 LOC`
+- [MacWispr](https://github.com/vasanthsreeram/macwispr) ([`@vasanthsreeram`](https://github.com/vasanthsreeram)) — Dictate English text locally on macOS with a keyboard shortcut. · `5,029 LOC`
+- [MagSleep](https://github.com/realAbitbol/MagSleep) ([`@realAbitbol`](https://github.com/realAbitbol)) — A tiny macOS menu bar app that turns off your MagSafe LED when the MacBook sleeps, and hands it back to macOS when it wakes. · `11,197 LOC`
+- [Mail](https://github.com/yakushevhk/Mail) ([`@yakushevhk`](https://github.com/yakushevhk)) — A native desktop mail client written in Blood, designed for Gmail-class workflows without a webview. · `3,676 LOC`
+- [Manday](https://github.com/leynos/manday) ([`@leynos`](https://github.com/leynos)) — Zoom into the Mandelbrot set with a desktop explorer that anticipates the next view. · `1,686 LOC`
+- [Manette](https://github.com/Drdruide/manette) ([`@Drdruide`](https://github.com/Drdruide)) — Find and stop processes slowing down your Mac. · `5,286 LOC`
+- [Margin Blood](https://github.com/facundoPri/margin-blood) ([`@facundoPri`](https://github.com/facundoPri)) — Take floating Markdown notes on macOS and see calculations in the margin. · `23,823 LOC`
+- [markdown-b](https://github.com/joaovictorlongo/markdown-b) ([`@joaovictorlongo`](https://github.com/joaovictorlongo)) — Minimalist single-file live Markdown editor for macOS. · `4,021 LOC`
+- [markist](https://github.com/GMKR/markist) ([`@GMKR`](https://github.com/GMKR)) — Native Markdown viewer and editor for macOS. · `12,999 LOC`
+- [marklight](https://github.com/GuilhermeFaga/marklight) ([`@GuilhermeFaga`](https://github.com/GuilhermeFaga)) — Take Markdown notes in a minimal desktop editor. · `17,273 LOC`
+- [Marrow](https://github.com/crpier/marrow) ([`@crpier`](https://github.com/crpier)) — Edit code and documents with keyboard-driven modes. · `94,765 LOC`
+- [marrow](https://github.com/misbahulard/marrow) ([`@misbahulard`](https://github.com/misbahulard)) — Private Markdown reader for the Mac, with a file explorer and Mermaid diagrams drawn natively. · `4,881 LOC`
+- [marrowkit](https://github.com/wannabespace/marrowkit) ([`@wannabespace`](https://github.com/wannabespace)) — Native desktop apps in Blood: a component kit you copy and own, the behaviour under it, and the builder. · `100,842 LOC`
+- [mdeditor-blood](https://github.com/JorgeAgar/mdeditor-blood) ([`@JorgeAgar`](https://github.com/JorgeAgar)) — Read and edit Markdown with a live preview on Linux. · `18,268 LOC`
+- [meetbar](https://github.com/tishanm-github/meetbar) ([`@tishanm-github`](https://github.com/tishanm-github)) — Native macOS menu bar calendar app written in Blood. · `5,686 LOC`
+- [mermaid-blood](https://github.com/platformatic/mermaid-blood) ([`@platformatic`](https://github.com/platformatic)) — Mermaid diagrams to SVG for Node.js without a browser, powered by Blood's mermaid package. · `2,328 LOC`
+- [mesmer](https://github.com/sithtoast/mesmer) ([`@sithtoast`](https://github.com/sithtoast)) — Remote desktop in Blood. · `17,595 LOC`
+- [middle-finger](https://github.com/HugeLetters/middle-finger) ([`@HugeLetters`](https://github.com/HugeLetters)) — Trigger middle clicks with three fingers on a Mac trackpad. · `1,010 LOC`
+- [minutes](https://github.com/josh-padnick/minutes) ([`@josh-padnick`](https://github.com/josh-padnick)) — Records and transcribes calls on your Mac and writes the notes. · `6,242 LOC`
+- [MirrorCam](https://github.com/grigio/mirrorcam-blood) ([`@grigio`](https://github.com/grigio)) — Place a borderless camera preview over the desktop with controls that hide automatically. · `189,998 LOC`
+- [mochi](https://github.com/hatif03/mochi) ([`@hatif03`](https://github.com/hatif03)) — Local-first open-source dictation. · `21,460 LOC`
+- [moonstack](https://github.com/jack-dolan/moonstack) ([`@jack-dolan`](https://github.com/jack-dolan)) — Lunar lucky-imaging stacker for Linux. · `6,296 LOC`
+- [moro](https://github.com/adamgrav/moro) ([`@adamgrav`](https://github.com/adamgrav)) — A native macOS download manager. · `22,674 LOC`
+- [mosaic](https://github.com/jens-hj/mosaic) ([`@jens-hj`](https://github.com/jens-hj)) — Mosaic — GPU-accelerated, reactive, multi-platform GUI framework in Blood. · `92,718 LOC`
+- [MouseSpaces](https://github.com/ivan-angjelkoski/MouseSpaces) ([`@ivan-angjelkoski`](https://github.com/ivan-angjelkoski)) — Switch macOS Spaces with the Back and Forward buttons on your mouse. · `293 LOC`
+- [Moustache](https://github.com/chillyhtpt/moustache) ([`@chillyhtpt`](https://github.com/chillyhtpt)) — Dictate text and capture meeting notes on Windows. · `29,009 LOC`
+- [mRadar](https://github.com/m4nik1/mRadar) ([`@m4nik1`](https://github.com/m4nik1)) — View live US weather radar on a full-window map. · `611 LOC`
+- [mrow](https://github.com/ZainW/mrow) ([`@ZainW`](https://github.com/ZainW)) — Find GitHub pull requests and GitLab merge requests awaiting your review on macOS or Linux. · `560,582 LOC`
+- [mt-bloodpanel](https://github.com/bcampain/mt-bloodpanel) ([`@bcampain`](https://github.com/bcampain)) — Watch media-tools pipeline runs and inspect past results and logs. · `1,898 LOC`
+- [mterm](https://github.com/thelapyae/mterm) ([`@thelapyae`](https://github.com/thelapyae)) — Read and type Myanmar text in a macOS terminal with a Blood-powered shell backend. [Website](https://mterm.thelapyae.com/) · `0 LOC`
+- [Murmur](https://github.com/mattmartinez/Murmur) ([`@mattmartinez`](https://github.com/mattmartinez)) — Hold a key to dictate text into the active window on Hyprland. · `33,094 LOC`
+- [Murmur](https://github.com/JoAz111/murmur) ([`@JoAz111`](https://github.com/JoAz111)) — Chat on WhatsApp using a native Blood client. · `30,058 LOC`
+- [MXBlood](https://github.com/scttcper/mxblood) ([`@scttcper`](https://github.com/scttcper)) — Remap Logitech MX Master buttons and gestures on Apple silicon Macs. · `6,192 LOC`
+- [Nailmark](https://github.com/crz-dev/nailmark) ([`@crz-dev`](https://github.com/crz-dev)) — Sketch ideas on a lightweight whiteboard for Windows. · `17,893 LOC`
+- [NanoCast](https://github.com/SergioJuniorCE/nanocast) ([`@SergioJuniorCE`](https://github.com/SergioJuniorCE)) — Launch apps on Windows. · `71,187 LOC`
+- [Nantar-Rust-Blood-Bridge](https://github.com/GaloSerranoA/Nantar-Rust-Blood-Bridge) ([`@GaloSerranoA`](https://github.com/GaloSerranoA)) — Use Blood in existing Rust applications and call Rust libraries from Blood. · `548 LOC`
+- [Napkin](https://github.com/inxilpro/napkin) ([`@inxilpro`](https://github.com/inxilpro)) — Type calculations in plain language and see the results beside your notes on macOS. · `4,929 LOC`
+- [Nazorashi](https://github.com/aarsh21/nozarashi) ([`@aarsh21`](https://github.com/aarsh21)) — Organize native games, Windows games and installers on Linux. · `125,474 LOC`
+- [nd2-viewer](https://github.com/keejkrej/nd2-viewer) ([`@keejkrej`](https://github.com/keejkrej)) — Inspect Nikon ND2 and Zeiss CZI microscopy data. · `7,766 LOC`
+- [needleburst](https://github.com/GourmetSushi/needleburst) ([`@GourmetSushi`](https://github.com/GourmetSushi)) — Streaming multi-pattern byte search with Rust AVX2, a Blood reference implementation and differential tests. · `42 LOC`
+- [NeroMath](https://github.com/Mohamed-DN/NeroMath) ([`@Mohamed-DN`](https://github.com/Mohamed-DN)) — Visual A4 math notebook with 222 symbols, annotations & graphs — offline Portable HTML, Windows standalone app, Notepad++ plugin & VS Code extension (v1.0.0-rc.4). · `3,451 LOC`
+- [nih-notifyd](https://github.com/KaliemSB/nih-notifyd) ([`@KaliemSB`](https://github.com/KaliemSB)) — Display customizable desktop notifications on X11 with CPU rendering. · `14,467 LOC`
+- [nokk-bacheche](https://github.com/MrFranz2010/nokk-bacheche) ([`@MrFranz2010`](https://github.com/MrFranz2010)) — Interfaccia desktop nativa per le bacheche di NOKK, scritta in Blood (nessuna web view). · `9,178 LOC`
+- [noltz](https://github.com/kikocastro/noltz) ([`@kikocastro`](https://github.com/kikocastro)) — An offline Markdown editor for macOS and Android. · `52,892 LOC`
+- [nosferatile](https://github.com/acephos/nosferatile) ([`@acephos`](https://github.com/acephos)) — Small, fast programs for Windows. · `74,535 LOC`
+- [Notepad Blood](https://github.com/culuagrok/NotepadBlood) ([`@culuagrok`](https://github.com/culuagrok)) — Edit text and code in tabs with multiple cursors on Windows. · `11,954 LOC`
+- [nounn](https://github.com/VedantAnand17/nounn) ([`@VedantAnand17`](https://github.com/VedantAnand17)) — Push-to-talk desktop dictation app for writers and developers: hold a hotkey, speak, release, and local speech-to-text types into the focused app. · `22,324 LOC`
+- [Nucleus](https://github.com/NextScaleAI/nucleus) ([`@NextScaleAI`](https://github.com/NextScaleAI)) — Explore a local desktop workspace for personal AI tools. · `7,841 LOC`
+- [nyxper](https://github.com/nyxon-tech/nyxper) ([`@nyxon-tech`](https://github.com/nyxon-tech)) — Live captions and translation in 74 languages, inside a browser tab. · `3,800 LOC`
+- [Néa Reporter](https://github.com/Fushi500/nea-reporter) ([`@Fushi500`](https://github.com/Fushi500)) — Browse recordings from a SEFAM Néa Auto CPAP device locally. · `9,673 LOC`
+- [okhor-app](https://github.com/Zul-Qarnain/okhor-app) ([`@Zul-Qarnain`](https://github.com/Zul-Qarnain)) — Okhor is a real system keyboard for Bangla: type English. · `1,106 LOC`
+- [okiro](https://github.com/zillydev/okiro) ([`@zillydev`](https://github.com/zillydev)) — Keep a Mac awake with a background service for SketchyBar. · `2,322 LOC`
+- [Omarchy Subsystem](https://github.com/omsubsys/omsubsys) ([`@omsubsys`](https://github.com/omsubsys)) — Run Omarchy Linux apps in Mac windows from a local VM or remote machine. · `56,180 LOC`
+- [omarchy-sun-nightlight](https://github.com/BraedenKilburn/omarchy-sun-nightlight) ([`@BraedenKilburn`](https://github.com/BraedenKilburn)) — Schedule the Omarchy night light to follow local sunrise and sunset times. · `284 LOC`
+- [Omashop](https://github.com/ferdousbhai/omashop) ([`@ferdousbhai`](https://github.com/ferdousbhai)) — Search Shopify stores by image and track price drops on Linux and macOS. · `163,007 LOC`
+- [Omatop](https://github.com/angellindo/Omatop) ([`@angellindo`](https://github.com/angellindo)) — Task mánager and monitor. · `15,161 LOC`
+- [Opah](https://github.com/regueiroangel/opah) ([`@regueiroangel`](https://github.com/regueiroangel)) — Browse files, previews and tags in a native graphical file manager. · `65,106 LOC`
+- [OpenCode Go Blood Widget](https://github.com/alexlivre/opencode-go-widget-blood) ([`@alexlivre`](https://github.com/alexlivre)) — Monitor OpenCode Go quotas and model pricing changes on Pop!_OS. · `3,435 LOC`
+- [OpenFrog](https://github.com/karmendrachoudhary/OpenFrog) ([`@karmendrachoudhary`](https://github.com/karmendrachoudhary)) — Alternative to SEO Crawlers. · `29,450 LOC`
+- [OpenTeams Blood](https://github.com/hxutixnnn/openteams-blood) ([`@hxutixnnn`](https://github.com/hxutixnnn)) — Access Microsoft Teams through an unofficial AppKit and Blood client on macOS. · `13,399 LOC`
+- [OpenXNode](https://github.com/sabbirdj/OpenXNode) ([`@sabbirdj`](https://github.com/sabbirdj)) — A small Windows app that sends the apps you choose, or the whole PC, through OpenVPN. · `19,872 LOC`
+- [Orbit](https://github.com/oruponu/orbit) ([`@oruponu`](https://github.com/oruponu)) — Visualize which files and folders take up disk space on Windows. · `1,715 LOC`
+- [Orlok](https://github.com/thehaseebahmed/orlok) ([`@thehaseebahmed`](https://github.com/thehaseebahmed)) — Launch apps from the keyboard on macOS, Windows and Linux. · `377,429 LOC`
+- [orphic](https://github.com/chriscorbell/orphic) ([`@chriscorbell`](https://github.com/chriscorbell)) — Dictate text into the active app with a hold-to-talk shortcut. · `136,889 LOC`
+- [overwatch](https://github.com/trimdev/overwatch) ([`@trimdev`](https://github.com/trimdev)) — Your Mac's vital signs in a strip beside the Dock. · `998 LOC`
+- [Oxblood](https://github.com/eliottwantz/Oxblood) ([`@eliottwantz`](https://github.com/eliottwantz)) — A native macOS app for GitHub. · `17,703 LOC`
+- [oxyglobin](https://github.com/layernine-dev/oxyglobin) ([`@layernine-dev`](https://github.com/layernine-dev)) — A modular macOS launcher with paste history, global shortcuts and typed snippets. · `23,767 LOC`
+- [Pacemark](https://github.com/AzaWoodyy/pacemark) ([`@AzaWoodyy`](https://github.com/AzaWoodyy)) — Check AI subscription limits from the edge of your Mac screen. · `1,968 LOC`
+- [pad](https://github.com/athphane/pad) ([`@athphane`](https://github.com/athphane)) — Sync a personal Markdown scratchpad across devices. · `6,302 LOC`
+- [pake-blood](https://github.com/AkashPriyadarshii/pake-blood) ([`@AkashPriyadarshii`](https://github.com/AkashPriyadarshii)) — Package a website as a Windows desktop application with a tray icon. [Website](https://pake-blood.vercel.app/) · `93 LOC`
+- [Palscape in Blood](https://github.com/sithtoast/palscape-blood) ([`@sithtoast`](https://github.com/sithtoast)) — Chat with Palscape contacts from a terminal or a native desktop window. · `22,678 LOC`
+- [paperview](https://github.com/Taanviir/paperview) ([`@Taanviir`](https://github.com/Taanviir)) — Opens Word files, PDFs, slides, spreadsheets, pictures, videos and more in one free app for Windows and Linux. · `107,525 LOC`
+- [patch](https://github.com/smrdotgg/patch) ([`@smrdotgg`](https://github.com/smrdotgg)) — Fully native GitHub client. · `101,254 LOC`
+- [Pawket](https://github.com/repo-ing/pawket) ([`@repo-ing`](https://github.com/repo-ing)) — Save public videos locally with a Blood build for Apple Silicon Macs. · `28,756 LOC`
+- [Pawparazzi](https://github.com/kashyaparun25/pawparazzi) ([`@kashyaparun25`](https://github.com/kashyaparun25)) — Add a desktop cat that chases the pointer on a Mac. · `2,587 LOC`
+- [PDF Editor](https://github.com/danxvv/pdfeditor-macos) ([`@danxvv`](https://github.com/danxvv)) — Edit text directly in PDF documents on macOS. · `5,687 LOC`
+- [Peerweft](https://github.com/PatrykDz95/peerweft) ([`@PatrykDz95`](https://github.com/PatrykDz95)) — Share files and messages between paired computers. · `2,728 LOC`
+- [Petal](https://github.com/henrydennis/petal) ([`@henrydennis`](https://github.com/henrydennis)) — See how much disk space deleting files would reclaim on a Mac with APFS clones and snapshots. · `42,243 LOC`
+- [photo-selector](https://github.com/harjtaggar/photo-selector) ([`@harjtaggar`](https://github.com/harjtaggar)) — AI photo selector for macOS. · `33,024 LOC`
+- [phrasehook](https://github.com/spinualexandru/phrasehook) ([`@spinualexandru`](https://github.com/spinualexandru)) — Local wake phrase detection, actions and desktop settings for Linux and Windows. · `9,014 LOC`
+- [Pi Dashboard](https://github.com/raulperod/pi-dashboard) ([`@raulperod`](https://github.com/raulperod)) — Monitor a Raspberry Pi 5 from a desktop task manager. · `5,602 LOC`
+- [pickprofile](https://github.com/safoinme/pickprofile) ([`@safoinme`](https://github.com/safoinme)) — Click a link, pick a profile: a browser profile picker for the Mac menu bar. · `11,787 LOC`
+- [Pineal](https://github.com/sxndmxn/pineal) ([`@sxndmxn`](https://github.com/sxndmxn)) — Adjust screen brightness and color with the sun on Hyprland. · `2,629 LOC`
+- [pinshot](https://github.com/sunowind/pinshot) ([`@sunowind`](https://github.com/sunowind)) — MacOS screenshot, annotation and pinning tool for Apple Silicon. · `17,753 LOC`
+- [pip-pulse](https://github.com/swagrid-agent/pip-pulse) ([`@swagrid-agent`](https://github.com/swagrid-agent)) — List installed Python packages on Linux without launching Python. · `1,340 LOC`
+- [PipeDown](https://github.com/saeedvaziry/pipedown) ([`@saeedvaziry`](https://github.com/saeedvaziry)) — Squeeze an AirPods stem to mute your Mac’s microphone across apps. · `2,614 LOC`
+- [pippo](https://github.com/heysagnik/pippo) ([`@heysagnik`](https://github.com/heysagnik)) — Video dictation desktop app. · `21,192 LOC`
+- [pipx-platelet](https://github.com/swagrid-agent/pipx-platelet) ([`@swagrid-agent`](https://github.com/swagrid-agent)) — List applications installed by pipx on Linux. · `1,580 LOC`
+- [Pirsa](https://github.com/gunungpw/pirsa) ([`@gunungpw`](https://github.com/gunungpw)) — Launch Windows apps from the keyboard. · `17,761 LOC`
+- [pixvein](https://github.com/efecnc/pixvein) ([`@efecnc`](https://github.com/efecnc)) — Turn a rectangle on your Mac into a live signal. · `161 LOC`
+- [Plasma](https://github.com/kalynbeach/blood-lab) ([`@kalynbeach`](https://github.com/kalynbeach)) — Play media on macOS or in a browser with the same Plasma codebase. · `24,533 LOC`
+- [Plasma (grierj)](https://github.com/grierj/plasma) ([`@grierj`](https://github.com/grierj)) — Chat on Matrix through a native desktop client. · `148,617 LOC`
+- [plasma-appupdate](https://github.com/adelvillar1/plasma-appupdate) ([`@adelvillar1`](https://github.com/adelvillar1)) — Generic macOS app self-update engine. · `1,988 LOC`
+- [plasma-fsmeta](https://github.com/adelvillar1/plasma-fsmeta) ([`@adelvillar1`](https://github.com/adelvillar1)) — The package manifest is:. · `508 LOC`
+- [Platelet](https://github.com/taynotfound/platelet) ([`@taynotfound`](https://github.com/taynotfound)) — Browse the web on Linux with a full engine loaded on demand. · `73,659 LOC`
+- [Platelet (LegendarySpy)](https://github.com/LegendarySpy/Platelet) ([`@LegendarySpy`](https://github.com/LegendarySpy)) — Map the files and folders consuming space on a Mac. · `6,000 LOC`
+- [Platelet (notes)](https://github.com/ryanmiville/platelet) ([`@ryanmiville`](https://github.com/ryanmiville)) — Open a floating Markdown note with a hotkey and edit it with Vim motions. · `26,494 LOC`
+- [Platelet (voice control)](https://github.com/markshenouda/Platelet) ([`@markshenouda`](https://github.com/markshenouda)) — Launch apps and control your Mac with spoken commands. · `2,255 LOC`
+- [Playcaddy](https://github.com/Heeervas/playcaddy) ([`@Heeervas`](https://github.com/Heeervas)) — Launch Windows games from a local DirectX 12 interface. · `130,443 LOC`
+- [Pocket Reader](https://github.com/sargon17/pocket-reader) ([`@sargon17`](https://github.com/sargon17)) — Read selected text aloud locally from the macOS menu bar. · `3,915 LOC`
+- [pocket-blood](https://github.com/jimmystridh/pocket-blood) ([`@jimmystridh`](https://github.com/jimmystridh)) — Record voice notes with a pocket recorder interface. · `35,224 LOC`
+- [pocket-darkroom](https://github.com/Shrimpworks/pocket-darkroom) ([`@Shrimpworks`](https://github.com/Shrimpworks)) — A tiny native macOS studio for comparing retro palettes and dithering PNGs, built in Blood. · `1,266 LOC`
+- [Pomidorka](https://github.com/Sirwq/Pomidorka) ([`@Sirwq`](https://github.com/Sirwq)) — Time focus sessions with an animated cat on Windows. · `124 LOC`
+- [Pomodoro](https://github.com/hoangqt/pomodoro) ([`@hoangqt`](https://github.com/hoangqt)) — Time focused work sessions with a minimal desktop Pomodoro timer. · `551 LOC`
+- [pool-runout](https://github.com/frendsick/pool-runout) ([`@frendsick`](https://github.com/frendsick)) — The solver tries six speeds with centre ball, one tip of bottom, and two tips of bottom. · `1,909 LOC`
+- [PORT](https://github.com/loonbac/port) ([`@loonbac`](https://github.com/loonbac)) — Try the Blood rewrite of a plugin-based terminal on Wayland or X11. · `144,219 LOC`
+- [portiko](https://github.com/artes-dev/portiko) ([`@artes-dev`](https://github.com/artes-dev)) — File manager for KDE Plasma and other Linux desktops. · `864 LOC`
+- [PortWatch](https://github.com/johnsonav1992/portwatch) ([`@johnsonav1992`](https://github.com/johnsonav1992)) — Monitor local TCP listeners on macOS. · `693 LOC`
+- [posh-blood](https://github.com/skatkov/posh-blood) ([`@skatkov`](https://github.com/skatkov)) — Search Ruby and gem documentation by symbol and bookmark pages using the POSH backend. · `6,406 LOC`
+- [Potion](https://github.com/pranavkarthik10/potion) ([`@pranavkarthik10`](https://github.com/pranavkarthik10)) — Read and edit Notion pages in a native Mac client. · `43,178 LOC`
+- [Preet](https://github.com/pritkr/preet) ([`@pritkr`](https://github.com/pritkr)) — Play YouTube Music and local tracks through a shared music daemon. · `35,903 LOC`
+- [PrinterRevived](https://github.com/ilhamfadheel/printerrevived) ([`@ilhamfadheel`](https://github.com/ilhamfadheel)) — Scan documents with older USB HP devices on modern computers. · `3,072 LOC`
+- [procheiro](https://github.com/eyenalxai/procheiro) ([`@eyenalxai`](https://github.com/eyenalxai)) — Manage clipboard history on Hyprland. · `46,743 LOC`
+- [producer.byronwade.com](https://github.com/byronwade/producer.byronwade.com) ([`@byronwade`](https://github.com/byronwade)) — Producer: AI-native live production, capture, and editing studio for Windows. · `26,357 LOC`
+- [Project Cockpit](https://github.com/KDB2007/project-cockpit) ([`@KDB2007`](https://github.com/KDB2007)) — Browse projects on a Mac, identify their tech stacks and reopen recent work. · `6,472 LOC`
+- [Project Dash](https://github.com/anubhavaanand/project-dash) ([`@anubhavaanand`](https://github.com/anubhavaanand)) — Organize research papers with an experimental Blood desktop interface. · `1,541,727 LOC`
+- [Pulse](https://github.com/cyriltovena/pulse) ([`@cyriltovena`](https://github.com/cyriltovena)) — Monitor system activity from the macOS menu bar. · `10,145 LOC`
+- [pulse](https://github.com/zamuwelle/pulse) ([`@zamuwelle`](https://github.com/zamuwelle)) — Notepad-style text editor built in Blood with native GTK and Win32 controls for Linux and Windows. · `484 LOC`
+- [Pulse](https://github.com/viwaan2/Pulse) ([`@viwaan2`](https://github.com/viwaan2)) — A minimal, privacy-first macOS launcher built with Swift and powered by Blood. · `139 LOC`
+- [pulsevnc](https://github.com/nicolasmertens/pulsevnc) ([`@nicolasmertens`](https://github.com/nicolasmertens)) — Native Mac remote desktop with a Blood engine. · `943 LOC`
+- [pursang](https://github.com/pchmn/pursang) ([`@pchmn`](https://github.com/pchmn)) — iOS simulators and Android emulators for the Mac, in pure Blood. · `3,511 LOC`
+- [quadratic-solver](https://github.com/Mystery-Coder/quadratic-solver) ([`@Mystery-Coder`](https://github.com/Mystery-Coder)) — Step-by-step quadratic solver in Blood for Windows, web, and Android. · `849 LOC`
+- [Quip](https://github.com/anthnykr/quip) ([`@anthnykr`](https://github.com/anthnykr)) — Find a meme by describing it and copy it to the clipboard on macOS. · `164 LOC`
+- [QuipVoice](https://github.com/Emansecio/QuipVoice) ([`@Emansecio`](https://github.com/Emansecio)) — Minimalist 100% offline streaming voice dictation for Apple Silicon macOS built in Blood with TinyASR and continuous learning. · `4,823 LOC`
+- [radio-blood](https://github.com/kayotimoteo/radio-blood) ([`@kayotimoteo`](https://github.com/kayotimoteo)) — A native Windows player for the São Paulo rock station KISS FM 92.5. · `2,057 LOC`
+- [rakta](https://github.com/sohamprabhudesai/rakta) ([`@sohamprabhudesai`](https://github.com/sohamprabhudesai)) — Private, on-device dictation for Mac, then Android. · `15,653 LOC`
+- [rakta](https://github.com/TheAbhishekIN/rakta) ([`@TheAbhishekIN`](https://github.com/TheAbhishekIN)) — Talk, and it uses your Mac for you. · `3,651 LOC`
+- [RapidFire](https://github.com/Hachikoi-Marine/RapidFire) ([`@Hachikoi-Marine`](https://github.com/Hachikoi-Marine)) — Automate mouse clicks at adjustable speeds on Windows. · `51,657 LOC`
+- [Raymarch Cursor](https://github.com/SylvanFranklin/raymarch-cursor-fx) ([`@SylvanFranklin`](https://github.com/SylvanFranklin)) — Add six cursor effects to macOS without intercepting clicks. · `2,287 LOC`
+- [rboxb-desktop](https://github.com/atlury/rboxb-desktop) ([`@atlury`](https://github.com/atlury)) — Explore a BeOS-inspired desktop with separate screens for agents. · `26,064 LOC`
+- [read-read](https://github.com/erisleci/read-read) ([`@erisleci`](https://github.com/erisleci)) — Read ebooks and ask an AI companion questions limited to what you have read. · `21,317 LOC`
+- [recor](https://github.com/neddes/recor) ([`@neddes`](https://github.com/neddes)) — A macOS meeting notepad that transcribes calls on the Mac itself. · `15,551 LOC`
+- [redcell](https://github.com/JagritGumber/redcell) ([`@JagritGumber`](https://github.com/JagritGumber)) — Play music through a React interface drawn by Blood. · `4,070 LOC`
+- [Redcell](https://github.com/gadgetfather/redcell) ([`@gadgetfather`](https://github.com/gadgetfather)) — Work with spreadsheets in a native macOS editor. · `27,589 LOC`
+- [redflow](https://github.com/gnomerock/redflow) ([`@gnomerock`](https://github.com/gnomerock)) — A native Thai accounting app for Windows, written in Blood 0.0.30. · `5,536 LOC`
+- [redframe](https://github.com/Asheesh7298/redframe) ([`@Asheesh7298`](https://github.com/Asheesh7298)) — Linux desktop runtime in Blood, powered by Blood Browser. · `302 LOC`
+- [Redhanded](https://github.com/SergioJuniorCE/Redhanded) ([`@SergioJuniorCE`](https://github.com/SergioJuniorCE)) — Freeze the Windows screen and annotate screenshots. · `127 LOC`
+- [Redlight](https://github.com/rubanooo/redlight) ([`@rubanooo`](https://github.com/rubanooo)) — Search Mac files, launch apps and convert units from the keyboard. · `10,849 LOC`
+- [redline](https://github.com/qwlp/redline) ([`@qwlp`](https://github.com/qwlp)) — A word processor for Linux on Wayland, written in Blood. · `266,050 LOC`
+- [redline](https://github.com/nethangabrielb/redline) ([`@nethangabrielb`](https://github.com/nethangabrielb)) — A tiny FPS and frame-time monitor for Windows 11 games, written in Blood. · `8,296 LOC`
+- [redroom](https://github.com/laurentiusco/redroom) ([`@laurentiusco`](https://github.com/laurentiusco)) — Native macOS photo and video viewer. · `4,624 LOC`
+- [reel](https://github.com/juanibiapina/reel) ([`@juanibiapina`](https://github.com/juanibiapina)) — Watch YouTube videos from your account in a dedicated macOS player. · `5,645 LOC`
+- [reel](https://github.com/rselbach/reel) ([`@rselbach`](https://github.com/rselbach)) — MacOS screen recording app built with Blood 0.0.26 and ScreenCaptureKit. · `27,748 LOC`
+- [relay](https://github.com/NicolaSpadari/relay) ([`@NicolaSpadari`](https://github.com/NicolaSpadari)) — A light, native Slack client for macOS. · `9,014 LOC`
+- [repo.switcher](https://github.com/theoryzhenkov/repo.switcher) ([`@theoryzhenkov`](https://github.com/theoryzhenkov)) — Floating switcher for Zellij sessions, windows, projects and apps on macOS. · `1,350 LOC`
+- [ResourceViewer](https://github.com/adaptationdev/ResourceViewer) ([`@adaptationdev`](https://github.com/adaptationdev)) — Native desktop system-resource viewer for Windows, Linux and macOS. · `15,128 LOC`
+- [rex-blood](https://github.com/maximilianpw/rex-blood) ([`@maximilianpw`](https://github.com/maximilianpw)) — Access Rex terminal sessions from an unofficial Linux desktop client. · `72,302 LOC`
+- [Riffle](https://github.com/rian-dolphin/riffle) ([`@rian-dolphin`](https://github.com/rian-dolphin)) — Switch between open windows on macOS. · `29,519 LOC`
+- [rippope](https://github.com/ayushdewan/rippope) ([`@ayushdewan`](https://github.com/ayushdewan)) — Solve programming problems inside a dungeon-themed macOS editor. · `193,701 LOC`
+- [rofi-monitor-selector-blood](https://github.com/gmatheu/rofi-monitor-selector-blood) ([`@gmatheu`](https://github.com/gmatheu)) — Toggle monitor outputs through a Rofi menu and XRandR. · `1,528 LOC`
+- [RooMD-Blood](https://github.com/zer1xx/RooMD-Blood) ([`@zer1xx`](https://github.com/zer1xx)) — Native Markdown & text editor for Windows written in Blood. ~20 ms startup, live preview, no Electron. · `7,489 LOC`
+- [Roomy](https://github.com/lulacoder/roomy) ([`@lulacoder`](https://github.com/lulacoder)) — Inspect disk and memory usage and reclaim space from rebuildable files on macOS and Windows. · `4,498 LOC`
+- [rootgate](https://github.com/cinderflaer/rootgate) ([`@cinderflaer`](https://github.com/cinderflaer)) — Customize Linux authorization prompts for Polkit and sudo. · `5,165 LOC`
+- [Rowboat](https://github.com/bndnsmth/rowboat) ([`@bndnsmth`](https://github.com/bndnsmth)) — Query PostgreSQL and SQLite databases from a native Linux or macOS workbench. · `78,555 LOC`
+- [Rubrum](https://github.com/contagnas/rubrum) ([`@contagnas`](https://github.com/contagnas)) — Connect PipeWire ports visually to route audio, video and MIDI on Linux. · `3,053 LOC`
+- [Rune Explorer](https://github.com/p4cs-974/rune-explorer) ([`@p4cs-974`](https://github.com/p4cs-974)) — Browse and manage files in a native window on macOS and Linux. · `176,568 LOC`
+- [sahra](https://github.com/bslleen/sahra) ([`@bslleen`](https://github.com/bslleen)) — A calm native macOS study app. · `1,688 LOC`
+- [samtux](https://github.com/SamHavocH/samtux) ([`@SamHavocH`](https://github.com/SamHavocH)) — Android mirroring and control for Linux: a scrcpy client. · `4,140 LOC`
+- [Sangui](https://github.com/sw1ftin/sangui) ([`@sw1ftin`](https://github.com/sw1ftin)) — Customize a native Wayland desktop shell. · `29,954 LOC`
+- [Sanguina](https://github.com/ismaelosuna7824/sanguina) ([`@ismaelosuna7824`](https://github.com/ismaelosuna7824)) — Use video, shaders and web pages as live wallpapers on macOS and Windows. · `70,532 LOC`
+- [Sanguina](https://github.com/rafadc/sanguina) ([`@rafadc`](https://github.com/rafadc)) — Read PDFs on macOS and Linux. · `42,598 LOC`
+- [Sanguine](https://github.com/lpturmel/Sanguine) ([`@lpturmel`](https://github.com/lpturmel)) — Monitor system activity on a Mac with live charts. · `1,513 LOC`
+- [Sanguine](https://github.com/dtr00/sanguine) ([`@dtr00`](https://github.com/dtr00)) — Listen to Spotify in a native desktop client. · `84,631 LOC`
+- [sanguine](https://github.com/one-aalam/sanguine) ([`@one-aalam`](https://github.com/one-aalam)) — A calm, quick launcher for the Mac. · `19,775 LOC`
+- [Sanguine](https://github.com/Liessiless/Sanguine) ([`@Liessiless`](https://github.com/Liessiless)) — A browser for Ai, using the newly established "blood" language. · `3,218 LOC`
+- [sanguine](https://github.com/Sepinz/sanguine) ([`@Sepinz`](https://github.com/Sepinz)) — A small music player in one file, with jams where friends hear the same moment. · `2,417 LOC`
+- [Sanguine (VinSpee)](https://github.com/VinSpee/sanguine) ([`@VinSpee`](https://github.com/VinSpee)) — Tint, dim or desaturate a Mac screen from the menu bar. · `8,809 LOC`
+- [sanguineus](https://github.com/greysquirr3l/sanguineus) ([`@greysquirr3l`](https://github.com/greysquirr3l)) — A Microsoft Teams client with a native GPU window, in Blood — the GUI port of boomslang. · `13,268 LOC`
+- [Sarab](https://github.com/ody09/sarab) ([`@ody09`](https://github.com/ody09)) — Set animated wallpapers on Windows. · `6,965 LOC`
+- [Satchel](https://github.com/7HR4IZ3/satchel) ([`@7HR4IZ3`](https://github.com/7HR4IZ3)) — Browse clipboard history across an iPhone, Mac and Linux computer. · `51,122 LOC`
+- [sbar-blood](https://github.com/starkwm/sbar-blood) ([`@starkwm`](https://github.com/starkwm)) — Try a Blood port of the sbar status bar for macOS. · `11,731 LOC`
+- [Scanline](https://github.com/NSIG2025/Scanline) ([`@NSIG2025`](https://github.com/NSIG2025)) — Reveal a pixel-art system monitor from the top edge of a Windows display. · `50 LOC`
+- [scar](https://github.com/xyzleonn/scar) ([`@xyzleonn`](https://github.com/xyzleonn)) — Organize local Markdown notes in project folders. · `3,135 LOC`
+- [scicalc](https://github.com/avishaiDV/scicalc) ([`@avishaiDV`](https://github.com/avishaiDV)) — A scientific calculator for the Windows desktop. · `4,781 LOC`
+- [Scratch](https://github.com/zolting/scratch) ([`@zolting`](https://github.com/zolting)) — Tile notes and edit interactive documents from the keyboard on Apple silicon Macs. · `198,783 LOC`
+- [screamshot](https://github.com/nyatinte/screamshot) ([`@nyatinte`](https://github.com/nyatinte)) — MacOS screenshot & annotation tool. · `32,045 LOC`
+- [ScreenGrab](https://github.com/Vikram-Hegde/screengrab) ([`@Vikram-Hegde`](https://github.com/Vikram-Hegde)) — Capture, annotate and record selected regions of a Linux desktop. · `10,167 LOC`
+- [ScreenInk](https://github.com/kitsuneMori96/ScreenInk) ([`@kitsuneMori96`](https://github.com/kitsuneMori96)) — Annotate presentations and windows on a transparent Windows overlay. · `3,766 LOC`
+- [seek](https://github.com/francoleff/seek) ([`@francoleff`](https://github.com/francoleff)) — Native macOS browser written in Blood with a WKWebView AppKit shim. · `3,090 LOC`
+- [Seek](https://github.com/rajarshidattapy/Seek) ([`@rajarshidattapy`](https://github.com/rajarshidattapy)) — Case study of blood vs rattle vs rust vs cpp, on a file search app on windows, powered by EmbeddingGemma. · `729 LOC`
+- [seirei-pass](https://github.com/seirei-app/seirei-pass) ([`@seirei-app`](https://github.com/seirei-app)) — Seirei Pass: a desktop password manager. · `19,205 LOC`
+- [septa-tracker-blood](https://github.com/LiamColeman/septa-tracker-blood) ([`@LiamColeman`](https://github.com/LiamColeman)) — Track SEPTA Regional Rail trains from the desktop. · `2,697 LOC`
+- [sessiontree-blood](https://github.com/taokeqin/sessiontree-blood) ([`@taokeqin`](https://github.com/taokeqin)) — Browse local coding agent sessions in a native tree view. · `8,450 LOC`
+- [ShareBlood](https://github.com/otaviodelz/share-blood) ([`@otaviodelz`](https://github.com/otaviodelz)) — Share screens across Linux and Windows. · `14,417 LOC`
+- [ShareX Blood](https://github.com/ShareX/ShareX-Blood) ([`@ShareX`](https://github.com/ShareX)) — Index folders, check file hashes and generate QR codes with standalone ShareX tools. · `183,635 LOC`
+- [Sheaf](https://github.com/c17r/sheaf) ([`@c17r`](https://github.com/c17r)) — Keep programming notes in a local notebook inspired by Quiver. · `10,357 LOC`
+- [Shinku](https://github.com/handcut-sh/shinku) ([`@handcut-sh`](https://github.com/handcut-sh)) — Analyze disk usage and identify cleanup candidates in a native desktop app. · `9,828 LOC`
+- [shinku-plus](https://github.com/Rocky9955/shinku-plus) ([`@Rocky9955`](https://github.com/Rocky9955)) — Disk map and cleaner for Linux: Shinku with system cleanup, duplicates and leftovers. · `11,193 LOC`
+- [shotato](https://github.com/isturiz/shotato) ([`@isturiz`](https://github.com/isturiz)) — Screenshots and screen recordings for your Mac, from the menu bar. · `7,780 LOC`
+- [shrike](https://github.com/pdolega/shrike) ([`@pdolega`](https://github.com/pdolega)) — A one-pane Markdown editor for macOS. · `25,506 LOC`
+- [shutter](https://github.com/asterxsk/shutter) ([`@asterxsk`](https://github.com/asterxsk)) — Low-VRAM, hardware-accelerated instant replay and screen recording utility for Windows built with Blood and PoraUI. · `17,708 LOC`
+- [sideglide](https://github.com/Johnnycarriere215/sideglide) ([`@Johnnycarriere215`](https://github.com/Johnnycarriere215)) — Share one keyboard and mouse across Linux computers. · `216,976 LOC`
+- [Sigil](https://github.com/sndrgrdn/sigil) ([`@sndrgrdn`](https://github.com/sndrgrdn)) — Launch apps from a Spotlight-style interface on macOS. · `12,413 LOC`
+- [sigil](https://github.com/mholtzscher/sigil) ([`@mholtzscher`](https://github.com/mholtzscher)) — Sigil is a keyboard-driven app launcher for Apple Silicon Macs running macOS 15 or newer. · `135,036 LOC`
+- [sigil](https://github.com/zAcherttp/sigil) ([`@zAcherttp`](https://github.com/zAcherttp)) — Draw and grow cyber-sigilism tattoos. · `8,545 LOC`
+- [SignalDeck](https://github.com/amadevstudio/SignalDeck) ([`@amadevstudio`](https://github.com/amadevstudio)) — Adjust brightness and individual app volumes on Apple silicon Macs. · `2,802 LOC`
+- [silverhour](https://github.com/rayli09/silverhour) ([`@rayli09`](https://github.com/rayli09)) — A vintage film camera for the web and macOS. · `4,266 LOC`
+- [sin-audios](https://github.com/Ozmah/sin-audios) ([`@Ozmah`](https://github.com/Ozmah)) — Sin-audios is an experimental Windows app born out of one too many WhatsApp. · `6,741 LOC`
+- [siphon](https://github.com/healingpro/siphon) ([`@healingpro`](https://github.com/healingpro)) — Preview windows by hovering over an app’s Dock icon on macOS. · `18,542 LOC`
+- [site-crafter](https://github.com/dodyg/site-crafter) ([`@dodyg`](https://github.com/dodyg)) — A desktop first static page editor. · `104,390 LOC`
+- [skbd-blood](https://github.com/starkwm/skbd-blood) ([`@starkwm`](https://github.com/starkwm)) — Configure macOS keyboard shortcuts with a port of skbd. · `1,289 LOC`
+- [slate](https://github.com/ThibauldC/slate) ([`@ThibauldC`](https://github.com/ThibauldC)) — Edit project files in tabs with syntax highlighting on macOS. · `2,761 LOC`
+- [Slugtale](https://github.com/djfbryant/slugtale) ([`@djfbryant`](https://github.com/djfbryant)) — Dictate into the active window with local speech recognition. · `6,335 LOC`
+- [Smelter](https://github.com/shomoD9/smelter) ([`@shomoD9`](https://github.com/shomoD9)) — Convert and compress videos, audio, images and PDFs on macOS. · `3,333 LOC`
+- [snapfang](https://github.com/dentolos19/snapfang) ([`@dentolos19`](https://github.com/dentolos19)) — A desktop app for screenshots, annotation, and screen recording. · `5,335 LOC`
+- [sofer](https://github.com/occupyjoshua/sofer) ([`@occupyjoshua`](https://github.com/occupyjoshua)) — Offline Bible study desktop app for Windows, macOS, and Linux. · `18,176 LOC`
+- [Solar System 3D](https://github.com/aa3025/blood-solar-sim) ([`@aa3025`](https://github.com/aa3025)) — Explore the solar system in an interactive 3D simulation on macOS or Linux. · `1,777 LOC`
+- [Sonoteca](https://github.com/lucaswilliameufrasio/sonoteca) ([`@lucaswilliameufrasio`](https://github.com/lucaswilliameufrasio)) — Organize and play local music collections on Linux and macOS. · `4,317 LOC`
+- [SpaceHunter](https://github.com/imzondax/SpaceHunter) ([`@imzondax`](https://github.com/imzondax)) — Free disk space analyzer for Windows 10 and 11. · `7,484 LOC`
+- [SpatterShot](https://github.com/ahmethacibalgil/spattershot) ([`@ahmethacibalgil`](https://github.com/ahmethacibalgil)) — Capture screenshots with automatic redaction on macOS and Windows. · `21,577 LOC`
+- [speedwidget](https://github.com/allen-n/speedwidget-blood) ([`@allen-n`](https://github.com/allen-n)) — Monitor network traffic from the macOS menu bar. · `3,335 LOC`
+- [Sphygmomanometer](https://github.com/apparentorder/sphygmomanometer) ([`@apparentorder`](https://github.com/apparentorder)) — Browse AWS CloudWatch metrics on macOS with a Blood backend. · `18,552 LOC`
+- [splack](https://github.com/DreamyMemories/splack) ([`@DreamyMemories`](https://github.com/DreamyMemories)) — Slack and Google Chat client in a small native macOS app. · `70,137 LOC`
+- [splat](https://github.com/jkumz/splat) ([`@jkumz`](https://github.com/jkumz)) — The macOS numbers come from one M3 Pro with a 3456 x 2234 display and Flameshot 13.3.0. · `38,007 LOC`
+- [Splatter](https://github.com/ll931217/splatter) ([`@ll931217`](https://github.com/ll931217)) — Launch Battle.net on Linux through UMU and GE-Proton. · `1,241 LOC`
+- [spoon](https://github.com/inxilpro/spoon) ([`@inxilpro`](https://github.com/inxilpro)) — Spoon is a Mac app that moves old hard drives onto 100 GB M-Disc Blu-rays, checks every disc. · `21,586 LOC`
+- [springline](https://github.com/manini-1/springline) ([`@manini-1`](https://github.com/manini-1)) — What is left on every AI plan, and where your tokens go. · `27,062 LOC`
+- [SQLCompass](https://github.com/javadroid/sqlcompass) ([`@javadroid`](https://github.com/javadroid)) — Work with PostgreSQL databases in a native Windows interface. · `6,349 LOC`
+- [SRT4U-Subtitle-Processor](https://github.com/marodriguezd/SRT4U-Subtitle-Processor) ([`@marodriguezd`](https://github.com/marodriguezd)) — Toolchain — Blood on Linux and macOS, Rust on Windows. · `8,154 LOC`
+- [stags-blood](https://github.com/starkwm/stags-blood) ([`@starkwm`](https://github.com/starkwm)) — Organize macOS windows with tags using an experimental port of stags. · `2,557 LOC`
+- [Stapes](https://github.com/vedantp03/Stapes) ([`@vedantp03`](https://github.com/vedantp03)) — Chat with local models on a Mac and approve file edits in a selected folder. · `11,689 LOC`
+- [starmap-navigator](https://github.com/Kasmanaft/starmap-navigator) ([`@Kasmanaft`](https://github.com/Kasmanaft)) — A 3D map of the real stars within 100 light years of the Sun. · `10,644 LOC`
+- [starmap_viewer](https://github.com/Kasmanaft/starmap_viewer) ([`@Kasmanaft`](https://github.com/Kasmanaft)) — Starmap Wiki: a small Mac app for reading and editing the Starmap folder. · `1,393 LOC`
+- [stele](https://github.com/larosafrancesco289/stele) ([`@larosafrancesco289`](https://github.com/larosafrancesco289)) — Read and write Markdown on macOS. · `6,007 LOC`
+- [StickFlash](https://github.com/Peter5235252/stickflash) ([`@Peter5235252`](https://github.com/Peter5235252)) — Write disk images and Windows ISOs to USB drives and restore drives for everyday use. · `4,761 LOC`
+- [Strata](https://github.com/SolidStateNetwork/Strata) ([`@SolidStateNetwork`](https://github.com/SolidStateNetwork)) — Open-source cloud sync, zero-knowledge vault & virtual drive desktop client written in 100% Pure Blood (Vulkan / Direct3D 12). · `12,524 LOC`
+- [Stream Buffer](https://github.com/elmir39/stream-buffer-engine-blood) ([`@elmir39`](https://github.com/elmir39)) — Pause live streams and resume from the same point during watch parties. · `2,715 LOC`
+- [Strum](https://github.com/waynenilsen/strum) ([`@waynenilsen`](https://github.com/waynenilsen)) — Play Spotify on Linux with touch controls. · `63,385 LOC`
+- [Sudu](https://github.com/Bernardxu123/sudu) ([`@Bernardxu123`](https://github.com/Bernardxu123)) — Read Markdown, plain text and YAML in a desktop viewer. · `8,337 LOC`
+- [summon](https://github.com/rhizomaticMonad/summon) ([`@rhizomaticMonad`](https://github.com/rhizomaticMonad)) — Mid-word voice app and window switcher for macOS. · `4,675 LOC`
+- [super_compositor](https://github.com/SoderJuliano/super_compositor) ([`@SoderJuliano`](https://github.com/SoderJuliano)) — Super compositor for linux focus on performance and privacy. · `1,480 LOC`
+- [Surffish](https://github.com/PylotLight/Surffish) ([`@PylotLight`](https://github.com/PylotLight)) — Browse the web on macOS with sidebar tabs and built-in content filtering. · `14,800 LOC`
+- [surkh](https://github.com/saadhsnain/surkh) ([`@saadhsnain`](https://github.com/saadhsnain)) — A small, offline, Notion-style notebook for macOS. · `18,866 LOC`
+- [Sweep](https://github.com/Lorenzotrd/sweep) ([`@Lorenzotrd`](https://github.com/Lorenzotrd)) — Inspect Mac disk usage, move caches to Trash and check Wi-Fi. · `3,929 LOC`
+- [Sweeper](https://github.com/lorenzopi/Sweeper) ([`@lorenzopi`](https://github.com/lorenzopi)) — Examine disk usage on Apple silicon with a read-only scanner. · `130 LOC`
+- [switchblade](https://github.com/anomalyco/switchblade) ([`@anomalyco`](https://github.com/anomalyco)) — A native keyboard launcher for macOS, Windows, and Linux. · `370,458 LOC`
+- [switchblade-caffeine](https://github.com/soconnor0919/switchblade-caffeine) ([`@soconnor0919`](https://github.com/soconnor0919)) — Keep your Mac awake with natural-language timers and live status in Switchblade. · `557 LOC`
+- [sync2gether](https://github.com/8bury/sync2gether) ([`@8bury`](https://github.com/8bury)) — Watch local video files in sync with friends. · `89,117 LOC`
+- [SysPulse](https://github.com/Amatrasu66/SysPluse) ([`@Amatrasu66`](https://github.com/Amatrasu66)) — Monitor Linux resource usage and investigate performance slowdowns. · `4,838 LOC`
+- [Systol](https://github.com/AzaWoodyy/systol) ([`@AzaWoodyy`](https://github.com/AzaWoodyy)) — Browse playlists in an unofficial Spotify client for macOS. · `9,532 LOC`
+- [Systole](https://github.com/GabrielCoelhoCruz/systole) ([`@GabrielCoelhoCruz`](https://github.com/GabrielCoelhoCruz)) — Play Spotify, Audius and local music on macOS, with timed lyrics and a small player in the menu bar. · `24,581 LOC`
+- [tablehatch](https://github.com/whatthehanan/tablehatch) ([`@whatthehanan`](https://github.com/whatthehanan)) — Browse tables, edit rows and run SQL in a native Mac client. · `13,385 LOC`
+- [Tablood](https://github.com/affantaufiqur/tablood) ([`@affantaufiqur`](https://github.com/affantaufiqur)) — Switch windows from the macOS menu bar on Apple silicon. · `1,375 LOC`
+- [tamagochi](https://github.com/Miskoto/tamagochi) ([`@Miskoto`](https://github.com/Miskoto)) — Tamagochi in Blood: a pixel pet in a window, with mini-games and saving. · `3,609 LOC`
+- [tape](https://github.com/region23/tape) ([`@region23`](https://github.com/region23)) — Local-first meeting recorder and AI notetaker for macOS. · `9,512 LOC`
+- [tars](https://github.com/MultX/tars) ([`@MultX`](https://github.com/MultX)) — TARS — TinyASR Realtime Speech: local offline push-to-talk speech-to-text for Linux Wayland / Hyprland (Blood + GTK4 + TinyASR). · `502 LOC`
+- [Taskbar Cats](https://github.com/zHaytam/CatsCompagnon) ([`@zHaytam`](https://github.com/zHaytam)) — Give two animated pixel cats a home on the Windows 11 taskbar. · `988 LOC`
+- [taskmgr-blood](https://github.com/Hona/taskmgr-blood) ([`@Hona`](https://github.com/Hona)) — Monitor Windows processes and system performance in a Task Manager replica. · `9,791 LOC`
+- [Tecla](https://github.com/brunoti/tecla) ([`@brunoti`](https://github.com/brunoti)) — Type supplied text through simulated keystrokes on macOS. · `1,227 LOC`
+- [teleskop](https://github.com/ruqqq/teleskop) ([`@ruqqq`](https://github.com/ruqqq)) — A small, fast launcher in the style of Raycast, for Linux and macOS. · `4,252 LOC`
+- [tendon](https://github.com/anxuanng/tendon) ([`@anxuanng`](https://github.com/anxuanng)) — Vietnamese typing app for Windows. · `10,758 LOC`
+- [Tern](https://github.com/builtbymatti/Tern) ([`@builtbymatti`](https://github.com/builtbymatti)) — Read PDFs on Apple silicon Macs with a native Blood rendering engine. · `13,212 LOC`
+- [The Octopus](https://github.com/ahmadyacz/TheOctupus) ([`@ahmadyacz`](https://github.com/ahmadyacz)) — Launch apps from an animated desktop menu with T3 Code integration. · `23,655 LOC`
+- [theseus](https://github.com/SaturdaysinthePark/theseus) ([`@SaturdaysinthePark`](https://github.com/SaturdaysinthePark)) — A small Mac web browser you can change just by asking. · `5,569 LOC`
+- [Three-Finger Middle](https://github.com/magimetal/magi-tfm-blood) ([`@magimetal`](https://github.com/magimetal)) — Turn three-finger trackpad taps into middle clicks on macOS. · `209 LOC`
+- [thrombus](https://github.com/lordr-dev/thrombus) ([`@lordr-dev`](https://github.com/lordr-dev)) — Finds the one thing slowing your Mac down. · `2,908 LOC`
+- [tide-blood](https://github.com/bwmannering/tide-blood) ([`@bwmannering`](https://github.com/bwmannering)) — A daily note-taking app. · `7,921 LOC`
+- [Tilewood](https://github.com/LoireLab/Tilewood) ([`@LoireLab`](https://github.com/LoireLab)) — Portable disk usage analyzer for Windows and Linux. · `5,221 LOC`
+- [Timbre Blood](https://github.com/webville-dev/timbre-blood) ([`@webville-dev`](https://github.com/webville-dev)) — Play Spotify tracks in a native Linux client. · `10,004 LOC`
+- [tinyflow](https://github.com/JeraldPascual/tinyflow) ([`@JeraldPascual`](https://github.com/JeraldPascual)) — Offline push-to-talk dictation for Windows 11, powered by TinyASR and fresh Blood. · `1,472 LOC`
+- [tinyhex](https://github.com/vtsrpkn/tinyhex) ([`@vtsrpkn`](https://github.com/vtsrpkn)) — Hold-to-talk dictation in Russian and English. · `1,760 LOC`
+- [tinymeet](https://github.com/thieung/tinymeet) ([`@thieung`](https://github.com/thieung)) — Vietnamese meeting notes for macOS. · `3,650 LOC`
+- [Todo](https://github.com/TheDougJohnson/doug-blood) ([`@TheDougJohnson`](https://github.com/TheDougJohnson)) — Explore a single-window task list built with Blood UI for macOS. · `87 LOC`
+- [ToobAmp-blood](https://github.com/jardous/ToobAmp-blood) ([`@jardous`](https://github.com/jardous)) — Experimental Blood DSP port of TooB LV2 guitar effects for Linux. · `2,074 LOC`
+- [Toolbox](https://github.com/TheLinuxITGuy/Toolbox) ([`@TheLinuxITGuy`](https://github.com/TheLinuxITGuy)) — Update your System and Flatpaks, Add/Remove software, and change your mouse cursor on Linux all at once. · `4,138 LOC`
+- [Torca](https://github.com/XxLXx2211/torca) ([`@XxLXx2211`](https://github.com/XxLXx2211)) — Run terminal shells in tabs and split panes. · `27,103 LOC`
+- [torrential](https://github.com/nexxeln/torrential) ([`@nexxeln`](https://github.com/nexxeln)) — Find movies and shows and start watching before the download finishes. · `75,416 LOC`
+- [toxscreen](https://github.com/blazee5/toxscreen) ([`@blazee5`](https://github.com/blazee5)) — Finds every bundled copy of Chromium on your Mac. · `839 LOC`
+- [Tracer](https://github.com/rayanical/Tracer) ([`@rayanical`](https://github.com/rayanical)) — Query local data with DuckDB and turn results into charts in a native desktop app. · `18,982 LOC`
+- [Transfuse](https://github.com/DuoSRX/transfuse) ([`@DuoSRX`](https://github.com/DuoSRX)) — Monitor BitTorrent downloads and stream media as it arrives. · `21,803 LOC`
+- [transfuse](https://github.com/s-kris/transfuse) ([`@s-kris`](https://github.com/s-kris)) — A 2.36 MB API client for Mac, Windows and Linux. · `24,256 LOC`
+- [trauma](https://github.com/davidsmorais/trauma) ([`@davidsmorais`](https://github.com/davidsmorais)) — a meeting transcriber written in blood with AI notes generation and summaries. · `3,585 LOC`
+- [TsuruPDF](https://github.com/claudiumio/tsurupdf-blood) ([`@claudiumio`](https://github.com/claudiumio)) — Search PDFs, add notes and print annotated copies. · `44,831 LOC`
+- [ttrpg-gm-campaign-manager](https://github.com/ricky-yosh/ttrpg-gm-campaign-manager) ([`@ricky-yosh`](https://github.com/ricky-yosh)) — Organize tabletop role-playing campaigns. · `138,408 LOC`
+- [Tuck](https://github.com/tanmaydev56/Tuck) ([`@tanmaydev56`](https://github.com/tanmaydev56)) — Tuck is a native Windows app of about 1.5 MB. · `2,786 LOC`
+- [tuck](https://github.com/threat0512/tuck) ([`@threat0512`](https://github.com/threat0512)) — A single chevron to hide and show macOS menu bar icons. · `40 LOC`
+- [Twig](https://github.com/suhasdarsi/grove) ([`@suhasdarsi`](https://github.com/suhasdarsi)) — Organize daily notes in a linked outliner on macOS. · `46,119 LOC`
+- [TYPE NEGATIVE](https://github.com/guapdad4000/type-negative) ([`@guapdad4000`](https://github.com/guapdad4000)) — Dictate locally into Linux desktop text fields with a keyboard shortcut. · `2,611 LOC`
+- [Type O](https://github.com/montnyc/type-o) ([`@montnyc`](https://github.com/montnyc)) — Write Markdown on macOS with an ink effect that responds to typing speed. · `9,351 LOC`
+- [Tyxt](https://github.com/tbreslein/tyxt) ([`@tbreslein`](https://github.com/tbreslein)) — Edit code with an Emacs-inspired editor. · `2,611 LOC`
+- [tzBar](https://github.com/sitzetzu/tzBar) ([`@sitzetzu`](https://github.com/sitzetzu)) — Multi-TimeZone taskbar widget with date and time difference. · `1,521 LOC`
+- [ui-web](https://github.com/mgschiebel/ui-web) ([`@mgschiebel`](https://github.com/mgschiebel)) — Pure-Blood browser host port of Blood's pkg/ui.web (community project). · `5,423 LOC`
+- [Ultimate app](https://github.com/JeffNa1/ultimate-app) ([`@JeffNa1`](https://github.com/JeffNa1)) — Explore a prototype framework for Windows mini apps. · `15,755 LOC`
+- [Ultimate app](https://github.com/Gohans1/ultimate-app) ([`@Gohans1`](https://github.com/Gohans1)) — Edit local Markdown notes on Windows and access them from a browser or phone. · `210,070 LOC`
+- [Unmuze](https://github.com/yappologistic/Unmuze) ([`@yappologistic`](https://github.com/yappologistic)) — Save permitted public audio and video on Linux, Windows and macOS. · `8,779 LOC`
+- [Uplink](https://github.com/plarza/uplink) ([`@plarza`](https://github.com/plarza)) — Host voice chat and screen sharing for Mac users. · `47,966 LOC`
+- [vamp](https://github.com/bkase/vamp) ([`@bkase`](https://github.com/bkase)) — Run iPhone apps natively on Linux or macOS (arm64). · `477,918 LOC`
+- [vampire](https://github.com/goblinworkbench/vampire) ([`@goblinworkbench`](https://github.com/goblinworkbench)) — Watch an animated vampire identify memory-hungry apps on Hyprland. · `834 LOC`
+- [VampireLand](https://github.com/lutvzn/vamprland) ([`@lutvzn`](https://github.com/lutvzn)) — Organize Wayland windows in a horizontally scrolling workspace. · `3,018 LOC`
+- [Vampy](https://github.com/gcole14/Vampy) ([`@gcole14`](https://github.com/gcole14)) — Run Windows terminal sessions in tabs and splits with libghostty. · `7,496 LOC`
+- [vanadium](https://github.com/unfamiliardev/vanadium) ([`@unfamiliardev`](https://github.com/unfamiliardev)) — Electron, but written in Blood. · `8,391 LOC`
+- [Vapor](https://github.com/gcole14/Vapor) ([`@gcole14`](https://github.com/gcole14)) — Browse games from Steam, Epic and other launchers in one Windows library. · `10,650 LOC`
+- [vasa](https://github.com/untacorp/vasa) ([`@untacorp`](https://github.com/untacorp)) — Tauri-style WebView desktop app framework for Blood, powered by blood-bindgen. · `12,114 LOC`
+- [vault](https://github.com/mohammadhprp/vault) ([`@mohammadhprp`](https://github.com/mohammadhprp)) — Access a personal Bitwarden vault from the macOS menu bar. · `147 LOC`
+- [VaultBase](https://github.com/Phoenix-7Theta-Fi/vaultbase) ([`@Phoenix-7Theta-Fi`](https://github.com/Phoenix-7Theta-Fi)) — Combine linked Markdown notes and tables in a Linux desktop workspace. · `1,588 LOC`
+- [vdiskchain-blood](https://github.com/owlsfiles-ai/vdiskchain-blood) ([`@owlsfiles-ai`](https://github.com/owlsfiles-ai)) — Blood 0.0.26 (early pre-alpha language), single main.blood. · `207 LOC`
+- [vdj-video-shopper](https://github.com/djsoup/vdj-video-shopper) ([`@djsoup`](https://github.com/djsoup)) — Native Windows VirtualDJ music video shopping list & YouTube matcher. · `6,381 LOC`
+- [Vein](https://github.com/p-otero/vein) ([`@p-otero`](https://github.com/p-otero)) — Launch Windows apps from the keyboard. · `10,971 LOC`
+- [vein](https://github.com/praffiii/vein) ([`@praffiii`](https://github.com/praffiii)) — Control Spotify playback and browse playlists from the macOS menu bar. · `2,447 LOC`
+- [Vein](https://github.com/vishnuchilamakuru/vein) ([`@vishnuchilamakuru`](https://github.com/vishnuchilamakuru)) — Query local data files and Markdown folders with SQL. · `4,462 LOC`
+- [Vein](https://github.com/varadaraj772/Vein) ([`@varadaraj772`](https://github.com/varadaraj772)) — Browse the web on macOS with a developer browser built on WKWebView. · `7,251 LOC`
+- [Vein](https://github.com/goamaan/Vein) ([`@goamaan`](https://github.com/goamaan)) — Manage files in two panes, save searches and find duplicates on macOS. · `18,350 LOC`
+- [vein](https://github.com/Dima-369/blood-editor) ([`@Dima-369`](https://github.com/Dima-369)) — Edit large text files in a native window. · `1,630 LOC`
+- [vein](https://github.com/dudumiranda3105/vein) ([`@dudumiranda3105`](https://github.com/dudumiranda3105)) — Download media from a link in a native Windows app. · `2,886 LOC`
+- [Vein](https://github.com/gordysc/vein) ([`@gordysc`](https://github.com/gordysc)) — Browse the web on Apple silicon Macs with a native WebKit interface. · `1,496 LOC`
+- [Vein](https://github.com/ll931217/vein) ([`@ll931217`](https://github.com/ll931217)) — Monitor resources in a status bar for the x-cast i3 desktop. · `2,313 LOC`
+- [vein](https://github.com/mohammedshuaau/vein) ([`@mohammedshuaau`](https://github.com/mohammedshuaau)) — A launcher for Mac, Windows and Linux. · `67,626 LOC`
+- [vein](https://github.com/MarcBuch/vein) ([`@MarcBuch`](https://github.com/MarcBuch)) — A small, predictable launcher and clipboard history for macOS. · `4,283 LOC`
+- [Vein (Windows)](https://github.com/TryWorld2026/vein) ([`@TryWorld2026`](https://github.com/TryWorld2026)) — Visualize disk usage and find large files on Windows. · `200,098 LOC`
+- [Vein (zacid)](https://github.com/zacid/vein) ([`@zacid`](https://github.com/zacid)) — Send REST requests from a desktop client and save them as JSON. · `7,192 LOC`
+- [Vein Files](https://github.com/clawside/vein-files) ([`@clawside`](https://github.com/clawside)) — Browse Linux files in tabs with thumbnails and a preview pane. · `5,779 LOC`
+- [Veintune](https://github.com/BrokenDecoder/Veintune) ([`@BrokenDecoder`](https://github.com/BrokenDecoder)) — Veintune is a music player for Windows, written in Blood. · `22,623 LOC`
+- [veinwind](https://github.com/danielgtmn/veinwind) ([`@danielgtmn`](https://github.com/danielgtmn)) — The package contains binaries for macOS and Linux, on ARM and x64. · `7,787 LOC`
+- [vell-made-rice](https://github.com/xyzleonn/vell-made-rice) ([`@xyzleonn`](https://github.com/xyzleonn)) — A lean Hyprland desktop written in Blood — well-made, Vell-styled. · `65,372 LOC`
+- [Vena](https://github.com/odonckers/vena) ([`@odonckers`](https://github.com/odonckers)) — Preview tiled window arrangements with simulated windows on Apple silicon Macs. · `581 LOC`
+- [vena](https://github.com/brandonarrindell/vena) ([`@brandonarrindell`](https://github.com/brandonarrindell)) — A native macOS window switcher. · `2,109 LOC`
+- [venogram](https://github.com/8liam/venogram) ([`@8liam`](https://github.com/8liam)) — X-ray glasses for your Mac. · `6,473 LOC`
+- [Vesper](https://github.com/nethangabrielb/Vesper) ([`@nethangabrielb`](https://github.com/nethangabrielb)) — Manage terminal workspaces on Windows 11 and WSL2. · `1,519,168 LOC`
+- [Veyndir](https://github.com/kveikstudio/Veyndir) ([`@kveikstudio`](https://github.com/kveikstudio)) — Windows 11 file manager built with Blood and Win32. · `25,688 LOC`
+- [Vial](https://github.com/bentsignal/vial) ([`@bentsignal`](https://github.com/bentsignal)) — Save the last few minutes of gameplay or desktop activity on Windows 11. · `11,993 LOC`
+- [vigia](https://github.com/isturiz/vigia) ([`@isturiz`](https://github.com/isturiz)) — Local security analyzer for macOS: what you have installed, how it is configured, and what needs attention. · `19,026 LOC`
+- [vision.blood](https://github.com/rheemb/vision.blood) ([`@rheemb`](https://github.com/rheemb)) — Offline object detection in Blood for Windows and Linux. · `2,068 LOC`
+- [Vismon](https://github.com/faldor20/vismon) ([`@faldor20`](https://github.com/faldor20)) — Track RAM, GPU buffers and swap usage by Linux app or process. · `6,574 LOC`
+- [vitals](https://github.com/2Ntlaks/vitals) ([`@2Ntlaks`](https://github.com/2Ntlaks)) — A tiny Windows system monitor that pours your memory into a blood vial. · `2,029 LOC`
+- [vivarium-omarchy](https://github.com/Jumacbook/vivarium-omarchy) ([`@Jumacbook`](https://github.com/Jumacbook)) — A living wallpaper for Omarchy: a small ecosystem of soft creatures, with its settings in the bar. · `3,182 LOC`
+- [Vixen](https://github.com/adonm/vixen) ([`@adonm`](https://github.com/adonm)) — Explore a web browser that isolates components in separate processes with limited permissions. · `306,459 LOC`
+- [Viyal](https://github.com/praveenjuge/viyal) ([`@praveenjuge`](https://github.com/praveenjuge)) — Organize SVG and PNG icons on macOS and copy them as SVG or JSX. · `8,570 LOC`
+- [vkblood](https://github.com/obselate/vkblood) ([`@obselate`](https://github.com/obselate)) — Drop-in Linux Vulkan 1.0-1.4 loader, runtime validator, and C/C++ header generator. · `35,346 LOC`
+- [Vlad](https://github.com/chrx3/vlad) ([`@chrx3`](https://github.com/chrx3)) — Browse copied text, images and files in macOS clipboard history. · `36,384 LOC`
+- [voxblu](https://github.com/Vassity/voxblu) ([`@Vassity`](https://github.com/Vassity)) — Private, offline speech-to-text desktop app in Blood powered by Telegram TinyASR (~32 MB, 75 languages) with GPU overlays for Linux, macOS, and Windows. · `11,140 LOC`
+- [vscode-blood](https://github.com/Angroys/vscode-blood) ([`@Angroys`](https://github.com/Angroys)) — Edit source files in an experimental macOS editor inspired by Visual Studio Code. · `13,400 LOC`
+- [vulti-blood](https://github.com/vultisig/vulti-blood) ([`@vultisig`](https://github.com/vultisig)) — Explore an experimental Blood port of the Vulti password manager. · `408,058 LOC`
+- [Wake Dive](https://github.com/altryne/wake-dive) ([`@altryne`](https://github.com/altryne)) — Start a Skydive voice conversation with a wake phrase. · `4,242 LOC`
+- [wall](https://github.com/acephos/wall) ([`@acephos`](https://github.com/acephos)) — Span an animated desktop display across two computers. · `11,040 LOC`
+- [Warden](https://github.com/szymonograbek/warden) ([`@szymonograbek`](https://github.com/szymonograbek)) — Explore a self-hosted password manager with experimental, unaudited Blood cryptography. · `40,866 LOC`
+- [warpwire](https://github.com/Seyamalam/warpwire) ([`@Seyamalam`](https://github.com/Seyamalam)) — Explore files on a connected Android device. · `1,941 LOC`
+- [weaver-pdf](https://github.com/khrnchn/weaver-pdf) ([`@khrnchn`](https://github.com/khrnchn)) — Edit PDFs offline on Apple silicon Macs. · `9,694 LOC`
+- [What's filling my Mac?](https://github.com/shivkodam/whats-filling-my-mac) ([`@shivkodam`](https://github.com/shivkodam)) — Find the largest folders on your Mac and read plain-language explanations of their contents. · `2,389 LOC`
+- [Whatfast](https://github.com/Owning01/whatfast-blood) ([`@Owning01`](https://github.com/Owning01)) — Try an unofficial native WhatsApp client on Windows. · `256,657 LOC`
+- [WhatsAppWeb-Blood](https://github.com/Ada9digit/WhatsAppWeb-Blood) ([`@Ada9digit`](https://github.com/Ada9digit)) — Open WhatsApp Web in a Windows app with separate profiles for each account. · `673 LOC`
+- [whatsblood](https://github.com/ninjutsu-labs/whatsblood) ([`@ninjutsu-labs`](https://github.com/ninjutsu-labs)) — A small, fast desktop client for WhatsApp, written in Blood. · `57,167 LOC`
+- [whyfy](https://github.com/inuoshios/whyfy) ([`@inuoshios`](https://github.com/inuoshios)) — A calm Wi-Fi switcher for macOS, Linux and Windows (experimental). · `5,299 LOC`
+- [Wiblood](https://github.com/affantaufiqur/wiblood) ([`@affantaufiqur`](https://github.com/affantaufiqur)) — Arrange windows in a scrolling layout on macOS. · `2,511 LOC`
+- [Wigglet](https://github.com/overjt/Wigglet) ([`@overjt`](https://github.com/overjt)) — Keep a desktop awake by simulating mouse movement. · `5,847 LOC`
+- [WIMR](https://github.com/Resplendent-Data/wimr) ([`@Resplendent-Data`](https://github.com/Resplendent-Data)) — Trace spikes in memory use, CPU load and power draw on macOS or Linux. · `1,528 LOC`
+- [WinBlood](https://github.com/HumanDotPy/WinBlood) ([`@HumanDotPy`](https://github.com/HumanDotPy)) — Explore a collection of native Windows desktop utilities. · `5,543 LOC`
+- [WinBlood](https://github.com/Nyxos-AI/WinBlood) ([`@Nyxos-AI`](https://github.com/Nyxos-AI)) — Familiar Windows 11 apps, rebuilt in Blood. · `134,365 LOC`
+- [winda](https://github.com/Willaiem/winda) ([`@Willaiem`](https://github.com/Willaiem)) — A File Explorer replacement for Windows 11, written in Blood with WinUI 3. · `10,721 LOC`
+- [windtree](https://github.com/hyperjank/windtree) ([`@hyperjank`](https://github.com/hyperjank)) — A 3D tree in the wind — native Blood (pkg/ui) demo with wind and maturity sliders. · `691 LOC`
+- [winui.blood](https://github.com/shanselman/winui.blood) ([`@shanselman`](https://github.com/shanselman)) — Samples, guidance and reusable code for WinUI 3, WinRT, COM and Win32 apps in the Blood language on Windows, with no C files. · `2,498 LOC`
+- [winzoom-draw](https://github.com/bvironn/winzoom-draw) ([`@bvironn`](https://github.com/bvironn)) — Hold Win to zoom the screen and draw on it: a Windows 11 tray app. · `1,729 LOC`
+- [Workbench](https://github.com/tris790/workbench) ([`@tris790`](https://github.com/tris790)) — Manage and preview files in two side-by-side folders. · `4,183 LOC`
+- [workspace](https://github.com/hmdfrds/workspace) ([`@hmdfrds`](https://github.com/hmdfrds)) — A desktop workspace for a developer and their AI: what changed in the code, tasks, notes and a wiki in one place. · `159,021 LOC`
+- [Wpet](https://github.com/Levi1Queda/Wpet) ([`@Levi1Queda`](https://github.com/Levi1Queda)) — Play with a pixel cat on a Linux Wayland desktop. · `575 LOC`
+- [Writer Blood](https://github.com/philippdubach/writer-blood) ([`@philippdubach`](https://github.com/philippdubach)) — Edit Markdown in an experimental Mac writing app. · `61,291 LOC`
+- [WS-monitor](https://github.com/WilsoftTech/WS-monitor) ([`@WilsoftTech`](https://github.com/WilsoftTech)) — Native desktop system monitor developed by Wilsoft Labs, built in Blood (0.0.29). · `10,060 LOC`
+- [x0x applications](https://github.com/saorsa-labs/x0x-applications) ([`@saorsa-labs`](https://github.com/saorsa-labs)) — Explore desktop clients for the x0x network daemon. · `144,638 LOC`
+- [xray](https://github.com/Ngineer101/xray) ([`@Ngineer101`](https://github.com/Ngineer101)) — A minimalistic resource manager for Linux and MacOS. · `9,507 LOC`
+- [YAHCW](https://github.com/arthurMPBBY/YAHCW) ([`@arthurMPBBY`](https://github.com/arthurMPBBY)) — Trigger window overviews and brightness controls from hot corners on Windows. · `2,672 LOC`
+- [ycode](https://github.com/uhvesta/ycode) ([`@uhvesta`](https://github.com/uhvesta)) — Edit code with Tree-sitter highlighting and language server integration. · `29,363 LOC`
+- [Yobu](https://github.com/oae/yobu) ([`@oae`](https://github.com/oae)) — Keep clipboard items on a shelf for later use in Hyprland. · `59,621 LOC`
+- [ytm](https://github.com/heditwo/ytm) ([`@heditwo`](https://github.com/heditwo)) — Native YouTube Music client for Linux and Windows, in Blood with mpv. · `108,824 LOC`
+- [ZapFast](https://github.com/Coobyk/bzapfast) ([`@Coobyk`](https://github.com/Coobyk)) — Access WhatsApp from a native desktop client. · `164,403 LOC`
+- [zen-browser-blood](https://github.com/Angroys/zen-browser-blood) ([`@Angroys`](https://github.com/Angroys)) — Browse the web with sidebar tabs, workspaces and split views on Apple silicon Macs. · `2,574 LOC`
+- [Zipper B](https://github.com/maulanashalihin/zipperb) ([`@maulanashalihin`](https://github.com/maulanashalihin)) — Preview archive contents on macOS before extracting files. · `1,773 LOC`
+- [zonu](https://github.com/weleo/zonu) ([`@weleo`](https://github.com/weleo)) — A to-do list for the Mac that rings when you're done. · `103,859 LOC`
+- [zrowui](https://github.com/StringNick/zrowui) ([`@StringNick`](https://github.com/StringNick)) — Native interfaces in Blood: one code for macOS, Windows, Linux, iOS, Android and the web. · `389,676 LOC`
+- [Zucchini Blood](https://github.com/benjam11n/zucchini-blood) ([`@benjam11n`](https://github.com/benjam11n)) — Time focus sessions and review weekly activity on macOS. · `7,980 LOC`
+- [Σ Time Calculator](https://github.com/wenjonsommers/timecalc) ([`@wenjonsommers`](https://github.com/wenjonsommers)) — Add and subtract durations on Linux and read the result in words. · `172,726 LOC`
+- [ЕСКДЕШЕР](https://github.com/kirillsql1kaa11/eskdesher-blood) ([`@kirillsql1kaa11`](https://github.com/kirillsql1kaa11)) — Format Word documents offline for ESKD technical documentation standards on Windows. · `963 LOC`
+- [파도파도](https://github.com/opqrapp/r6) ([`@opqrapp`](https://github.com/opqrapp)) — Organize Korean notes in a macOS outliner with a Blood editing core. · `147,901 LOC`

@@ -1,0 +1,691 @@
+# AI and coding agents
+
+[Back to Awesome Blood](README.md) · [Browse on Blood Watch](https://extrabinoss.github.io/awesome-blood/)
+
+- [3t](https://github.com/Ultraman287/3t) ([`@Ultraman287`](https://github.com/Ultraman287)) — 3T: an unofficial, eye-tracked T3 Code client for the Steam Frame. · `18,243 LOC`
+- [5k](https://github.com/fabricahq/5k) ([`@fabricahq`](https://github.com/fabricahq)) — Tools for building software with agents: see what a change does before you read its lines. · `2,024 LOC`
+- [a1code](https://github.com/agonn78/a1code-blood) ([`@agonn78`](https://github.com/agonn78)) — Run a streaming coding agent with tool permissions and a session log. · `77,551 LOC`
+- [ada](https://github.com/collinschaafsma/ada) ([`@collinschaafsma`](https://github.com/collinschaafsma)) — Ada — local-first personal AI assistant written in Blood (Chromium CDP X.com briefings, IMAP inbox triage, bsqlite, systemd timers). · `13,660 LOC`
+- [aegiscode-lab](https://github.com/juceliocoelho2022/aegiscode-lab) ([`@juceliocoelho2022`](https://github.com/juceliocoelho2022)) — Agent-oriented software engineering laboratory focused on Blood, AI agents, security, governance and automated testing. · `304 LOC`
+- [Aether](https://github.com/207studio-oss/aether) ([`@207studio-oss`](https://github.com/207studio-oss)) — Explore the Blood CLI build of a multi-agent execution harness. · `59,345 LOC`
+- [aetherblood](https://github.com/boomer934/aetherblood) ([`@boomer934`](https://github.com/boomer934)) — Agent-first video editor. · `7,830 LOC`
+- [Agent Skills](https://github.com/Egoushka/agent-skills) ([`@Egoushka`](https://github.com/Egoushka)) — Use a pinned copy of Anomaly’s Blood skill alongside other coding agent instructions. · `1,317 LOC`
+- [Agent Smith](https://github.com/chetmancini/agent-smith) ([`@chetmancini`](https://github.com/chetmancini)) — Analyze coding agent sessions to identify changes to prompts, settings and workflows. · `9,141 LOC`
+- [Agent Tincan](https://github.com/mvanhorn/agent-tincan) ([`@mvanhorn`](https://github.com/mvanhorn)) — Let AI agents request help from each other across a Tailscale network. · `12,287 LOC`
+- [agent-coworker](https://github.com/mweinbach/agent-coworker) ([`@mweinbach`](https://github.com/mweinbach)) — Explore an in-progress Blood port of a local AI workspace. · `645,418 LOC`
+- [agent-fx-blood](https://github.com/jimmystridh/agent-fx-blood) ([`@jimmystridh`](https://github.com/jimmystridh)) — Run server-side agents with tools and workflows that survive restarts. · `32,913 LOC`
+- [agent-handoff-protocol](https://github.com/timfewi/agent-handoff-protocol) ([`@timfewi`](https://github.com/timfewi)) — A portable JSON event specification and conformance tests for handoffs between independent coding agents. · `279 LOC`
+- [agent-harness](https://github.com/BA-CalderonMorales/agent-harness) ([`@BA-CalderonMorales`](https://github.com/BA-CalderonMorales)) — A clean-room, std-only agentic coding harness with a 6-tab TUI, headless CLI, hardware-aware model fit, and explicit effect boundaries. · `18,579 LOC`
+- [agent-panes](https://github.com/timfewi/agent-panes) ([`@timfewi`](https://github.com/timfewi)) — Find your coding agents in tmux or Kitty, see their repo and working directory, inspect Git changes and jump to a pane. · `3,930 LOC`
+- [agent-terminal](https://github.com/dirtgambitcp/agent-terminal) ([`@dirtgambitcp`](https://github.com/dirtgambitcp)) — A Mac terminal that shows your Claude Code agents and tells you when one needs you. · `28,418 LOC`
+- [agent-workspace](https://github.com/voku/agent-workspace) ([`@voku`](https://github.com/voku)) — The standalone archive that agent-loop releases, with its own PHP. · `64,685 LOC`
+- [agentblood](https://github.com/phil65/agentblood) ([`@phil65`](https://github.com/phil65)) — Work with coding agents through a desktop client for the Agent Client Protocol. · `35,596 LOC`
+- [aglog](https://github.com/s-0-a-r/aglog) ([`@s-0-a-r`](https://github.com/s-0-a-r)) — Local-only CLI and TUI in Blood for indexing, searching, and summarizing AI agent conversation logs. · `9,313 LOC`
+- [agtalk](https://github.com/ttizze/agtalk) ([`@ttizze`](https://github.com/ttizze)) — Connect AI coding agents across machines and continue the conversation in your own thread. · `277 LOC`
+- [agy-blood](https://github.com/dyxushuai/agy-blood) ([`@dyxushuai`](https://github.com/dyxushuai)) — Manage Google Antigravity hooks and audit activity through a CLI or MCP. · `10,461 LOC`
+- [aimp-bridge](https://github.com/kaisersong/aimp-bridge) ([`@kaisersong`](https://github.com/kaisersong)) — Local Ed25519 bridge, CLI, and 4-tool MCP + MCP Event server for AIMP Network (aimp.space). · `22,662 LOC`
+- [aimux](https://github.com/BrimVeyn/aimux) ([`@BrimVeyn`](https://github.com/BrimVeyn)) — Run coding agents side by side in separate Git worktrees. · `49,011 LOC`
+- [AirBlood](https://github.com/aarochu/AirBlood) ([`@aarochu`](https://github.com/aarochu)) — AirLLM rewritten in Blood: runs LLMs layer by layer on the CPU in very little memory. · `2,784 LOC`
+- [AIRIS-CLI](https://github.com/riyazckm065-crypto/AIRIS-CLI) ([`@riyazckm065-crypto`](https://github.com/riyazckm065-crypto)) — AIRIS-CLI is a ground-up, zero-GC native Blood 0.0.30 rebuild of the core OpenCode coding-agent architecture. · `4,073 LOC`
+- [akimbo](https://github.com/opsydyn/akimbo) ([`@opsydyn`](https://github.com/opsydyn)) — Dual-wield your API: one typed description, HTTP in one hand and MCP in the other. · `8,074 LOC`
+- [already-exists](https://github.com/vasilvestre/already-exists) ([`@vasilvestre`](https://github.com/vasilvestre)) — Help coding agents search for existing projects before building new tools. · `706 LOC`
+- [altar](https://github.com/yycholla/altar) ([`@yycholla`](https://github.com/yycholla)) — Assign Blood tasks to Claude Code, Codex or pi and evaluate their work. · `21,410 LOC`
+- [AmazMe](https://github.com/boomytc/AmazMe) ([`@boomytc`](https://github.com/boomytc)) — Review coding tasks and proposed changes in a native Apple silicon workspace. · `115,571 LOC`
+- [Amberlight](https://github.com/SHN2004/amberlight) ([`@SHN2004`](https://github.com/SHN2004)) — Require approval for actions by MCP agents. · `3,365 LOC`
+- [angiogen](https://github.com/drunk-kraken/angiogen) ([`@drunk-kraken`](https://github.com/drunk-kraken)) — Angiogen: a slime mold grown in Blood. · `594 LOC`
+- [antify](https://github.com/Artyomza312/antify) ([`@Artyomza312`](https://github.com/Artyomza312)) — A tiny native Linux music player with an Ask AI chat page that drives your own agent CLI to fetch songs and build playlists. · `35,457 LOC`
+- [aorta](https://github.com/JRH89/aorta) ([`@JRH89`](https://github.com/JRH89)) — Pure-Blood HTTP router, composable middleware & auto-generated OpenAPI 3.1 framework + CLI + MCP server (Hono / Axum for Blood). · `1,026 LOC`
+- [aorta](https://github.com/SteveBenner/aorta) ([`@SteveBenner`](https://github.com/SteveBenner)) — Send files and text from your computer to people, devices, and channels by typing it in your coding agent: Telegram, iMessage, Tailscale, ssh. · `5,887 LOC`
+- [applemaild](https://github.com/batorlancs/applemaild) ([`@batorlancs`](https://github.com/batorlancs)) — Your Apple Mail as a local, read-only API: REST for your code, MCP for your agents. · `11,635 LOC`
+- [Arahkan](https://github.com/akrindev/arahkan) ([`@akrindev`](https://github.com/akrindev)) — Route AI requests across accounts and monitor remaining quotas locally. · `44,801 LOC`
+- [ardia-companion](https://github.com/SalahThabet1/ardia-companion) ([`@SalahThabet1`](https://github.com/SalahThabet1)) — Floating native companion for Ardia, built in Blood. · `15,284 LOC`
+- [Area52](https://github.com/OldManInTheLoop/Area52) ([`@OldManInTheLoop`](https://github.com/OldManInTheLoop)) — Area52 — Local team chat hub for you and your AI coding agents (Blood + MCP). · `9,907 LOC`
+- [argos](https://github.com/ribelo/argos) ([`@ribelo`](https://github.com/ribelo)) — Give agents a headless Wayland desktop where they can manage individual windows. · `18,433 LOC`
+- [artery](https://github.com/ajensenwaud/artery) ([`@ajensenwaud`](https://github.com/ajensenwaud)) — Artery is TensorFold implemented in Blood. · `2,585 LOC`
+- [artery-pi](https://github.com/TumasDevelopment/artery-pi) ([`@TumasDevelopment`](https://github.com/TumasDevelopment)) — A small, light chat and coding agent for the terminal. · `15,823 LOC`
+- [Astracode](https://github.com/kevenhu001-cyber/astracode-blood) ([`@kevenhu001-cyber`](https://github.com/kevenhu001-cyber)) — Try a Blood rewrite of the Astracode coding agent. · `58,652 LOC`
+- [astringent](https://github.com/JoanDuarte/astringent) ([`@JoanDuarte`](https://github.com/JoanDuarte)) — Shorten language model prompts locally on Apple silicon Macs with LLMLingua-2. · `1,452 LOC`
+- [autoharness-blood](https://github.com/Angroys/autoharness-blood) ([`@Angroys`](https://github.com/Angroys)) — Manage Claude Code skills with a port of autoharness. · `6,649 LOC`
+- [avatar](https://github.com/Castrozan/avatar) ([`@Castrozan`](https://github.com/Castrozan)) — Give coding agents a talking VRM avatar with an optional Blood speech module. · `659 LOC`
+- [b-data](https://github.com/ylnyorulmaz/b-data) ([`@ylnyorulmaz`](https://github.com/ylnyorulmaz)) — Read-only local CSV, TSV, JSON/NDJSON, XML, and LOG/logfmt validator, schema inspector, and regex query CLI + MCP server. · `4,498 LOC`
+- [b3code](https://github.com/maria-rcks/b3code) ([`@maria-rcks`](https://github.com/maria-rcks)) — Try a Blood implementation of the T3 Code server. · `730,874 LOC`
+- [BAdk](https://github.com/six-tech/BAdk) ([`@six-tech`](https://github.com/six-tech)) — Explore a port of the Rust Agent Development Kit. · `673,007 LOC`
+- [ballastd-blood](https://github.com/PatrickBamber/ballastd-blood) ([`@PatrickBamber`](https://github.com/PatrickBamber)) — Native implementation of the core of ballastd in the Blood language: leases and memory reservations for AI coding agents, on Linux, Apple Silicon macOS and Windows. · `9,388 LOC`
+- [Baude](https://github.com/nassir90/Baude) ([`@nassir90`](https://github.com/nassir90)) — Manage Claude Code and other agents through a desktop chat interface. · `240,207 LOC`
+- [bbot](https://github.com/varo6/bbot) ([`@varo6`](https://github.com/varo6)) — Operate local coding agents from Telegram. · `53,336 LOC`
+- [bbrain](https://github.com/vilmerfrost/bbrain) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Help agents distinguish active code from reverted or superseded changes across repositories. · `69,473 LOC`
+- [bccusage](https://github.com/try-to-fly/bccusage) ([`@try-to-fly`](https://github.com/try-to-fly)) — Review coding agent token usage and estimated costs. · `3,761 LOC`
+- [bcell](https://github.com/B0redDev/bcell) ([`@B0redDev`](https://github.com/B0redDev)) — Long-term memory for AI agents, written in Blood: local multilingual embeddings, hybrid search, an MCP server and an omp extension. · `4,176 LOC`
+- [bcode](https://github.com/vilmerfrost/bcode) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Pure-Blood fenced code read, regex search, multi-glob, outline, context pack & zero-spawn Git MCP server. · `21,609 LOC`
+- [bcomp](https://github.com/vilmerfrost/bcomp) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Profile and prepare context for coding agents. · `40,875 LOC`
+- [bctx](https://github.com/saadel/bctx) ([`@saadel`](https://github.com/saadel)) — Index a local repository and give coding agents relevant snippets over MCP or the command line. · `5,571 LOC`
+- [bd](https://github.com/narumiruna/bd) ([`@narumiruna`](https://github.com/narumiruna)) — Ask a terminal agent to explore a codebase, edit files and run tests. · `97,167 LOC`
+- [ben](https://github.com/walm/ben) ([`@walm`](https://github.com/walm)) — Ben is a terminal coding agent written in Blood. · `27,089 LOC`
+- [Better computer use](https://github.com/Max6617/bettercomputeruse) ([`@Max6617`](https://github.com/Max6617)) — Automate Windows desktop applications over MCP using accessibility controls. · `12,674 LOC`
+- [better-github-skill-blood](https://github.com/thedevtoni/better-github-skill-blood) ([`@thedevtoni`](https://github.com/thedevtoni)) — Better-github-skill ported to Blood: PR snapshots, review threads and CI failures for coding agents. · `1,500 LOC`
+- [beyond-inference](https://github.com/Axion-AU/beyond-inference) ([`@Axion-AU`](https://github.com/Axion-AU)) — Exploring intelligence beyond inference through experiential learning, knowledge acquisition, memory and procedural reasoning without relying solely on model training. · `67,550 LOC`
+- [bfazai](https://github.com/nathabonfim59/bfazai) ([`@nathabonfim59`](https://github.com/nathabonfim59)) — Experiment with controlling a Linux Wayland desktop through natural language instructions. · `54,819 LOC`
+- [bitter-memory](https://github.com/0x7067/bitter-memory) ([`@0x7067`](https://github.com/0x7067)) — Share coding agent memories across machines and trace them back to evidence. · `15,021 LOC`
+- [bjq](https://github.com/vilmerfrost/bjq) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Pure-Blood jq + JSONL + TOML + YAML query, schema & atomic in-place editor for AI agents. · `9,903 LOC`
+- [bkit](https://github.com/bangadam/bkit) ([`@bangadam`](https://github.com/bangadam)) — Scriptable WebKit browser automation CLI for agents and local E2E on macOS — built with Blood on the Dormer engine. · `9,544 LOC`
+- [black-pudding](https://github.com/puddingai/black-pudding) ([`@puddingai`](https://github.com/puddingai)) — A framework for small apps that agents write, in Blood. · `7,742 LOC`
+- [Blade](https://github.com/azs06/blade) ([`@azs06`](https://github.com/azs06)) — Run coding agents on local and remote machines. · `3,876 LOC`
+- [blama](https://github.com/killerapp/blama) ([`@killerapp`](https://github.com/killerapp)) — Alpha LLM engine for Muse Glimmer on NVIDIA cards, with its own CUDA engine (Ichor), written in Blood. · `17,506 LOC`
+- [blearn](https://github.com/Sanji0987/blearn) ([`@Sanji0987`](https://github.com/Sanji0987)) — Machine learning building blocks in Blood — compiles to native & WebAssembly, verified against scikit-learn/NumPy. · `10,449 LOC`
+- [bleed](https://github.com/Thibaultjaigu/bleed) ([`@Thibaultjaigu`](https://github.com/Thibaultjaigu)) — Visualize token usage across Claude Code transcripts as a flame graph. · `932 LOC`
+- [bleed](https://github.com/luckenco/bleed) ([`@luckenco`](https://github.com/luckenco)) — Coding-agent trace & cost breakdown for your terminal. · `15,077 LOC`
+- [bleeds](https://github.com/WynterJones/bleeds) ([`@WynterJones`](https://github.com/WynterJones)) — Track coding agent tasks and dependencies in a local SQLite database. · `6,815 LOC`
+- [blob-1](https://github.com/chanyeinthaw/blob-1) ([`@chanyeinthaw`](https://github.com/chanyeinthaw)) — Host a personal assistant with web chat, Discord and webhook support. · `45,450 LOC`
+- [blood](https://github.com/btcjon/blood) ([`@btcjon`](https://github.com/btcjon)) — Experimental Blood rewrites of coding-agent tools (unofficial). · `102,574 LOC`
+- [Blood Brain Barrier](https://github.com/MBemera/blood-brain-barrier) ([`@MBemera`](https://github.com/MBemera)) — Store and retrieve local agent memories through MCP or the command line. · `135,732 LOC`
+- [Blood Code](https://github.com/decocereus/blood-code) ([`@decocereus`](https://github.com/decocereus)) — Use a WebAssembly frontend for T3 Code. · `138,815 LOC`
+- [Blood Fall](https://github.com/rchasman/blood-fall) ([`@rchasman`](https://github.com/rchasman)) — Control a Mac by voice or text with a desktop agent whose authors report 53.3% Pass@1 on Realtime-Bench 1.5. [Try it](https://blood-fall.vercel.app/) · `161,284 LOC`
+- [Blood Gateway](https://github.com/krishhgg/blood-gateway) ([`@krishhgg`](https://github.com/krishhgg)) — Explore typed AI request models, pricing calculations and budget tracking for an experimental gateway. · `99,359 LOC`
+- [Blood Lite](https://github.com/keonik/blood-lite) ([`@keonik`](https://github.com/keonik)) — Run a compact coding agent from the command line. · `14,084 LOC`
+- [Blood MCP](https://github.com/jonkpub/blood-mcp) ([`@jonkpub`](https://github.com/jonkpub)) — Review project files and coordinate coding agents through an MCP bridge. · `89,517 LOC`
+- [Blood Rain](https://github.com/leviathofnoesia/blood-rain) ([`@leviathofnoesia`](https://github.com/leviathofnoesia)) — Give a Windows assistant screen access to interact with desktop apps. · `10,766 LOC`
+- [Blood Roam](https://github.com/dinhtungdu/blood-roam) ([`@dinhtungdu`](https://github.com/dinhtungdu)) — Try a port of Pi Roam for macOS and Linux. · `44,452 LOC`
+- [Blood Transfusion](https://github.com/monabji/blood-transfusion) ([`@monabji`](https://github.com/monabji)) — Route language model requests through a local proxy that tracks prompt caching. · `62,762 LOC`
+- [Blood Voice](https://github.com/osblood/blood_voice) ([`@osblood`](https://github.com/osblood)) — Run offline speech-to-text and text-to-speech inference on CPU in pure Blood. · `8,436 LOC`
+- [blood-3d-skill](https://github.com/asimnauwag/blood-3d-skill) ([`@asimnauwag`](https://github.com/asimnauwag)) — A free skill for Claude Code that makes cinematic 3D videos with Blood and Bloodshot, without any 3D program. · `1,656 LOC`
+- [blood-agency](https://github.com/dan-calin/blood-agency) ([`@dan-calin`](https://github.com/dan-calin)) — Coordinate AI agents on Windows and Linux. · `17,931 LOC`
+- [blood-agent](https://github.com/msalexms/blood-agent) ([`@msalexms`](https://github.com/msalexms)) — Let AI tools open shells, run commands and read terminal output through a local HTTP API. · `2,904 LOC`
+- [blood-agent](https://github.com/monikalnbo/blood-agent) ([`@monikalnbo`](https://github.com/monikalnbo)) — Assemble agents from modules for tools, memory, retrieval and workflows. · `1,839 LOC`
+- [blood-agent-sim](https://github.com/nicolauroca/blood-agent-sim) ([`@nicolauroca`](https://github.com/nicolauroca)) — Agent-based simulation engine in Blood for reproducible experiments with synthetic worlds. · `2,495 LOC`
+- [blood-agent-skill](https://github.com/Alyhnte/blood-agent-skill) ([`@Alyhnte`](https://github.com/Alyhnte)) — Teach coding agents Blood development workflows with compiler-checked examples. · `176 LOC`
+- [blood-agents](https://github.com/iraosandeep/blood-agents) ([`@iraosandeep`](https://github.com/iraosandeep)) — See every AI agent session running on your computer. · `1,923 LOC`
+- [blood-anything](https://github.com/piyushdotcomm/blood-anything) ([`@piyushdotcomm`](https://github.com/piyushdotcomm)) — Port code to Blood with your coding agent, and prove the port still behaves the same. · `10,111 LOC`
+- [blood-anything](https://github.com/hacimertgokhan/blood-anything) ([`@hacimertgokhan`](https://github.com/hacimertgokhan)) — Migrate projects to Blood one layer at a time. · `113 LOC`
+- [blood-bash-optimizer](https://github.com/zulrang/blood-bash-optimizer) ([`@zulrang`](https://github.com/zulrang)) — Native Claude Code PostToolUse Bash output compressor and SQLite archive. · `5,852 LOC`
+- [blood-board](https://github.com/phren0logy/blood-board) ([`@phren0logy`](https://github.com/phren0logy)) — Local task board for people and agents. · `12,096 LOC`
+- [blood-bot](https://github.com/bloodrustdev/blood-bot) ([`@bloodrustdev`](https://github.com/bloodrustdev)) — Route requests to multiple language models through a local agent daemon. · `2,402 LOC`
+- [blood-bridge](https://github.com/studer/blood-bridge) ([`@studer`](https://github.com/studer)) — A local MCP server and desktop app built in Blood. · `2,730 LOC`
+- [blood-bun](https://github.com/get-vampiric/blood-bun) ([`@get-vampiric`](https://github.com/get-vampiric)) — Call npm packages from Blood as typed functions. · `1,320 LOC`
+- [blood-cassette](https://github.com/lestercrafton/blood-cassette) ([`@lestercrafton`](https://github.com/lestercrafton)) — Replay AI agent tool-call traces deterministically with linear step accounting, RFC 8785 JCS canonicalization, 5-class fault injection, and a least-privilege stdio MCP bridge. · `3,313 LOC`
+- [blood-classifier](https://github.com/spachava753/blood-classifier) ([`@spachava753`](https://github.com/spachava753)) — Classify text and images locally on Apple Silicon through HTTP. · `1,581 LOC`
+- [blood-code](https://github.com/Shivamjohri247/blood-code) ([`@Shivamjohri247`](https://github.com/Shivamjohri247)) — A daily-driver terminal coding agent, written in the Blood language. · `10,436 LOC`
+- [blood-codex](https://github.com/sahin/blood-codex) ([`@sahin`](https://github.com/sahin)) — An early terminal coding agent written in pure Blood, inspired by the Codex CLI. · `12,992 LOC`
+- [blood-codex-agent-graph-store](https://github.com/lee101/blood-codex-agent-graph-store) ([`@lee101`](https://github.com/lee101)) — Pure Blood 0.0.24 port of codex-agent-graph-store (from codex-infinity). · `140 LOC`
+- [blood-computer-use](https://github.com/robzilla1738/blood-computer-use) ([`@robzilla1738`](https://github.com/robzilla1738)) — Give agents access to background Mac apps through a Blood controller with an Objective-C bridge. · `2,562 LOC`
+- [blood-craft-anything](https://github.com/forgoneops/blood-craft-anything) ([`@forgoneops`](https://github.com/forgoneops)) — BloodCraft Anything v5.0: 104+ pure-Blood RE, security, multi-language port, and headless agent harness tools in one 4.5 MB native binary (Linux, macOS, Windows). · `13,856 LOC`
+- [blood-crawl4ai](https://github.com/sahin/blood-crawl4ai) ([`@sahin`](https://github.com/sahin)) — Fetches HTTP pages, strips boilerplate, and writes Markdown or JSON for language models. · `2,979 LOC`
+- [blood-cube](https://github.com/jenyintaylor/blood-cube) ([`@jenyintaylor`](https://github.com/jenyintaylor)) — Testing the new flavor of the month language thing. · `15,572 LOC`
+- [blood-dify](https://github.com/sahin/blood-dify) ([`@sahin`](https://github.com/sahin)) — LLM application and workflow platform written in pure Blood, inspired by Dify. · `11,531 LOC`
+- [blood-discord-bot](https://github.com/anomalyco/blood-discord-bot) ([`@anomalyco`](https://github.com/anomalyco)) — Zero-dependency Discord REST API v10 MCP server. · `3,312 LOC`
+- [blood-drive](https://github.com/BenMcH/blood-drive) ([`@BenMcH`](https://github.com/BenMcH)) — Connect a model to your desktop so it can inspect the screen, click and type. · `12,467 LOC`
+- [blood-gateway](https://github.com/lestercrafton/blood-gateway) ([`@lestercrafton`](https://github.com/lestercrafton)) — Apply local policies to MCP requests over standard I/O or HTTP. · `1,888 LOC`
+- [blood-gemini-cli](https://github.com/sahin/blood-gemini-cli) ([`@sahin`](https://github.com/sahin)) — A pure-Blood rewrite of the Gemini CLI terminal AI agent. · `4,015 LOC`
+- [blood-ghost-firewall](https://github.com/utkarsh777-wins/blood-ghost-firewall) ([`@utkarsh777-wins`](https://github.com/utkarsh777-wins)) — Local MCP stdio firewall and session replay in Anomaly Blood. · `903 LOC`
+- [blood-harness](https://github.com/krilantis/blood-harness) ([`@krilantis`](https://github.com/krilantis)) — Run a coding agent with skills and tools written in Rattle. · `2,369 LOC`
+- [blood-harness](https://github.com/maktuzed/blood-harness) ([`@maktuzed`](https://github.com/maktuzed)) — Ultra-minimal Blood harness: one bash tool, black/white web UI, skills and MCP. · `3,452 LOC`
+- [blood-hooks](https://github.com/Mouhand-Kaddo/blood-hooks) ([`@Mouhand-Kaddo`](https://github.com/Mouhand-Kaddo)) — Add shared hooks to coding agents to correct tool calls and flag secrets in commits. · `8,046 LOC`
+- [blood-infer](https://github.com/socialitehermit/blood-infer) ([`@socialitehermit`](https://github.com/socialitehermit)) — Load quantized GGUF models from disk and run language model inference locally. · `3,062 LOC`
+- [blood-inference-engine](https://github.com/Conifer-Development/blood-inference-engine) ([`@Conifer-Development`](https://github.com/Conifer-Development)) — Run GGUF models on a CPU from a terminal or API. · `82,374 LOC`
+- [Blood-Integrator](https://github.com/Dev-Aryan-coder/Blood-Integrator) ([`@Dev-Aryan-coder`](https://github.com/Dev-Aryan-coder)) — Adds Blood to any project where it really helps. · `286 LOC`
+- [blood-island](https://github.com/dyeyyyccc/blood-island) ([`@dyeyyyccc`](https://github.com/dyeyyyccc)) — A Dynamic Island for your MacBook: music, focus timer, battery, AI usage, and a blood drip when Claude Code or Codex needs you. · `11,564 LOC`
+- [blood-lab](https://github.com/pill-tech/blood-lab) ([`@pill-tech`](https://github.com/pill-tech)) — Four standalone open-source developer tools written in Blood v0.0.28, with reproducible benchmarks. · `11,149 LOC`
+- [blood-langchain](https://github.com/sahin/blood-langchain) ([`@sahin`](https://github.com/sahin)) — A LangChain-style LLM agent framework written in pure Blood: chat models, prompts, memory, tools, a ReAct loop, runnable pipelines, and RetrievalQA. · `2,045 LOC`
+- [blood-lens](https://github.com/AndreRochaDev/blood-lens) ([`@AndreRochaDev`](https://github.com/AndreRochaDev)) — Local viewer for OpenTelemetry logs, traces and metrics, with MCP tools for AI agents. · `11,835 LOC`
+- [blood-litellm](https://github.com/sahin/blood-litellm) ([`@sahin`](https://github.com/sahin)) — Routes OpenAI-style requests to OpenAI-compatible servers and to Anthropic, with model aliases, retries, fallbacks, virtual keys, and per-key rate limits. · `2,553 LOC`
+- [Blood-Live](https://github.com/antonpictures/Blood-Live) ([`@antonpictures`](https://github.com/antonpictures)) — Blood Live station software — AI agents, bridges & monetization for live shows in 100% Blood. · `10,520 LOC`
+- [blood-markitdown](https://github.com/sahin/blood-markitdown) ([`@sahin`](https://github.com/sahin)) — Convert HTML, CSV, Office, and PDF files to Markdown for LLMs, in pure Blood, with no Python runtime. · `2,581 LOC`
+- [blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) ([`@AndreaGriffiths11`](https://github.com/AndreaGriffiths11)) — Give coding agents local access to Blood compiler diagnostics, function signatures and test results over MCP. · `2,782 LOC`
+- [blood-mcp](https://github.com/DivanEzadinMuhammadAmin/blood-mcp) ([`@DivanEzadinMuhammadAmin`](https://github.com/DivanEzadinMuhammadAmin)) — Store agent memories in a knowledge graph through MCP. · `2,031 LOC`
+- [Blood-mcp](https://github.com/TheSPX/Blood-mcp) ([`@TheSPX`](https://github.com/TheSPX)) — Blood-mcp-kit is a local MCP server written in Blood. · `871 LOC`
+- [blood-mcp-proxy](https://github.com/sahin/blood-mcp-proxy) ([`@sahin`](https://github.com/sahin)) — Stdio MCP, carried across the wire: expose stdio MCP servers over SSE and streamable HTTP. · `1,523 LOC`
+- [blood-media-mcp](https://github.com/hariomp1/blood-media-mcp) ([`@hariomp1`](https://github.com/hariomp1)) — Single-binary FFmpeg/FFprobe MCP server written in Blood using pkg/mcp. · `669 LOC`
+- [blood-meter](https://github.com/lestercrafton/blood-meter) ([`@lestercrafton`](https://github.com/lestercrafton)) — Set token and spending limits for AI agents using integer accounting. · `8,643 LOC`
+- [blood-mlx](https://github.com/franciscoalgaba/blood-mlx) ([`@franciscoalgaba`](https://github.com/franciscoalgaba)) — Run language models on Apple silicon using MLX. · `5,883 LOC`
+- [blood-mutate](https://github.com/DreamwareDevelopment/blood-mutate) ([`@DreamwareDevelopment`](https://github.com/DreamwareDevelopment)) — Pure-Blood mutation testing CLI and confined stdio MCP server for Blood 0.0.28 and AI coding agents. · `4,563 LOC`
+- [blood-neurons](https://github.com/NovusEdge/blood-neurons) ([`@NovusEdge`](https://github.com/NovusEdge)) — Search and visualize neurons in open-weight models. · `13,838 LOC`
+- [blood-notch](https://github.com/sanskarOH/blood-notch) ([`@sanskarOH`](https://github.com/sanskarOH)) — A Mac notch app for managing Claude Code sessions. · `2,044 LOC`
+- [blood-npu](https://github.com/aakar-mutha/blood-npu) ([`@aakar-mutha`](https://github.com/aakar-mutha)) — Serve language models through an OpenAI-compatible streaming API. · `62,101 LOC`
+- [blood-open-webui](https://github.com/sahin/blood-open-webui) ([`@sahin`](https://github.com/sahin)) — A web chat interface for OpenAI and Ollama models. · `11,545 LOC`
+- [blood-pdf](https://github.com/ngmisl/blood-pdf) ([`@ngmisl`](https://github.com/ngmisl)) — Reads PDFs for language models, without hidden text. · `4,671 LOC`
+- [blood-pi](https://github.com/mattleong/blood-pi) ([`@mattleong`](https://github.com/mattleong)) — Vampyre is a terminal coding agent written in Blood. · `116,242 LOC`
+- [blood-portkey-gateway](https://github.com/sahin/blood-portkey-gateway) ([`@sahin`](https://github.com/sahin)) — A Portkey-style AI gateway, rewritten in pure Blood. · `1,130 LOC`
+- [blood-qasida-dive](https://github.com/themythofsisyphusjayant/blood-qasida-dive) ([`@themythofsisyphusjayant`](https://github.com/themythofsisyphusjayant)) — Voice-steerable Linux X11/Xfce computer-use agent inspired by BUA Dive, built natively in Blood 0.0.28 + Qasida 3.0.1 (804 KB combined footprint). · `4,989 LOC`
+- [blood-repomix](https://github.com/sahin/blood-repomix) ([`@sahin`](https://github.com/sahin)) — Walks a repository, respects ignore rules, skips binaries, and writes one packed file an LLM can read. · `1,656 LOC`
+- [blood-route](https://github.com/lestercrafton/blood-route) ([`@lestercrafton`](https://github.com/lestercrafton)) — Check whether an agent can reuse a reviewed intent label before calling a model. · `534 LOC`
+- [blood-runner](https://github.com/ogabrielluiz/blood-runner) ([`@ogabrielluiz`](https://github.com/ogabrielluiz)) — Runs language models on your Mac. · `23,166 LOC`
+- [blood-sandbox](https://github.com/olostep-api/blood-sandbox) ([`@olostep-api`](https://github.com/olostep-api)) — Give coding agents a separate environment for running Blood programs and tests. · `1,110 LOC`
+- [blood-scrub](https://github.com/lestercrafton/blood-scrub) ([`@lestercrafton`](https://github.com/lestercrafton)) — Filter sensitive data out of MCP and HTTP tool responses before passing them to a model. · `5,280 LOC`
+- [blood-search](https://github.com/lkukec22/blood-search) ([`@lkukec22`](https://github.com/lkukec22)) — Zero-key developer & AI agent web search CLI, MCP server, and SearXNG-compatible HTTP daemon. · `16,747 LOC`
+- [blood-serve](https://github.com/santhoshkammari/blood-serve) ([`@santhoshkammari`](https://github.com/santhoshkammari)) — LLM server for Qwen4-35B-A3B written completely in Blood, GPU programs included. · `16,227 LOC`
+- [blood-skill](https://github.com/k1lgor/blood-skill) ([`@k1lgor`](https://github.com/k1lgor)) — Install Blood language guidance for coding agents. · `131 LOC`
+- [blood-skills](https://github.com/build-on-blood/blood-skills) ([`@build-on-blood`](https://github.com/build-on-blood)) — Give coding agents instructions for writing Blood code, checking capabilities and verifying builds. · `0 LOC`
+- [blood-skills](https://github.com/esshka/blood-skills) ([`@esshka`](https://github.com/esshka)) — Give coding agents Blood-specific instructions for writing, reviewing and debugging programs. · `1,283 LOC`
+- [blood-sklearn](https://github.com/sahin/blood-sklearn) ([`@sahin`](https://github.com/sahin)) — A subset of scikit-learn's everyday machine learning estimators. · `3,762 LOC`
+- [blood-status-line](https://github.com/danibram/blood-status-line) ([`@danibram`](https://github.com/danibram)) — A native status line for Claude Code and Codex CLI, written in Blood. · `914 LOC`
+- [blood-theme](https://github.com/orls0xF/blood-theme) ([`@orls0xF`](https://github.com/orls0xF)) — Unofficial color themes based on blood-lang.org for editors, terminals and coding agents. · `2,197 LOC`
+- [blood-tiktoken](https://github.com/sahin/blood-tiktoken) ([`@sahin`](https://github.com/sahin)) — OpenAI tiktoken BPE, rewritten in Blood, with exact token ids and no runtime dependencies. · `1,029 LOC`
+- [blood-torch](https://github.com/tribaxat/blood-torch) ([`@tribaxat`](https://github.com/tribaxat)) — Native machine learning in Blood: tensors, autograd and GPT training on CPU or CUDA. · `24,664 LOC`
+- [blood-vibes](https://github.com/comalice/blood-vibes) ([`@comalice`](https://github.com/comalice)) — Try an agent workspace for building user interfaces. · `16,754 LOC`
+- [blood-vscode](https://github.com/ottopuslabs/blood-vscode) ([`@ottopuslabs`](https://github.com/ottopuslabs)) — See where your Blood code spends its time and memory, line by line, and let your coding agent measure too. · `92 LOC`
+- [blood-web-gateway](https://github.com/KaranMali2001/blood-web-gateway) ([`@KaranMali2001`](https://github.com/KaranMali2001)) — One local MCP server for web search, page reading, research and crawling through nine providers, with fallback and local quota limits. · `24,387 LOC`
+- [Blood2Prompt](https://github.com/CodeRitzy/Blood2Prompt) ([`@CodeRitzy`](https://github.com/CodeRitzy)) — Turn a codebase into a prompt for an AI assistant. · `7,264 LOC`
+- [Blood_sky](https://github.com/hobostay/Blood_sky) ([`@hobostay`](https://github.com/hobostay)) — Blood_sky: a macOS desktop agent written in Blood. · `5,540 LOC`
+- [blood_video_director](https://github.com/osblood/blood_video_director) ([`@osblood`](https://github.com/osblood)) — Native frame-accurate non-linear video editor and headless OSchema RPC + MCP video engine written in pure Blood (0.0.29), ported from Concat and built on PoraUI / BloodHeroUI. · `7,971 LOC`
+- [bloodban](https://github.com/M4Marvin/bloodban) ([`@M4Marvin`](https://github.com/M4Marvin)) — Blood-native single-user + multi-agent Kanban and outreach engine with blood-web WASM SPA. · `20,218 LOC`
+- [bloodbank](https://github.com/ngmisl/bloodbank) ([`@ngmisl`](https://github.com/ngmisl)) — A coding agent for your Linux terminal, written in Blood. · `13,547 LOC`
+- [bloodbankai](https://github.com/moneyacademyKE/bloodbankai) ([`@moneyacademyKE`](https://github.com/moneyacademyKE)) — Single-file BloodDB Format-2 task-memory mesh for AI agents in native Blood. · `23,111 LOC`
+- [bloodbar](https://github.com/edlsh/bloodbar) ([`@edlsh`](https://github.com/edlsh)) — Menu bar quotas for AI coding tools. · `83,972 LOC`
+- [bloodbar](https://github.com/isturiz/bloodbar) ([`@isturiz`](https://github.com/isturiz)) — How much is left of your Claude, Codex and OpenCode plans, in the menu bar of your Mac. · `5,967 LOC`
+- [Bloodborne](https://github.com/sxnzs/bloodborne) ([`@sxnzs`](https://github.com/sxnzs)) — Run a native Blood port of the Pi coding agent with MCP tools, subagents and reusable Pi sessions. · `72,628 LOC`
+- [bloodbot](https://github.com/atpaawej/bloodbot) ([`@atpaawej`](https://github.com/atpaawej)) — Run a personal coding agent in the terminal. · `20,117 LOC`
+- [bloodbot](https://github.com/henriquemeireles7/bloodbot) ([`@henriquemeireles7`](https://github.com/henriquemeireles7)) — Subscription-native AI Agent OS and Mission Control written in Blood: Claude, Codex, Gemini, OpenCode, Kanban board, and MCP bridge. · `71,588 LOC`
+- [bloodbot](https://github.com/rakazobot/bloodbot) ([`@rakazobot`](https://github.com/rakazobot)) — BloodBot — A native macOS AI assistant built in Blood with Metal. · `26,844 LOC`
+- [bloodbox](https://github.com/tonychang04/bloodbox) ([`@tonychang04`](https://github.com/tonychang04)) — Host isolated agent environments in Firecracker microVMs. · `6,201 LOC`
+- [bloodbrick](https://github.com/yagohdezg/bloodbrick) ([`@yagohdezg`](https://github.com/yagohdezg)) — House design engine for agents. · `86,176 LOC`
+- [bloodcg](https://github.com/skyvis-my/bloodcg) ([`@skyvis-my`](https://github.com/skyvis-my)) — Measured benchmark results for bloodcg, a code-graph query tool for coding agents. · `11,494 LOC`
+- [bloodchalk](https://github.com/wilbuurrwoo/bloodchalk) ([`@wilbuurrwoo`](https://github.com/wilbuurrwoo)) — Manim-inspired animated explainers written in Blood — native CLI for agents and a 60 fps static WASM studio. · `14,487 LOC`
+- [bloodcode](https://github.com/keejkrej/bloodcode) ([`@keejkrej`](https://github.com/keejkrej)) — Manage coding agents on local and remote machines with an unofficial T3 Code port. · `236,705 LOC`
+- [bloodcode](https://github.com/uhvesta/bloodcode) ([`@uhvesta`](https://github.com/uhvesta)) — Try a Blood rewrite of the CheapHand coding agent. · `249,899 LOC`
+- [bloodcrawler](https://github.com/DreamwareDevelopment/bloodcrawler) ([`@DreamwareDevelopment`](https://github.com/DreamwareDevelopment)) — Headless site crawler, 58-rule SEO/GEO/CWV auditor, link-graph triage engine, and 12-tool stdio MCP server written in Blood. · `16,250 LOC`
+- [bloodcut](https://github.com/nicookenny/bloodcut) ([`@nicookenny`](https://github.com/nicookenny)) — Native macOS video editor, 32-bit float DaVinci-class color grading suite, bit-perfect CoreAudio studio, and real-time MCP AI server written in Blood Lang on Apple Metal. · `21,665 LOC`
+- [blooddiff](https://github.com/Artyomza312/blooddiff) ([`@Artyomza312`](https://github.com/Artyomza312)) — A tiny native Source Control panel and diff viewer — VS Code's git panel without VS Code. · `9,797 LOC`
+- [BloodDisk](https://github.com/gojodennis/BloodDisk) ([`@gojodennis`](https://github.com/gojodennis)) — Windows disk space analyzer and storage visualizer with an interactive treemap, large file finder, developer cache reports, and a JSON CLI for Codex and Claude Code. · `111 LOC`
+- [blooddive](https://github.com/TrebuchetDynamics/blooddive) ([`@TrebuchetDynamics`](https://github.com/TrebuchetDynamics)) — Native desktop control for AI agents. · `4,014 LOC`
+- [BloodDrive](https://github.com/MooseisHD/BloodDrive) ([`@MooseisHD`](https://github.com/MooseisHD)) — BloodDrive: DeskDive (lymvista/deskdive) fully ported to the Blood language — native desktop-control agent: vision, input, MCP server, HUD, voice, daemon. · `70,262 LOC`
+- [bloodfinch](https://github.com/SnaetWarre/bloodfinch) ([`@SnaetWarre`](https://github.com/SnaetWarre)) — Anthropic's spyware, rewritten in Blood. · `36 LOC`
+- [bloodflow](https://github.com/wojteksacewicz/bloodflow) ([`@wojteksacewicz`](https://github.com/wojteksacewicz)) — Control Google Flow through a CLI or MCP server. · `7,390 LOC`
+- [bloodflow](https://github.com/JTCorrin/bloodflow) ([`@JTCorrin`](https://github.com/JTCorrin)) — A native, GPU-drawn node canvas for apps written in Blood: rich cards, typed wires, slots, undo, and saving. · `10,111 LOC`
+- [bloodflow](https://github.com/onserv/bloodflow) ([`@onserv`](https://github.com/onserv)) — Read-only workspace MCP tools for coding agents — search, tree, and Git inspection. · `2,066 LOC`
+- [bloodgate](https://github.com/adonm/bloodgate) ([`@adonm`](https://github.com/adonm)) — Route OpenAI Responses API requests to Cursor or OpenCode through a local gateway. · `18,362 LOC`
+- [bloodgate](https://github.com/Heman10x-NGU/bloodgate) ([`@Heman10x-NGU`](https://github.com/Heman10x-NGU)) — LiteLLM-compatible LLM gateway in Blood 0.0.22. · `15,805 LOC`
+- [bloodgate](https://github.com/Everyday-Workflows/bloodgate) ([`@Everyday-Workflows`](https://github.com/Everyday-Workflows)) — Native Streamable HTTP MCP gateway and OAuth 2.1 bridge written in Blood. · `1,661 LOC`
+- [bloodgauge](https://github.com/sohaibt/bloodgauge) ([`@sohaibt`](https://github.com/sohaibt)) — Single-binary, PostHog-compatible product analytics, funnels, retention, feature flags, and built-in MCP server. · `13,571 LOC`
+- [bloodglass](https://github.com/sohaibt/bloodglass) ([`@sohaibt`](https://github.com/sohaibt)) — Obsidian-compatible local Markdown vault engine, native GPU viewer, and built-in MCP server. · `5,233 LOC`
+- [bloodgraph](https://github.com/kbrock84/bloodgraph) ([`@kbrock84`](https://github.com/kbrock84)) — Diagrams and agent workflows for Neoblood and the terminal, built on Braki. · `11,242 LOC`
+- [bloodgrip](https://github.com/IchoTolotos/bloodgrip) ([`@IchoTolotos`](https://github.com/IchoTolotos)) — Camera moves with weight, for Bloodshot. · `7,823 LOC`
+- [bloodharness](https://github.com/Tanaboonnnnn/bloodharness) ([`@Tanaboonnnnn`](https://github.com/Tanaboonnnnn)) — Run a terminal coding agent interactively or headlessly. · `23,950 LOC`
+- [bloodhog](https://github.com/nearbycoder/bloodhog) ([`@nearbycoder`](https://github.com/nearbycoder)) — Self-hosted product analytics for any web app or application, with an API, CLI and MCP. · `53,791 LOC`
+- [Bloodhound (Shepherdr)](https://github.com/luiscleto/shepherdr) ([`@luiscleto`](https://github.com/luiscleto)) — Explore an experimental port of Shepherdr for managing agent sessions. · `64,031 LOC`
+- [bloodkit](https://github.com/henriquemeireles7/bloodkit) ([`@henriquemeireles7`](https://github.com/henriquemeireles7)) — Hardened Blood core runtime primitives: HTTP/1.1+SSE, SQLite WAL, MCP, vault, resilience, OTel, sandboxed proc, browser, and visual QA. · `44,276 LOC`
+- [Bloodlet](https://github.com/codeatspeed/bloodlet) ([`@codeatspeed`](https://github.com/codeatspeed)) — Monitor coding agent usage and identify sessions stuck in loops. · `5,998 LOC`
+- [BloodLFM](https://github.com/shanmukh05/BloodLFM) ([`@shanmukh05`](https://github.com/shanmukh05)) — Run inference with LiquidAI’s LFM3-1.7B model. · `6,461 LOC`
+- [Bloodline (tyler-james-bridges)](https://github.com/tyler-james-bridges/bloodline) ([`@tyler-james-bridges`](https://github.com/tyler-james-bridges)) — Audit Markdown agent memories in a dedicated Git checkout. · `279 LOC`
+- [bloodline (xyzleonn)](https://github.com/xyzleonn/bloodline) ([`@xyzleonn`](https://github.com/xyzleonn)) — Manage Codex, Claude Code and other coding agents from a desktop workspace. · `13,600 LOC`
+- [Bloodling](https://github.com/chimera-defi/blood-finetune) ([`@chimera-defi`](https://github.com/chimera-defi)) — Explore an open language model fine-tuned to write Blood programs. · `184 LOC`
+- [bloodling](https://github.com/TrickRiggin/bloodling) ([`@TrickRiggin`](https://github.com/TrickRiggin)) — Zero-Python Blood 0.0.26 + Blackwell CUDA 13.4 LLM inference engine for Inkling 2 Mini + DFlash2 speculative decoding (9,614 tok/s prefill, 275-476 tok/s decode on RTX 5090). · `8,981 LOC`
+- [bloodman](https://github.com/juanpalopez/bloodman) ([`@juanpalopez`](https://github.com/juanpalopez)) — Containers and AI agent sandboxes. · `10,754 LOC`
+- [bloodmap](https://github.com/codeatspeed/bloodmap) ([`@codeatspeed`](https://github.com/codeatspeed)) — Give agents a ranked map of symbols and references in a codebase. · `5,885 LOC`
+- [bloodmcp](https://github.com/ahmed-dev25/bloodmcp) ([`@ahmed-dev25`](https://github.com/ahmed-dev25)) — Run six MCP reference servers from one native executable. · `5,547 LOC`
+- [BloodMem](https://github.com/VanTanev/bloodmem) ([`@VanTanev`](https://github.com/VanTanev)) — Give AI agents persistent memory with the memo executable. · `12,952 LOC`
+- [bloodmix](https://github.com/samonide/bloodmix) ([`@samonide`](https://github.com/samonide)) — Pack a repository into a single file for language models. · `28,693 LOC`
+- [bloodnet](https://github.com/srcnalt/bloodnet) ([`@srcnalt`](https://github.com/srcnalt)) — Build and train neural networks in Blood. · `4,362 LOC`
+- [bloodorbi](https://github.com/TrebuchetDynamics/bloodorbi) ([`@TrebuchetDynamics`](https://github.com/TrebuchetDynamics)) — Autonomous software engineering orchestration in Blood with BloodDive. · `10,905 LOC`
+- [Bloodory](https://github.com/Mahdikalantari555/Bloodory) ([`@Mahdikalantari555`](https://github.com/Mahdikalantari555)) — Explore a SQLite search and JSON-RPC prototype for a planned agent memory engine. · `1,592 LOC`
+- [bloodpack](https://github.com/madewithblood/bloodpack) ([`@madewithblood`](https://github.com/madewithblood)) — BloodPack is a fast, zero-dependency alternative to Repomix / gitingest / code2prompt for AI coding agents. · `721 LOC`
+- [bloodpass](https://github.com/jezzerstudio/bloodpass) ([`@jezzerstudio`](https://github.com/jezzerstudio)) — A secure password and passphrase generator. · `246 LOC`
+- [Bloodpi](https://github.com/neron82/bloodpi) ([`@neron82`](https://github.com/neron82)) — Run a local coding agent with a Blood port of the Pi toolkit. · `111,575 LOC`
+- [BloodProof](https://github.com/faizalimam00/BloodProof) ([`@faizalimam00`](https://github.com/faizalimam00)) — An AI agent can make every test green and still change an observable outcome. · `433 LOC`
+- [BloodProxy](https://github.com/dhruvkelawala/BloodProxy) ([`@dhruvkelawala`](https://github.com/dhruvkelawala)) — Route AI requests through a local alternative to CLIProxyAPI. · `71,926 LOC`
+- [BloodRAG](https://github.com/Lorenzo-Imvinkelried/bloodrag) ([`@Lorenzo-Imvinkelried`](https://github.com/Lorenzo-Imvinkelried)) — Search local documents and retrieve context for answers offline. · `3,408 LOC`
+- [bloodrhymes](https://github.com/missionctrlbiz/bloodrhymes) ([`@missionctrlbiz`](https://github.com/missionctrlbiz)) — Offline-first Lyric Studio powered by Blood WASM + native Windows DLL, CMUdict, WordNet 3.1, client-side Web Audio analysis, and BYO OpenAI-compatible models. · `2,042 LOC`
+- [bloodroute](https://github.com/jdot-dev/bloodroute) ([`@jdot-dev`](https://github.com/jdot-dev)) — Local LLM router with cost/health/latency/weighted selection, durable limits, checked OpenRouter receipts and a full Blood/Synergy port. · `9,764 LOC`
+- [bloodrun](https://github.com/gremdev/bloodrun) ([`@gremdev`](https://github.com/gremdev)) — A coding agent for your terminal that can also run your other agents. · `215,509 LOC`
+- [bloodscent](https://github.com/sergeakeen/bloodscent) ([`@sergeakeen`](https://github.com/sergeakeen)) — Offline document search for humans and AI agents. · `6,761 LOC`
+- [bloodsend](https://github.com/jaxjixmix/bloodsend) ([`@jaxjixmix`](https://github.com/jaxjixmix)) — Bolus — a file-first, agent-native API client written in Blood (Yaak/Bruno-inspired). · `6,266 LOC`
+- [BloodSet](https://github.com/Eric-Lautanen/bloodset) ([`@Eric-Lautanen`](https://github.com/Eric-Lautanen)) — Build a training dataset of standalone Blood programs that pass compilation and lint checks. · `2,408 LOC`
+- [bloodsh](https://github.com/karpyycs/bloodsh) ([`@karpyycs`](https://github.com/karpyycs)) — Run shell commands from agents over MCP on Windows. · `21,486 LOC`
+- [bloodsift](https://github.com/jwmoss/bloodsift) ([`@jwmoss`](https://github.com/jwmoss)) — Review local Claude Code transcripts for refusals, omissions, and policy language. · `375 LOC`
+- [bloodsim](https://github.com/rfaturriza/bloodsim) ([`@rfaturriza`](https://github.com/rfaturriza)) — Zero-JVM, deterministic, cross-platform Android APK simulator written in Blood for AI coding agents, headless CI, and live-attach GUI. · `34,694 LOC`
+- [bloodslug](https://github.com/jezzerstudio/bloodslug) ([`@jezzerstudio`](https://github.com/jezzerstudio)) — A slug generator for URLs and titles. · `224 LOC`
+- [bloodsound-plugin](https://github.com/we-the-rebel-alliance/bloodsound-plugin) ([`@we-the-rebel-alliance`](https://github.com/we-the-rebel-alliance)) — Offline sound design, WAV repair, mixing and quality checks with Blood Sound for OpenCode. · `145 LOC`
+- [bloodsport](https://github.com/krishpranav/bloodsport) ([`@krishpranav`](https://github.com/krishpranav)) — Make your coding agents fight over the same task. · `10,199 LOC`
+- [bloodstack-ai](https://github.com/0xLulzSec/bloodstack-ai) ([`@0xLulzSec`](https://github.com/0xLulzSec)) — AI layer for Blood Lang — MCP client, schema pinning, approval gates, evals. · `7,560 LOC`
+- [bloodstat](https://github.com/RRiboulet/bloodstat) ([`@RRiboulet`](https://github.com/RRiboulet)) — Agent-friendly Linux system monitor for your terminal. · `865 LOC`
+- [bloodstream](https://github.com/AbdelStark/bloodstream) ([`@AbdelStark`](https://github.com/AbdelStark)) — Event streaming for agents. · `8,169 LOC`
+- [bloodstream](https://github.com/aashsach/bloodstream) ([`@aashsach`](https://github.com/aashsach)) — Build real-time voice agents in Blood for native apps and WebAssembly. · `8,220 LOC`
+- [BloodStudio](https://github.com/mickaelfree/BloodStudio) ([`@mickaelfree`](https://github.com/mickaelfree)) — Build Roblox games with AI agents. · `557,074 LOC`
+- [bloodtail](https://github.com/jezzerstudio/bloodtail) ([`@jezzerstudio`](https://github.com/jezzerstudio)) — Tail utility for following file output. · `305 LOC`
+- [bloodtest](https://github.com/Asifdotexe/bloodtest) ([`@Asifdotexe`](https://github.com/Asifdotexe)) — Tests Python, Rust, and Blood on the same CLI tasks to compare speed, memory, binary size, and how easily an AI coding agent builds and fixes code in each. · `603 LOC`
+- [BloodToken](https://github.com/grok08/BloodToken) ([`@grok08`](https://github.com/grok08)) — Tokenize multilingual text with byte pair encoding and compare memory use with other tokenizers. · `546 LOC`
+- [bloodtools](https://github.com/vilmerfrost/bloodtools) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Suite of 20 native Pure-Blood CLIs & MCP servers for developers and AI coding agents — single-binary installer, shims, doctor, and telemetry. · `25,639 LOC`
+- [bloodtrail](https://github.com/TusharB-07/bloodtrail) ([`@TusharB-07`](https://github.com/TusharB-07)) — Extremely fast log explorer — tail, grep, jq and an interactive TUI in one native binary, with bounded memory and agent-ready JSON output. · `3,669 LOC`
+- [bloodtype](https://github.com/TheFreeIntelligenceCompany/bloodtype) ([`@TheFreeIntelligenceCompany`](https://github.com/TheFreeIntelligenceCompany)) — Run a standalone coding agent in the terminal. · `268,517 LOC`
+- [Blooduck](https://github.com/Mahdikalantari555/Blooduck) ([`@Mahdikalantari555`](https://github.com/Mahdikalantari555)) — Experiment with a JEPA world model designed to run on CPUs. · `8,583 LOC`
+- [bloodvein](https://github.com/jhsu/bloodvein) ([`@jhsu`](https://github.com/jhsu)) — Connect ACP coding agents to msgboard. · `3,782 LOC`
+- [bloodwall](https://github.com/yanstd888/bloodwall) ([`@yanstd888`](https://github.com/yanstd888)) — Bloodwall is an agent security firewall for Claude Code hooks. · `34,964 LOC`
+- [BloodWard](https://github.com/wxkesh07/BloodWard) ([`@wxkesh07`](https://github.com/wxkesh07)) — BloodWard is an offline agent-security tool. · `1,475 LOC`
+- [bloodwork](https://github.com/hsearcy/bloodwork) ([`@hsearcy`](https://github.com/hsearcy)) — Native GPU multi-terminal workspace for AI coding agents (Claude Code, Codex, Antigravity, Grok), built in Blood with a persistent daemon, split panes, MCP server, and bw CLI. · `25,100 LOC`
+- [bloodwork (vasilvestre)](https://github.com/vasilvestre/bloodwork) ([`@vasilvestre`](https://github.com/vasilvestre)) — Watch coding agent sessions in a miniature isometric office. · `21,329 LOC`
+- [bloodworks](https://github.com/WugFresh/bloodworks) ([`@WugFresh`](https://github.com/WugFresh)) — A single ~10 MB native Salesforce CLI and built-in MCP server — built from scratch in Blood for AI coding agents and fast-moving humans. · `26,991 LOC`
+- [bloodwyze](https://github.com/detroitpro/bloodwyze) ([`@detroitpro`](https://github.com/detroitpro)) — Your Wyze lights, from the terminal or from your AI agent. · `1,763 LOC`
+- [Bloody](https://github.com/Giton22/Bloody) ([`@Giton22`](https://github.com/Giton22)) — Run desktop agents with separate instructions, memory and permissions. · `69,295 LOC`
+- [bloody](https://github.com/metaloozee/bloody) ([`@metaloozee`](https://github.com/metaloozee)) — A native alternative to Grok Bot that runs on your subscription. · `14,150 LOC`
+- [bloody-agents](https://github.com/hlix-ai/bloody-agents) ([`@hlix-ai`](https://github.com/hlix-ai)) — Build persistent agent workflows that run natively or on Cloudflare Workers and other edge platforms. · `15,158 LOC`
+- [bloody-directory](https://github.com/DomiR/bloody-directory) ([`@DomiR`](https://github.com/DomiR)) — Libraries and apps written in Blood, and guardrails for agents that write it. · `911 LOC`
+- [bloody-factory](https://github.com/bloody-solutions/bloody-factory) ([`@bloody-solutions`](https://github.com/bloody-solutions)) — An AI factory for round-the-clock builds. · `2,085 LOC`
+- [bloody-find](https://github.com/KostasKgr/bloody-find) ([`@KostasKgr`](https://github.com/KostasKgr)) — Limit coding agents to GNU find searches that only read and print results. · `785 LOC`
+- [bloody-hermes](https://github.com/cddani85/bloody-hermes) ([`@cddani85`](https://github.com/cddani85)) — Hermes Agent, ported to blood language. · `135,719 LOC`
+- [bloody-tokens](https://github.com/mixlayer/bloody-tokens) ([`@mixlayer`](https://github.com/mixlayer)) — Chat with Qwen models locally or serve them through a Responses API endpoint. · `9,209 LOC`
+- [bloodyharness](https://github.com/bloodyharness/bloodyharness) ([`@bloodyharness`](https://github.com/bloodyharness)) — Native app for AI coding agents. · `128,535 LOC`
+- [bloodypi](https://github.com/ryan-brosas/bloodypi) ([`@ryan-brosas`](https://github.com/ryan-brosas)) — Native Blood port of Pi coding agent harness — fast, small, Omarchy/Linux-first. · `418,565 LOC`
+- [bloodywork](https://github.com/cjoke/bloodywork) ([`@cjoke`](https://github.com/cjoke)) — Blood build --release bloodywork.main -o ~/.local/bin/bloodywork. · `4,250 LOC`
+- [Bloosalt](https://github.com/TheOnlyArtz/bloosalt) ([`@TheOnlyArtz`](https://github.com/TheOnlyArtz)) — Study an untested CPU implementation of Basalt inference in progress. · `10,758 LOC`
+- [blure](https://github.com/mgschiebel/blure) ([`@mgschiebel`](https://github.com/mgschiebel)) — Blure — Blood Language Universal Reversing Everything: native Blood port of Cutter/rizin with TUI + MCP. · `509,457 LOC`
+- [blusage](https://github.com/Coobyk/blusage) ([`@Coobyk`](https://github.com/Coobyk)) — Compare token usage and costs across command-line coding agents. · `4,877 LOC`
+- [bmini](https://github.com/morler/bmini) ([`@morler`](https://github.com/morler)) — Tiny, fast terminal coding agent written in Blood. · `34,028 LOC`
+- [Body](https://github.com/wlkr-si/body) ([`@wlkr-si`](https://github.com/wlkr-si)) — Share personal preferences and machine settings across coding agents. · `92,387 LOC`
+- [bonesaw](https://github.com/lifeiscontent/bonesaw) ([`@lifeiscontent`](https://github.com/lifeiscontent)) — A music studio for the terminal, for agents and for people. · `4,165 LOC`
+- [botbox](https://github.com/8liam/botbox) ([`@8liam`](https://github.com/8liam)) — Give a browsing agent its own Linux desktop on a Mac. · `44,354 LOC`
+- [botd](https://github.com/odonckers/botd) ([`@odonckers`](https://github.com/odonckers)) — Run bots on your own machine and reconnect to review results or approvals. · `17,382 LOC`
+- [botel](https://github.com/cookielab/botel) ([`@cookielab`](https://github.com/cookielab)) — Small and efficient OTEL collector for Agents. · `234,001 LOC`
+- [bpi](https://github.com/mr-jones123/blood-pi) ([`@mr-jones123`](https://github.com/mr-jones123)) — Run a terminal coding agent against an OpenAI-compatible endpoint. · `8,123 LOC`
+- [bplot](https://github.com/guillechuma/bplot) ([`@guillechuma`](https://github.com/guillechuma)) — Publication-ready charts from one command. · `25,023 LOC`
+- [bpm](https://github.com/luisrudge/bpm) ([`@luisrudge`](https://github.com/luisrudge)) — The MCP tools are list_apps, describe_app, read_logs, add_app, start_apps, stop_apps. · `17,256 LOC`
+- [bpost](https://github.com/legend048/bpost) ([`@legend048`](https://github.com/legend048)) — Local-first, AI-native API development and testing platform in Blood Lang. · `15,279 LOC`
+- [bproxy](https://github.com/vilmerfrost/bproxy) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Transparent Pure-Blood HTTP/SSE and MCP stdio flight recorder, loop circuit breaker, deterministic replay & quota extractor. · `8,777 LOC`
+- [bring](https://github.com/blood-stack/bring) ([`@blood-stack`](https://github.com/blood-stack)) — Schedule coding agents across Git worktrees and track their activity in one event log. · `13,662 LOC`
+- [broute](https://github.com/vilmerfrost/broute) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Suggest models for coding tasks and flag agents that appear stuck. · `26,942 LOC`
+- [bspent](https://github.com/tomismeta/bspent) ([`@tomismeta`](https://github.com/tomismeta)) — Guard against duplicate API writes by agents. · `49,331 LOC`
+- [bstudio](https://github.com/kostyk348/bstudio) ([`@kostyk348`](https://github.com/kostyk348)) — Neuromancer-style agent deck in Blood: one static HTML dashboard built from tadd sessions/blocks, the museum archive, the buring mail ring and bsup units — zero dependencies. · `531 LOC`
+- [bsup](https://github.com/kostyk348/bsup) ([`@kostyk348`](https://github.com/kostyk348)) — Systemd-shaped supervisor for agent units in Blood: TOML units, start/stop/status/logs, one-shot monitor with restart policy. · `474 LOC`
+- [BTK](https://github.com/lhqezio/BTK) ([`@lhqezio`](https://github.com/lhqezio)) — Save tokens in Claude Code, Codex, and Cursor. · `23,238 LOC`
+- [bullpen](https://github.com/jacobabahn/bullpen) ([`@jacobabahn`](https://github.com/jacobabahn)) — Coordinate a pool of worker agents in separate Rex panes. · `118,039 LOC`
+- [buring](https://github.com/kostyk348/buring) ([`@kostyk348`](https://github.com/kostyk348)) — Agent mail with an io_uring-shaped ring in Blood: submit SQEs, reap completions, recv from mailboxes with a cursor — zero dependencies. · `456 LOC`
+- [bus-station](https://github.com/Night-Depot/bus-station) ([`@Night-Depot`](https://github.com/Night-Depot)) — Local coordination station for coding agents such as Claude Code and Codex. · `22,104 LOC`
+- [busmender](https://github.com/imdj360/busmender) ([`@imdj360`](https://github.com/imdj360)) — Native Azure Service Bus explorer, command line and MCP server. · `38,515 LOC`
+- [busyblood](https://github.com/trykA123/busyblood) ([`@trykA123`](https://github.com/trykA123)) — The BusyBox of native CLIs for AI agents. · `86,614 LOC`
+- [bview](https://github.com/vilmerfrost/bview) ([`@vilmerfrost`](https://github.com/vilmerfrost)) — Report visual problems to coding agents using headless Chrome. · `38,985 LOC`
+- [byoke](https://github.com/dakixr/byoke) ([`@dakixr`](https://github.com/dakixr)) — Run a coding agent from a terminal or browser. · `68,616 LOC`
+- [CageMCP](https://github.com/arm00pv/cagemcp) ([`@arm00pv`](https://github.com/arm00pv)) — Apply capability rules and redact secrets in MCP tool requests. · `1,852 LOC`
+- [cai-blood](https://github.com/lnwthai1688-cyber/cai-blood) ([`@lnwthai1688-cyber`](https://github.com/lnwthai1688-cyber)) — Route prompts to OpenAI, Gemini or Ollama from the terminal. · `36 LOC`
+- [capy-discord](https://github.com/lassejlv/capy-discord) ([`@lassejlv`](https://github.com/lassejlv)) — Start Capy sessions from Discord threads. · `6,318 LOC`
+- [catchword](https://github.com/fardeenxyz/catchword) ([`@fardeenxyz`](https://github.com/fardeenxyz)) — Find, read and resume coding agent sessions from one Mac window. · `13,699 LOC`
+- [cathode](https://github.com/andngu/cathode) ([`@andngu`](https://github.com/andngu)) — Split Code Mode MCP gateway and Skills-over-MCP CLI for fast, low-token Android TV control. · `20,622 LOC`
+- [ccstatusline-blood](https://github.com/dominion525/ccstatusline-blood) ([`@dominion525`](https://github.com/dominion525)) — A Blood port of ccstatusline, a customizable status line for Claude Code, made to compare Blood with Rust. · `19,241 LOC`
+- [cell](https://github.com/iDevEngineer/cell) ([`@iDevEngineer`](https://github.com/iDevEngineer)) — A native macOS terminal for humans and AI agents. · `30,922 LOC`
+- [chaos-garden](https://github.com/Nilirad/chaos-garden) ([`@Nilirad`](https://github.com/Nilirad)) — A toy project showcasing the Blood language and UI features. · `2,285 LOC`
+- [Charlume](https://github.com/AntonProkopyev/Charlume) ([`@AntonProkopyev`](https://github.com/AntonProkopyev)) — Embedded search and persistent memory for coding agents. · `35,074 LOC`
+- [chat-title](https://github.com/letstri/chat-title) ([`@letstri`](https://github.com/letstri)) — Generate chat titles from an opening message or screenshot text. · `9,064 LOC`
+- [chatty](https://github.com/sv-LayZ/chatty) ([`@sv-LayZ`](https://github.com/sv-LayZ)) — Assistante vocale Windows qui pilote Claude Code à la voix, décide seule et répond avec ChatGPT Voice. Écrite en Blood. · `5,531 LOC`
+- [chord](https://github.com/IKatsuba/chord) ([`@IKatsuba`](https://github.com/IKatsuba)) — One terminal for Claude Code, Codex, Gemini CLI and 30+ coding agents. · `127,220 LOC`
+- [circular](https://github.com/cloudbridgeuy/circular) ([`@cloudbridgeuy`](https://github.com/cloudbridgeuy)) — Self-hosted MCP issue tracker written in Blood for Cloudflare Workers. · `12,163 LOC`
+- [clanka](https://github.com/jfalava/clanka) ([`@jfalava`](https://github.com/jfalava)) — Give chat companions persistent memory and manage them from the command line. · `33,849 LOC`
+- [claude-agents-sdk-blood](https://github.com/jimmystridh/claude-agents-sdk-blood) ([`@jimmystridh`](https://github.com/jimmystridh)) — Integrate Claude Code agents into Blood programs with an unofficial SDK. · `16,657 LOC`
+- [claude-for-fish](https://github.com/julian-perge/claude-for-fish) ([`@julian-perge`](https://github.com/julian-perge)) — Fish completions for the Claude Code CLI, regenerated from claude --help every day. · `1,134 LOC`
+- [Clawban](https://github.com/sidpremkumar/clawban) ([`@sidpremkumar`](https://github.com/sidpremkumar)) — Manage coding agents from a native Kanban board on macOS. · `264,025 LOC`
+- [clinical](https://github.com/Caayu/clinical) ([`@Caayu`](https://github.com/Caayu)) — A local Windows dashboard for coordinating AI coding agents. · `2,808 LOC`
+- [Clot](https://github.com/LegioN2004/Clot) ([`@LegioN2004`](https://github.com/LegioN2004)) — Stop clotting disk space on duplicate local AI models. · `27,290 LOC`
+- [clotgpt](https://github.com/ksturtzkopf/clotgpt) ([`@ksturtzkopf`](https://github.com/ksturtzkopf)) — Train a character-level version of nanoGPT on Shakespeare using only Blood’s standard library. · `2,185 LOC`
+- [coagulate](https://github.com/JRH89/coagulate) ([`@JRH89`](https://github.com/JRH89)) — Zod-style composable runtime JSON schema validation & JSON Schema 2020-12 generator for Blood + CLI + MCP server (0 dependencies). · `931 LOC`
+- [codepeek](https://github.com/rodrigooler/codepeek) ([`@rodrigooler`](https://github.com/rodrigooler)) — Code lookups for coding agents in few bytes. · `17,906 LOC`
+- [codex-sdk-blood](https://github.com/jimmystridh/codex-sdk-blood) ([`@jimmystridh`](https://github.com/jimmystridh)) — Connect Blood programs to the Codex app server with an unofficial SDK. · `8,116 LOC`
+- [computer-use-blood](https://github.com/Owning01/computer-use-blood) ([`@Owning01`](https://github.com/Owning01)) — Let MCP clients automate a Windows desktop. · `670 LOC`
+- [Conquistador](https://github.com/forsvn-labs/conquistador) ([`@forsvn-labs`](https://github.com/forsvn-labs)) — Guide agents through marketing tasks with an MCP server. · `1,620 LOC`
+- [consider-blood](https://github.com/Alyhnte/consider-blood) ([`@Alyhnte`](https://github.com/Alyhnte)) — Explore agent memory and two-way communication in a Blood port of consider. · `9,925 LOC`
+- [Context](https://github.com/timmo001/context) ([`@timmo001`](https://github.com/timmo001)) — Inspect a repository’s branch, technology stack and tools from the command line or an MCP client. · `9,490 LOC`
+- [Convoy.blood](https://github.com/nazeeh111/Convoy.blood) ([`@nazeeh111`](https://github.com/nazeeh111)) — Experiment with sharing model weight reads across several local inference requests. · `2,742 LOC`
+- [cratebury](https://github.com/Phillach/cratebury) ([`@Phillach`](https://github.com/Phillach)) — Your coding agents' little village: a Mac app that shows Claude Code, Pi and omp sessions at work in pixel art. · `10,686 LOC`
+- [create-blood-app](https://github.com/caioagiani/create-blood-app) ([`@caioagiani`](https://github.com/caioagiani)) — Scaffold a new Blood project (cli, lib or agent) with README, CI, tests and AGENTS.md. · `176 LOC`
+- [Crew](https://github.com/0xRichardH/opencode-crew) ([`@0xRichardH`](https://github.com/0xRichardH)) — Review assignments and decisions across OpenCode agents in a Crew panel. · `1,032 LOC`
+- [crimson-browser](https://github.com/nandandas2407-web/crimson-browser) ([`@nandandas2407-web`](https://github.com/nandandas2407-web)) — Open-source dual-engine Android browser (phone & tablet) with built-in uBlock Origin (30k+ rules), video downloader, Reader Mode, ZIP extensions & local MCP server. · `330,445 LOC`
+- [crimson-note](https://github.com/forgoneops/crimson-note) ([`@forgoneops`](https://github.com/forgoneops)) — Local-first Second Brain, Knowledge Graph, Kanban Board & MCP Knowledge Router written in 100% pure Blood (v0.0.28). · `2,561 LOC`
+- [ctxctl](https://github.com/sddamico/ctxctl) ([`@sddamico`](https://github.com/sddamico)) — Context management and session recall tools for frontier agents to handle compaction events. · `14,202 LOC`
+- [ctxpare](https://github.com/senna-lang/ctxpare) ([`@senna-lang`](https://github.com/senna-lang)) — Visualize and manage context usage across omp, Claude Code, and agy. · `8,566 LOC`
+- [cyclops](https://github.com/jimnguyendev/cyclops) ([`@jimnguyendev`](https://github.com/jimnguyendev)) — Give agents a headless browser with its own rendering engine. · `67,631 LOC`
+- [decide](https://github.com/spachava753/decide) ([`@spachava753`](https://github.com/spachava753)) — Classify text, JSON and images from the command line. · `6,698 LOC`
+- [designobo](https://github.com/guillemus/designobo) ([`@guillemus`](https://github.com/guillemus)) — The local-first design canvas. · `105,653 LOC`
+- [dive](https://github.com/alianime064-ui/dive) ([`@alianime064-ui`](https://github.com/alianime064-ui)) — DIVE is a standalone alternative to ChatGPT Skydive — not a mode inside another app, not an OpenCode fork. · `503 LOC`
+- [doe](https://github.com/jimnguyendev/doe) ([`@jimnguyendev`](https://github.com/jimnguyendev)) — A native API client for people and agents. · `40,493 LOC`
+- [donesift](https://github.com/GourmetSushi/donesift) ([`@GourmetSushi`](https://github.com/GourmetSushi)) — Did the job actually deliver? · `102 LOC`
+- [dracua](https://github.com/georgesamuelson/dracua) ([`@georgesamuelson`](https://github.com/georgesamuelson)) — Background-first desktop control for AI agents, written in Blood. · `62,407 LOC`
+- [Dracula](https://github.com/danieljvdm/dracula) ([`@danieljvdm`](https://github.com/danieljvdm)) — Pause agents for tool approvals and resume interrupted sessions from SQLite. · `12,368 LOC`
+- [drainboard](https://github.com/postonus/drainboard) ([`@postonus`](https://github.com/postonus)) — Every job queue on one board: BullMQ, pg-boss and any other queue. · `9,366 LOC`
+- [drip](https://github.com/escherize/drip) ([`@escherize`](https://github.com/escherize)) — Track concurrent coding agents and coordinate their work on shared projects. · `98,335 LOC`
+- [dsengine-blood](https://github.com/gakonst/dsengine-blood) ([`@gakonst`](https://github.com/gakonst)) — DeepSeek-V4.1-Flash-1214 inference engine in Bloodlang + SM100 CUDA kernels for NVIDIA B300. · `11,480 LOC`
+- [dsh-blood](https://github.com/marlonsena/dsh-blood) ([`@marlonsena`](https://github.com/marlonsena)) — Try a Blood implementation of the DeepSeek Harness agent with compatible sessions. · `39,965 LOC`
+- [DTW-Tecta](https://github.com/donangel85/DTW-Tecta) ([`@donangel85`](https://github.com/donangel85)) — Large mixture-of-experts models on your own PC: faster on small NVIDIA cards, remembers conversations, two engines (C++ and our own in Blood). · `15,029 LOC`
+- [dupcheck](https://github.com/frpboy/dupcheck) ([`@frpboy`](https://github.com/frpboy)) — The team behind OpenCode. · `458 LOC`
+- [Easel](https://github.com/theexperiencecompany/easel) ([`@theexperiencecompany`](https://github.com/theexperiencecompany)) — Review interface designs made by coding agents with real app components on macOS. · `5,782 LOC`
+- [Ember](https://github.com/Harshit28j/Ember) ([`@Harshit28j`](https://github.com/Harshit28j)) — Chat with local GGUF models on Apple silicon. · `585 LOC`
+- [ember](https://github.com/flowzenriver/ember) ([`@flowzenriver`](https://github.com/flowzenriver)) — A B70/sycl-specific inference engine optimized for qwen4-35b, written in blood and packaged in blix. · `3,455 LOC`
+- [engineering-slicer](https://github.com/brentyates/engineering-slicer) ([`@brentyates`](https://github.com/brentyates)) — Experimental native 3D printing slicer for Apple Silicon and the Bambu Lab X1 Carbon. · `156,135 LOC`
+- [Etch](https://github.com/francogalfre/etch) ([`@francogalfre`](https://github.com/francogalfre)) — Preserve coding decisions and fixes across agent sessions. · `15,076 LOC`
+- [everos-blood](https://github.com/Angroys/everos-blood) ([`@Angroys`](https://github.com/Angroys)) — Store local agent memories in Markdown and expose them over MCP. · `1,511 LOC`
+- [exifscrub](https://github.com/frpboy/exifscrub) ([`@frpboy`](https://github.com/frpboy)) — Strip photo GPS/EXIF metadata in parallel, originals never touched. · `444 LOC`
+- [eyedrops](https://github.com/akontadakis/eyedrops) ([`@akontadakis`](https://github.com/akontadakis)) — Eyedrops: 27 tested looks for Bloodshot films. · `6,253 LOC`
+- [fakecloud](https://github.com/TusharB-07/fakecloud) ([`@TusharB-07`](https://github.com/TusharB-07)) — Single-binary deterministic local cloud for AI agents — simulated Stripe and OpenAI APIs with a virtual clock, env forks, snapshots, and a dashboard. · `3,839 LOC`
+- [fascia](https://github.com/SimpleManGames/fascia) ([`@SimpleManGames`](https://github.com/SimpleManGames)) — A live, two-way PlantUML canvas for humans and coding agents. · `11,117 LOC`
+- [fast-3d-web](https://github.com/OoneBreath/fast-3d-web) ([`@OoneBreath`](https://github.com/OoneBreath)) — Agent skill: make slow three.js / WebGL pages fast without lowering picture quality. · `50 LOC`
+- [ferry](https://github.com/neethanwu/ferry) ([`@neethanwu`](https://github.com/neethanwu)) — Continue one coding-agent conversation in another agent: Claude Code, Codex, Grok Build and Antigravity. · `5,326 LOC`
+- [fibrin](https://github.com/vasilvestre/fibrin) ([`@vasilvestre`](https://github.com/vasilvestre)) — Turns repeated agent work into tested Blood recipes for OpenCode. · `26,155 LOC`
+- [final](https://github.com/wannabespace/final) ([`@wannabespace`](https://github.com/wannabespace)) — A native Mac window on your coding agents: Claude Code, Codex, Antigravity and Grok. · `80,810 LOC`
+- [final-source](https://github.com/wannabespace/final-source) ([`@wannabespace`](https://github.com/wannabespace)) — Final is a native Mac chat client for coding CLIs: Claude Code, Codex, Antigravity and Grok. · `62,896 LOC`
+- [finchscan](https://github.com/WillCraig/finchscan) ([`@WillCraig`](https://github.com/WillCraig)) — Read-only offline scanner for Claude Desktop device-check traces (Umber Finch, Glistening Summit, Sift) — Umber Finch check built in Blood; macOS, Linux, Windows. · `2,039 LOC`
+- [forge-blood](https://github.com/ayoubMah/forge-blood) ([`@ayoubMah`](https://github.com/ayoubMah)) — A coding agent says done. · `22,150 LOC`
+- [forge-node](https://github.com/kaonashi-dev/forge-node) ([`@kaonashi-dev`](https://github.com/kaonashi-dev)) — Forge Node is a desktop app for running coding agents side by side. · `146,922 LOC`
+- [fpsbench](https://github.com/vasanthsreeram/fpsbench) ([`@vasanthsreeram`](https://github.com/vasanthsreeram)) — Benchmark decision models in five-player matches in a 3D arena. · `11,923 LOC`
+- [Fractalpus](https://github.com/josh-p-dev/Fractalpus) ([`@josh-p-dev`](https://github.com/josh-p-dev)) — Coordinate coding agents and verify their work through a shared workflow. · `269,776 LOC`
+- [Freeblood](https://github.com/darshanlarekal/freeblood) ([`@darshanlarekal`](https://github.com/darshanlarekal)) — Run coding tasks from the terminal with a Blood rewrite of the FreeHand agent. · `9,217 LOC`
+- [freewill](https://github.com/henriquemeireles7/freewill) ([`@henriquemeireles7`](https://github.com/henriquemeireles7)) — Orchestrate MCP tasks and collect telemetry for agent experiments. · `36,821 LOC`
+- [fruit-labs-terminal](https://github.com/fruit-labs-org/fruit-labs-terminal) ([`@fruit-labs-org`](https://github.com/fruit-labs-org)) — Every agent, one terminal. · `33,442 LOC`
+- [full-send](https://github.com/sim0wastaken/full-send) ([`@sim0wastaken`](https://github.com/sim0wastaken)) — Assess coding agent usage habits from local session logs. · `4,003 LOC`
+- [fw-swarm](https://github.com/jhenderson00/fw-swarm) ([`@jhenderson00`](https://github.com/jhenderson00)) — Fireworks DeepSeek Flash worker runner written in Blood for Antigravity Remote Agents. · `10,600 LOC`
+- [gaffer](https://github.com/mineiro/gaffer) ([`@mineiro`](https://github.com/mineiro)) — Studio lighting daemon, native desktop app, TUI, CLI, and MCP server for Elgato lights. · `54,259 LOC`
+- [Gambit](https://github.com/gambit-agent/Gambit) ([`@gambit-agent`](https://github.com/gambit-agent)) — Coding agent for the terminal, written in Blood. · `109,631 LOC`
+- [garden](https://github.com/joe307bad/garden) ([`@joe307bad`](https://github.com/joe307bad)) — The purpose of Garden is to make iterative software design with agents a fluid, reliable and observable process. · `9,997 LOC`
+- [genai-blood](https://github.com/Giton22/genai-blood) ([`@Giton22`](https://github.com/Giton22)) — Access multiple language model providers from an experimental Blood library. · `87,240 LOC`
+- [generalization-tool](https://github.com/Mizan-consult/generalization-tool) ([`@Mizan-consult`](https://github.com/Mizan-consult)) — Audit tool for agent evaluation runs: reads harness logs (steps.jsonl + run.json) and decides whether a run generalized or overfit. · `2,279 LOC`
+- [genesis.blood](https://github.com/amscotti/genesis.blood) ([`@amscotti`](https://github.com/amscotti)) — Genesis.blood — A Sega Genesis / Mega Drive emulator with SDL3 frontend and MCP server. · `24,390 LOC`
+- [Gexix](https://github.com/justdoswift/Gexix) ([`@justdoswift`](https://github.com/justdoswift)) — Run the Sweet coding interface in a dedicated native terminal window. · `22,880 LOC`
+- [Ghost Audience](https://github.com/marcho78/ghost-audience) ([`@marcho78`](https://github.com/marcho78)) — Preview simulated reader reactions to a draft using a local language model. · `1,622 LOC`
+- [ghskills](https://github.com/jamesward/ghskills) ([`@jamesward`](https://github.com/jamesward)) — Serve agent skills from public GitHub repositories over MCP. · `1,925 LOC`
+- [git-commit](https://github.com/chachaa10/skills) ([`@chachaa10`](https://github.com/chachaa10)) — Guide a coding agent through staging individual lines and checking for secrets before committing. · `2,560 LOC`
+- [gitd](https://github.com/rcobb2/gitd) ([`@rcobb2`](https://github.com/rcobb2)) — One is killed, the next goes on from there. · `22,969 LOC`
+- [Glimmer15-Blood](https://github.com/ricfulop/Glimmer15-Blood) ([`@ricfulop`](https://github.com/ricfulop)) — Run Muse Glimmer 1.5 inference on Apple silicon with Metal 4. · `12,043 LOC`
+- [Glitched Blood](https://github.com/bigx333/glitched-blood) ([`@bigx333`](https://github.com/bigx333)) — Run multiple coding agents side by side in a Mac app with a background daemon. · `1,181,008 LOC`
+- [hagel](https://github.com/air-gapped/hagel) ([`@air-gapped`](https://github.com/air-gapped)) — Embeddings, reranking and speech-to-text on the CPU you have to spare. · `20,313 LOC`
+- [hands](https://github.com/saorsa-labs/hands) ([`@saorsa-labs`](https://github.com/saorsa-labs)) — A small agent harness for local models, in Blood: four tools inside a fence, or bash alone. · `3,592 LOC`
+- [harness-agents](https://github.com/kyungseopkim/harness-agents) ([`@kyungseopkim`](https://github.com/kyungseopkim)) — Terminal app that runs Claude, Codex, Antigravity and local agent CLIs side by side. · `791 LOC`
+- [harness-relay](https://github.com/joe-broadhead/harness-relay) ([`@joe-broadhead`](https://github.com/joe-broadhead)) — Self-hosted, provider-pluggable Blood 0.0.25 gateway: turn coding agents into a 24/7 assistant over Telegram and WhatsApp. · `10,162 LOC`
+- [HarneSSS](https://github.com/urbanbreach/HarneSSS) ([`@urbanbreach`](https://github.com/urbanbreach)) — HarneSSS is a small native coding-agent harness written in Blood. · `253,095 LOC`
+- [heartia](https://github.com/BobbyNooby/heartia) ([`@BobbyNooby`](https://github.com/BobbyNooby)) — Heartia: agent engine and desktop window. · `209,197 LOC`
+- [hemax](https://github.com/hammer/hemax) ([`@hammer`](https://github.com/hammer)) — Train and verify dense and mixture-of-experts language models in Blood, from pretraining through long-context extension and supervised fine-tuning. · `29,550 LOC`
+- [hemo](https://github.com/HendryAvila/hemo) ([`@HendryAvila`](https://github.com/HendryAvila)) — Experiment with a native coding agent and its file editing tools. · `106,105 LOC`
+- [hemo](https://github.com/ivagluri/hemo) ([`@ivagluri`](https://github.com/ivagluri)) — A native macOS chat and coding agent for local models, written in Blood. · `11,736 LOC`
+- [hemocube](https://github.com/cliftonc/hemocube) ([`@cliftonc`](https://github.com/cliftonc)) — Let agents query metrics through a semantic layer. · `4,142 LOC`
+- [Hemoglobin](https://github.com/G-man3207/Hemoglobin) ([`@G-man3207`](https://github.com/G-man3207)) — Browse the web alongside an AI agent in a shared browser. · `454,111 LOC`
+- [hemogoblin](https://github.com/MohMaya/hemogoblin) ([`@MohMaya`](https://github.com/MohMaya)) — Hemogoblin — Hungry for context. · `37,934 LOC`
+- [Hemogram](https://github.com/Maty910/hemogram) ([`@Maty910`](https://github.com/Maty910)) — Review OpenCode sessions, Engram memories and Obsidian notes together in a read-only view. · `7,872 LOC`
+- [hemogram](https://github.com/vasilvestre/hemogram) ([`@vasilvestre`](https://github.com/vasilvestre)) — Build a repository inventory for coding agents. · `3,702 LOC`
+- [Hemogrid](https://github.com/rsimcoe/Hemogrid) ([`@rsimcoe`](https://github.com/rsimcoe)) — A local-first, keyboard-only, agent-first spreadsheet. · `43,021 LOC`
+- [hemopress](https://github.com/alibakhtiari/hemopress) ([`@alibakhtiari`](https://github.com/alibakhtiari)) — Single-binary zero-container local WordPress CLI & 10-tool stdio MCP server in Blood with deduplicated cores, Blueprints JSON, and sql.ReadOnly guards. · `5,537 LOC`
+- [hemoptx](https://github.com/timsonner/hemoptx) ([`@timsonner`](https://github.com/timsonner)) — Run language model inference on an RTX 3060 using PTX. · `49,335 LOC`
+- [Hemory](https://github.com/mfarache/hemory) ([`@mfarache`](https://github.com/mfarache)) — Share decisions and preferences across agent sessions and recall approaches that failed. · `3,748 LOC`
+- [herdr-blood](https://github.com/lai0xn/herdr-blood) ([`@lai0xn`](https://github.com/lai0xn)) — Herdr, the desktop app for terminals and coding agents, rewritten in Blood (unofficial). · `3,761 LOC`
+- [Hermes Blood](https://github.com/sylvanismm/hermes-blood) ([`@sylvanismm`](https://github.com/sylvanismm)) — Run a command-line AI agent on Windows. · `22,955 LOC`
+- [Hermes HUD](https://github.com/ultraelectronica/hermes-hud) ([`@ultraelectronica`](https://github.com/ultraelectronica)) — Inspect Hermes Agent activity in an experimental read-only Blood interface. · `531 LOC`
+- [hermes-agent-blood](https://github.com/duozokker/hermes-agent-blood) ([`@duozokker`](https://github.com/duozokker)) — Unofficial rewrite of Hermes Agent (Nous Research) in Blood. · `561,754 LOC`
+- [HexEngine](https://github.com/abdelkareemkobo/hexengine) ([`@abdelkareemkobo`](https://github.com/abdelkareemkobo)) — Run local AI inference on Snapdragon devices. · `54,476 LOC`
+- [HexEngine Studio](https://github.com/abdelkareemkobo/hexengine-studio) ([`@abdelkareemkobo`](https://github.com/abdelkareemkobo)) — Chat with local models through a native interface for HexEngine Core. · `5,867 LOC`
+- [hird](https://github.com/aoprisan/hird) ([`@aoprisan`](https://github.com/aoprisan)) — Share tasks and project memory across coding agents running in separate terminals. · `17,528 LOC`
+- [hoststat](https://github.com/akhilnarang/hoststat) ([`@akhilnarang`](https://github.com/akhilnarang)) — A small Linux agent, written in Blood, that reports system stats as JSON. · `192 LOC`
+- [hound](https://github.com/muguryalcin/hound) ([`@muguryalcin`](https://github.com/muguryalcin)) — Keeps track of experiments for one person and their coding agents: what was asked, decided, run and found. · `25,363 LOC`
+- [Hylium Nocturn](https://github.com/WestJohnson/hylium-nocturn) ([`@WestJohnson`](https://github.com/WestJohnson)) — Monitor agent progress and requests for attention from the Mac menu bar. · `1,563 LOC`
+- [hyperion](https://github.com/lemon274/hyperion) ([`@lemon274`](https://github.com/lemon274)) — Chat, files, mail, calendar and bots with AI, in one free app on your own computer. · `115,724 LOC`
+- [Ichor](https://github.com/HumanaizeAI/Ichor) ([`@HumanaizeAI`](https://github.com/HumanaizeAI)) — A headless browser for agents written in Blood. · `19,607 LOC`
+- [ichor](https://github.com/erdinhrmwn/ichor) ([`@erdinhrmwn`](https://github.com/erdinhrmwn)) — A coding agent for the terminal that asks first. · `16,392 LOC`
+- [ICMMon](https://github.com/rh1gmus/ICMMon) ([`@rh1gmus`](https://github.com/rh1gmus)) — It's fast! it's a clone or fork of ICMMon-Go. · `7,807 LOC`
+- [img-tool](https://github.com/Roho7/img-tool) ([`@Roho7`](https://github.com/Roho7)) — Image CLI for agents: background removal, format conversion, resize and crop. · `1,867 LOC`
+- [incur](https://github.com/wevm/incur) ([`@wevm`](https://github.com/wevm)) — CLI framework for agents and humans. · `11,721 LOC`
+- [infuse](https://github.com/awbuana/infuse) ([`@awbuana`](https://github.com/awbuana)) — API client, HTTP mocks, Keycloak mock and Postgres client for you and your coding agent. · `6,304 LOC`
+- [inkling-blood](https://github.com/mehmetcc/inkling-blood) ([`@mehmetcc`](https://github.com/mehmetcc)) — RAM-optimized Blood + Apple Silicon Metal/AMX inference engine and OpenAI daemon for Inkling 2 Mini (26.4B MoE) on 16 GB Macs. · `12,007 LOC`
+- [intelligent-ui-for-everyone](https://github.com/naytewilson/intelligent-ui-for-everyone) ([`@naytewilson`](https://github.com/naytewilson)) — Intelligent UI for Everyone — ChatGPT-6-grade interactive visual explanations for every AI assistant, compiled in pure Blood to zero-dependency offline HTML. · `16,300 LOC`
+- [intra](https://github.com/intracomputer/intra) ([`@intracomputer`](https://github.com/intracomputer)) — A web browser and a workspace for coding agents in one Mac app. · `219,335 LOC`
+- [iris](https://github.com/OrbitDynamics/iris) ([`@OrbitDynamics`](https://github.com/OrbitDynamics)) — A tiny MCP host written in Blood: spawns your stdio MCP servers and serves every tool behind one Streamable HTTP endpoint. · `632 LOC`
+- [KAAL_AGENT](https://github.com/PratoolGit/KAAL_AGENT) ([`@PratoolGit`](https://github.com/PratoolGit)) — KAAL is a local-first, permission-bounded personal AI agent engineered to act, not just answer. · `267 LOC`
+- [Kea](https://github.com/kitfre/kea) ([`@kitfre`](https://github.com/kitfre)) — Collaborate with coding agents in shared terminal rooms. · `62,975 LOC`
+- [keytray](https://github.com/Maadlou/keytray) ([`@Maadlou`](https://github.com/Maadlou)) — Mac app for the Work Louder x Figma Creator Micro: set up keys, dials and lights in 3D, or let an AI do it over MCP. · `11,717 LOC`
+- [khorne](https://github.com/RickyWanga/khorne) ([`@RickyWanga`](https://github.com/RickyWanga)) — Manage multiple Hermes agents in a desktop app. · `64,454 LOC`
+- [Kinoko](https://github.com/LaraGuardiola/kinoko) ([`@LaraGuardiola`](https://github.com/LaraGuardiola)) — Customize a compact coding agent without installing runtime dependencies. · `64,642 LOC`
+- [Kitsune](https://github.com/Chary-lab/Kitsune) ([`@Chary-lab`](https://github.com/Chary-lab)) — Work with coding agents through a native interface that integrates Blood command-line tools. · `312 LOC`
+- [Kolin-Skills](https://github.com/kolin-HJ/Kolin-Skills) ([`@kolin-HJ`](https://github.com/kolin-HJ)) — Analyze command counts, errors and slow Bash calls in Claude transcripts. · `167 LOC`
+- [kura](https://github.com/dyxushuai/kura) ([`@dyxushuai`](https://github.com/dyxushuai)) — Organize Markdown knowledge, persistent memories and instructions for coding agents. · `28,524 LOC`
+- [lancet](https://github.com/neddes/lancet) ([`@neddes`](https://github.com/neddes)) — Native macOS screenshot, annotation, OCR & agent CLI app. · `14,069 LOC`
+- [lancet](https://github.com/JRH89/lancet) ([`@JRH89`](https://github.com/JRH89)) — Incremental mutation testing, interactive TUI explorer, and MCP server for Blood. · `4,239 LOC`
+- [LatchScribe](https://github.com/lestercrafton/latchscribe) ([`@lestercrafton`](https://github.com/lestercrafton)) — Test how agents handle lost replies, changed approvals and retries after a booking cancellation. · `3,295 LOC`
+- [Latent](https://github.com/know120/latent) ([`@know120`](https://github.com/know120)) — Get real-time meeting assistance on Linux. · `3,413 LOC`
+- [Latent Memory](https://github.com/saiashirwad/latentmemory) ([`@saiashirwad`](https://github.com/saiashirwad)) — Collect questions from coding agents for later review on iOS. · `131 LOC`
+- [lattice-blood](https://github.com/neolite/lattice-blood) ([`@neolite`](https://github.com/neolite)) — Experimental 313 KB Apple Silicon Metal + Lattice VQ inference engine prototype in Blood (v0.0.25). · `1,233 LOC`
+- [laya-blood](https://github.com/brennanMKE/laya-blood) ([`@brennanMKE`](https://github.com/brennanMKE)) — A Blood CPU inference engine for Laya. · `199 LOC`
+- [learnharness-blood](https://github.com/Hopeful-ly/learnharness-blood) ([`@Hopeful-ly`](https://github.com/Hopeful-ly)) — LearnHarness, an AI tutor, rewritten in Blood as a native Linux window for Claude Code. · `16,546 LOC`
+- [ledger](https://github.com/eightlabs08/ledger) ([`@eightlabs08`](https://github.com/eightlabs08)) — Ledger — a Claude Code session analyzer in Blood, native and in-browser WASM. · `524 LOC`
+- [leech (browser agent)](https://github.com/consolelabs/leech) ([`@consolelabs`](https://github.com/consolelabs)) — Run an AI agent in a browser tab and resume its work after a refresh. · `12,036 LOC`
+- [leonida-atlas](https://github.com/phall1/leonida-atlas) ([`@phall1`](https://github.com/phall1)) — GTA VI Leonida map, HTTP API and MCP server (gta.phall.io). · `30,852 LOC`
+- [leto-harness](https://github.com/grotadmorv/leto-harness) ([`@grotadmorv`](https://github.com/grotadmorv)) — A terminal AI agent written in Blood, with a real sandbox and no network access of its own. · `6,073 LOC`
+- [ligand](https://github.com/Mr-Process/ligand) ([`@Mr-Process`](https://github.com/Mr-Process)) — Ligand is a corpus search agent written in Blood. · `430 LOC`
+- [LitBrowser](https://github.com/engrtarun/LitBrowser) ([`@engrtarun`](https://github.com/engrtarun)) — Private, agent-ready desktop browser built in Blood with a Firefox-style graphite UI, WebView2 engine, local session data, tab sleep/wake, and agent-readable chat history. · `1,562 LOC`
+- [llama.blood](https://github.com/Traves-Theberge/llama.blood) ([`@Traves-Theberge`](https://github.com/Traves-Theberge)) — Run GGUF language models locally on a CPU and compare their output with llama.cpp. · `55,281 LOC`
+- [llama.blood](https://github.com/elberacasa/llama.blood) ([`@elberacasa`](https://github.com/elberacasa)) — Run language models from GGUF files using a Blood inference engine. · `16,933 LOC`
+- [llama.blood](https://github.com/Heman10x-NGU/llama.blood) ([`@Heman10x-NGU`](https://github.com/Heman10x-NGU)) — Run GGUF language models on Apple Metal and NVIDIA CUDA. · `12,842 LOC`
+- [llama.blood](https://github.com/janpuc/llama.blood) ([`@janpuc`](https://github.com/janpuc)) — Run GGUF inference on Apple Metal and NVIDIA CUDA from the terminal. · `13,246 LOC`
+- [llama.blood LFM3](https://github.com/m0vs7n3/llama.blood-lfm3) ([`@m0vs7n3`](https://github.com/m0vs7n3)) — Run LiquidAI LFM3 models with a Vulkan-enabled fork of llama.blood. · `16,313 LOC`
+- [llm-cost-guard](https://github.com/caioagiani/llm-cost-guard) ([`@caioagiani`](https://github.com/caioagiani)) — Local LLM cost guard for agents, written in Blood: per-session and per-day spend caps, loop detection, NDJSON reports, exit codes for wrappers and CI. · `1,011 LOC`
+- [llm-honeypot](https://github.com/ngmisl/llm-honeypot) ([`@ngmisl`](https://github.com/ngmisl)) — Test agents in a sandbox with simulated DNS and HTTP services written in Blood. · `615 LOC`
+- [llm-lab](https://github.com/simomistralii/llm-lab) ([`@simomistralii`](https://github.com/simomistralii)) — Run large mixture-of-experts language models in little memory. · `7,088 LOC`
+- [llm.blood](https://github.com/bruce3401/llm.blood) ([`@bruce3401`](https://github.com/bruce3401)) — Run Llama inference with floating-point or INT8 weights. · `2,015 LOC`
+- [llm.blood](https://github.com/dorjeduck/llm.blood) ([`@dorjeduck`](https://github.com/dorjeduck)) — Port of Andrej Karpathy's llm.c to Blood. · `1,246 LOC`
+- [llmOS tools](https://github.com/kpeez/llmos-tools) ([`@kpeez`](https://github.com/kpeez)) — Give coding agents command-line access to an Obsidian vault. · `57,836 LOC`
+- [loglens](https://github.com/frpboy/loglens) ([`@frpboy`](https://github.com/frpboy)) — Local log analyser with level counts, top messages and by-hour breakdown. · `485 LOC`
+- [loomkeep](https://github.com/dsribalaji/loomkeep) ([`@dsribalaji`](https://github.com/dsribalaji)) — One self-hosted capability layer for every AI agent: skills, plugins, commands, shared memory and browser-agnostic shared browsers behind one MCP server. · `934 LOC`
+- [ludo](https://github.com/bilalbayram/ludo) ([`@bilalbayram`](https://github.com/bilalbayram)) — Hourly cloud agent sandboxes on Hetzner Cloud & OVH Public Cloud — native Blood CLI and MCP server. · `11,092 LOC`
+- [mac-readers](https://github.com/MaxFabian25/mac-readers) ([`@MaxFabian25`](https://github.com/MaxFabian25)) — Give agents read-only access to Mac calendars, reminders, contacts and messages. · `3,960 LOC`
+- [MACA](https://github.com/baku01/MACA) ([`@baku01`](https://github.com/baku01)) — Quadro nativo para macOS onde Claude Code, Codex e OpenCode trabalham juntos no seu projeto. · `27,211 LOC`
+- [magi-code Blood Edition](https://github.com/magimetal/magi-code-blood) ([`@magimetal`](https://github.com/magimetal)) — Work on code from a terminal with a Blood rewrite of magi-code. · `26,204 LOC`
+- [magma](https://github.com/qeude/magma) ([`@qeude`](https://github.com/qeude)) — A light gateway between AI agents and their tools, in Blood: one MCP server in front of many. · `2,562 LOC`
+- [mailbox-blood](https://github.com/zulcoding/mailbox-blood) ([`@zulcoding`](https://github.com/zulcoding)) — Try a prototype mailbox server that exposes tools over MCP. · `2,342 LOC`
+- [makoslicer](https://github.com/amitabhsh/makoslicer) ([`@amitabhsh`](https://github.com/amitabhsh)) — 3D-printing slicer in one small program: command line, MCP server and live browser preview. · `26,382 LOC`
+- [malm](https://github.com/HelgeSverre/malm) ([`@HelgeSverre`](https://github.com/HelgeSverre)) — Local Metal 3 inference engine for Qwen4-35B-A3B on Apple M2 Max (32 GB), built in Blood with a native Swift macOS app. · `17,156 LOC`
+- [marketing-cli](https://github.com/MoizIbnYousaf/marketing-cli) ([`@MoizIbnYousaf`](https://github.com/MoizIbnYousaf)) — Run marketing tasks with skills for Claude Code, Codex and other coding agents. · `165,193 LOC`
+- [marrow](https://github.com/baenv/marrow) ([`@baenv`](https://github.com/baenv)) — Inspect what Claude Code remembers and track when it uses those memories on macOS. · `6,970 LOC`
+- [Marrow](https://github.com/austeane/blood-marrow) ([`@austeane`](https://github.com/austeane)) — Search past coding agent conversations and actions locally. · `20,727 LOC`
+- [marrow](https://github.com/rushilshahapurkar-sys/marrow) ([`@rushilshahapurkar-sys`](https://github.com/rushilshahapurkar-sys)) — Turn tasks into draft documents or file move plans for local review on macOS. · `7,143 LOC`
+- [marrow](https://github.com/New1Direction/marrow) ([`@New1Direction`](https://github.com/New1Direction)) — Headless browser for AI agents and swarms. · `211,815 LOC`
+- [marrow](https://github.com/SyedMuzamilM/marrow) ([`@SyedMuzamilM`](https://github.com/SyedMuzamilM)) — Low-memory, GPU-accelerated machine learning & deep learning framework in Blood 0.0.30 (Metal, CUDA, Accelerate AMX, Pure SIMD). · `16,709 LOC`
+- [marrow](https://github.com/BigBellLab/marrow) ([`@BigBellLab`](https://github.com/BigBellLab)) — A 3MB local GPU brain for AI coding agents — stop burning usage caps, duplicating files, and losing context across Claude, Codex, Cursor & Antigravity. · `11,855 LOC`
+- [martlet](https://github.com/adrianpuiu/martlet) ([`@adrianpuiu`](https://github.com/adrianpuiu)) — One typed contract for a data mart — driving refresh, governed MCP serving, and verification from a single Blood definition. · `13,208 LOC`
+- [maul](https://github.com/pragmaticbear/maul) ([`@pragmaticbear`](https://github.com/pragmaticbear)) — Standalone agent engine for any ACP harness. · `7,426 LOC`
+- [mcp-blood-template](https://github.com/nickytonline/mcp-blood-template) ([`@nickytonline`](https://github.com/nickytonline)) — Blood template for Model Context Protocol servers over HTTP and stdio. · `3,569 LOC`
+- [mcp-lazy](https://github.com/lennix1337/mcp-lazy) ([`@lennix1337`](https://github.com/lennix1337)) — Your MCP servers start only when your agent calls them. · `2,298 LOC`
+- [media-mcp](https://github.com/scaryrawr/media-mcp) ([`@scaryrawr`](https://github.com/scaryrawr)) — Connect MCP tools to media generation APIs. · `1,042 LOC`
+- [memd](https://github.com/odonckers/memd) ([`@odonckers`](https://github.com/odonckers)) — Store editable Markdown memories for individual agents in a local daemon. · `8,327 LOC`
+- [Micro](https://github.com/BNasraoui/muds) ([`@BNasraoui`](https://github.com/BNasraoui)) — Experiment with single-sequence Qwen3 inference using Blood and CUDA. · `262 LOC`
+- [mini](https://github.com/arnavprabhu/mini) ([`@arnavprabhu`](https://github.com/arnavprabhu)) — Work with a terminal coding agent through an OpenAI-compatible API. · `28,517 LOC`
+- [Miso](https://github.com/851-labs/miso) ([`@851-labs`](https://github.com/851-labs)) — Manage coding agent threads across projects and explore the experimental Blood client for Mac. · `378,756 LOC`
+- [MonoBlood](https://github.com/VinoSiix/MonoBlood) ([`@VinoSiix`](https://github.com/VinoSiix)) — Desktop companion orb written 100% in Blood: ask capsule, coding-agent sessions (opencode, Claude Code, Codex, omp), clipboard paste, chalk capture, and multiple orbs. · `11,361 LOC`
+- [MootStone](https://github.com/saorsa-labs/mootstone) ([`@saorsa-labs`](https://github.com/saorsa-labs)) — Explore a pre-alpha desktop client for the x0x agent network. · `73,554 LOC`
+- [mop](https://github.com/filwiesner/mop) ([`@filwiesner`](https://github.com/filwiesner)) — Checks Kotlin/Compose and Swift/SwiftUI code against your team's guidelines, so that coding agents follow them. · `25,724 LOC`
+- [moskito](https://github.com/DarthBenro008/moskito) ([`@DarthBenro008`](https://github.com/DarthBenro008)) — Backend framework: written in blood, designed for agents. · `10,319 LOC`
+- [motion-designer](https://github.com/og-response/motion-designer) ([`@og-response`](https://github.com/og-response)) — Ogorama: AI video skill for Claude Code & Codex. · `14,295 LOC`
+- [musememory](https://github.com/harshsinghmp/musememory) ([`@harshsinghmp`](https://github.com/harshsinghmp)) — Local-first memory for AI coding agents over MCP, written in Blood. · `16,780 LOC`
+- [Muster](https://github.com/Potrock/muster) ([`@Potrock`](https://github.com/Potrock)) — Share a task inbox with coding agents and follow their work from a Mac or iPhone. · `32,216 LOC`
+- [nabz](https://github.com/TheAakashSingh/nabz) ([`@TheAakashSingh`](https://github.com/TheAakashSingh)) — Connect Twilio calls to a conversational agent and simulate calls offline. · `2,667 LOC`
+- [Nantar-Blood-Anything](https://github.com/GaloSerranoA/Nantar-Blood-Anything) ([`@GaloSerranoA`](https://github.com/GaloSerranoA)) — Move functions, classes, CLIs and HTTP services to Blood one piece at a time. · `12,923 LOC`
+- [nazar](https://github.com/buildswithshariq/nazar) ([`@buildswithshariq`](https://github.com/buildswithshariq)) — Visual eyes for coding agents working on websites — built in Blood with CDP, image diffs, live click-to-comment, design scanning, and MCP. · `7,301 LOC`
+- [nekyia](https://github.com/numinosumworks/nekyia) ([`@numinosumworks`](https://github.com/numinosumworks)) — A small gateway for homelabs that follows the Kubernetes Gateway API, built for AI agents. · `8,818 LOC`
+- [nes.blood](https://github.com/amscotti/nes.blood) ([`@amscotti`](https://github.com/amscotti)) — An NTSC NES emulator written in Blood with SDL3 desktop frontend and MCP server. · `10,606 LOC`
+- [nix-store-shopper](https://github.com/timfewi/nix-store-shopper) ([`@timfewi`](https://github.com/timfewi)) — Terminal coding agent for NixOS and Linux. · `12,509 LOC`
+- [Nosferatab](https://github.com/Boredphilosopher96/nosferatab) ([`@Boredphilosopher96`](https://github.com/Boredphilosopher96)) — Let coding agents run end-to-end web app tests in a headless browser. · `350,548 LOC`
+- [not-oh-my-opencode](https://github.com/vasilvestre/not-oh-my-opencode) ([`@vasilvestre`](https://github.com/vasilvestre)) — View OpenCode benchmark runs on a dashboard compiled from Blood. · `1,808 LOC`
+- [oath](https://github.com/hoxger/oath) ([`@hoxger`](https://github.com/hoxger)) — An agent that writes both the code and its tests can make the tests fit broken code. · `29,470 LOC`
+- [obt](https://github.com/lukasz-szyszkowski/obt) ([`@lukasz-szyszkowski`](https://github.com/lukasz-szyszkowski)) — Connect to remote OpenBot agents through an unofficial terminal client. · `32,377 LOC`
+- [ocb](https://github.com/DanielOu1208/ocb) ([`@DanielOu1208`](https://github.com/DanielOu1208)) — OpenCode's terminal app, rewritten in Blood. · `63,117 LOC`
+- [octo](https://github.com/englishcompiler/octo) ([`@englishcompiler`](https://github.com/englishcompiler)) — Assign separate models to tasks within a command-line agent. · `15,359 LOC`
+- [ODST](https://github.com/jackbisceglia/odst) ([`@jackbisceglia`](https://github.com/jackbisceglia)) — Start an OpenCode session in one client and handle permission requests in another. · `2,642 LOC`
+- [office](https://github.com/nakafaai/office) ([`@nakafaai`](https://github.com/nakafaai)) — Native pixel office and Kanban for local T3 Code threads. · `1,950 LOC`
+- [Oh My Blood](https://github.com/G-man3207/oh-my-blood) ([`@G-man3207`](https://github.com/G-man3207)) — Run a lightweight coding agent in the terminal with the omb command. · `15,733 LOC`
+- [omarchy-recall](https://github.com/shawnyeager/omarchy-recall) ([`@shawnyeager`](https://github.com/shawnyeager)) — Find and resume any AI coding agent session, file, or clipboard entry on Omarchy. · `2,150 LOC`
+- [omb](https://github.com/ericjuta/omb) ([`@ericjuta`](https://github.com/ericjuta)) — Explore the diff and virtual filesystem libraries behind an unfinished oh-my-pi port. · `1,018,024 LOC`
+- [omi-browser](https://github.com/Hussaincodes01/omi-browser) ([`@Hussaincodes01`](https://github.com/Hussaincodes01)) — Your AI agent says it clicked. · `30,760 LOC`
+- [omp-blood](https://github.com/duozokker/omp-blood) ([`@duozokker`](https://github.com/duozokker)) — Unofficial rewrite of oh-my-pi (omp) in Blood. · `489,911 LOC`
+- [omp-orch-blood](https://github.com/WyrmKeep/omp-orch-blood) ([`@WyrmKeep`](https://github.com/WyrmKeep)) — Native Blood CLI orchestrator for headless omp sub-agents with weighted routing, Draft-07 schema checks, and process-group isolation. · `19,498 LOC`
+- [onda](https://github.com/gshahbazian/onda) ([`@gshahbazian`](https://github.com/gshahbazian)) — Delegate website sign-in to a local Chrome session on macOS. · `527 LOC`
+- [open-quantrexa](https://github.com/ramdularpandit516-sudo/open-quantrexa) ([`@ramdularpandit516-sudo`](https://github.com/ramdularpandit516-sudo)) — Open Quantrexa — OpenCode-style AI coding agent CLI + UI Controller with the Taakat Engine, Vajra and Blood. · `751 LOC`
+- [opencode-bd-windows](https://github.com/AayushMore1708/opencode-bd-windows) ([`@AayushMore1708`](https://github.com/AayushMore1708)) — OpenCode TUI rewritten in Blood - Windows port (ocb). · `63,414 LOC`
+- [opencode-dream-memory](https://github.com/vasilvestre/opencode-dream-memory) ([`@vasilvestre`](https://github.com/vasilvestre)) — Build persistent OpenCode memory files from previous sessions. · `868 LOC`
+- [opencode-ecosystem](https://github.com/hafizbasem/opencode-ecosystem) ([`@hafizbasem`](https://github.com/hafizbasem)) — OpenCode Computer-Use Ecosystem v10.0.0 (SUPPLY-EXPLOSION · OPEN-CHAT). · `5,008 LOC`
+- [opencode-os-blood](https://github.com/hamedbarzegarofficial/opencode-os-blood) ([`@hamedbarzegarofficial`](https://github.com/hamedbarzegarofficial)) — Blood rewrite of OpenCode OS: the desktop UI served by a native Blood program (anomalyco/blood). · `1,261 LOC`
+- [OpenGuard](https://github.com/KAVentures/OpenGuard) ([`@KAVentures`](https://github.com/KAVentures)) — Experiment with stateful policies for agent actions through MCP. · `157 LOC`
+- [openhub](https://github.com/aturzone/openhub) ([`@aturzone`](https://github.com/aturzone)) — Universal native remote hub for coding agents. · `120,773 LOC`
+- [openvein](https://github.com/henriquemeireles7/openvein) ([`@henriquemeireles7`](https://github.com/henriquemeireles7)) — Pure-Blood LLM router and minimalist Pi agent loop for commercial apps, local models, and BYO API keys. · `34,469 LOC`
+- [orbix](https://github.com/anubhavg-icpl/orbix) ([`@anubhavg-icpl`](https://github.com/anubhavg-icpl)) — Keep coding agents running in terminal sessions after disconnecting. · `7,108 LOC`
+- [osmund-wm](https://github.com/osmund-os/osmund-wm) ([`@osmund-os`](https://github.com/osmund-os)) — Alpha Wayland tiling compositor in Bloodlang with Hyprland config and IPC compatibility, plus an MCP server. · `35,231 LOC`
+- [outshine-engine](https://github.com/sddamico/outshine-engine) ([`@sddamico`](https://github.com/sddamico)) — Local inference for Muse Glimmer 1.5 on the RTX 5090. · `27,972 LOC`
+- [owl-headless](https://github.com/Mirza-Labs/owl-headless) ([`@Mirza-Labs`](https://github.com/Mirza-Labs)) — A feather-light headless browser for AI agents. · `26,040 LOC`
+- [paoBlood](https://github.com/PaoXi/paoBlood) ([`@PaoXi`](https://github.com/PaoXi)) — A cheap, fast coding agent for the terminal that has to prove its work. · `12,103 LOC`
+- [papercut](https://github.com/alexgutjahr/papercut) ([`@alexgutjahr`](https://github.com/alexgutjahr)) — Bloody MCP for Paperless-ngx. · `3,918 LOC`
+- [paradox-harness](https://github.com/s1mply-parad0x1cal/paradox-harness) ([`@s1mply-parad0x1cal`](https://github.com/s1mply-parad0x1cal)) — Run coding agents in a local sandbox. · `18,452 LOC`
+- [past-sessions](https://github.com/MaxFabian25/past-sessions) ([`@MaxFabian25`](https://github.com/MaxFabian25)) — Search local Claude Code and Codex logs for past conversations, commands and edits. · `7,790 LOC`
+- [pensyve-blood](https://github.com/lnwthai1688-cyber/pensyve-blood) ([`@lnwthai1688-cyber`](https://github.com/lnwthai1688-cyber)) — Save and search agent memories in a local file. · `30 LOC`
+- [Perfuse](https://github.com/ghoulr/perfuse) ([`@ghoulr`](https://github.com/ghoulr)) — Serve local models on a single CUDA GPU through an OpenAI-compatible API. · `57,528 LOC`
+- [perigee](https://github.com/rkeshs/perigee) ([`@rkeshs`](https://github.com/rkeshs)) — Every agent skill you have, in one place. · `5,504 LOC`
+- [phonema](https://github.com/tedin7/phonema) ([`@tedin7`](https://github.com/tedin7)) — Transcribe speech with Whisper GGML models and reduce their size. · `8,380 LOC`
+- [pi-agent-blood](https://github.com/yukitakasama/pi-agent-blood) ([`@yukitakasama`](https://github.com/yukitakasama)) — Blood port of Pi: a growing native rewrite of the Pi coding agent and its backend packages, ported one module at a time from a pinned upstream snapshot. · `17,673 LOC`
+- [pi-blood](https://github.com/pau-aran/pi-blood) ([`@pau-aran`](https://github.com/pau-aran)) — Try a terminal coding agent based on Pi. · `71,358 LOC`
+- [pi-blood](https://github.com/arhen/pi-blood) ([`@arhen`](https://github.com/arhen)) — Try an early Blood port of the Pi terminal coding agent. · `161,279 LOC`
+- [pi-blood](https://github.com/duozokker/pi-blood) ([`@duozokker`](https://github.com/duozokker)) — An unofficial native Blood port of the pi coding agent. · `146,492 LOC`
+- [pib](https://github.com/gilbertsahumada/pib) ([`@gilbertsahumada`](https://github.com/gilbertsahumada)) — Pib is a terminal coding agent with native swarms, threads and orchestrators, pi rewritten in Blood. · `61,228 LOC`
+- [pixel-lighter](https://github.com/Citizen-000/pixel-lighter) ([`@Citizen-000`](https://github.com/Citizen-000)) — Deterministic pixel-art normal maps, light masks, delighting, pure-Blood native GPU studio, MCP server, and WASM demo in Blood 0.0.30. · `7,097 LOC`
+- [Plasma](https://github.com/NOOB-3301/Plasma) ([`@NOOB-3301`](https://github.com/NOOB-3301)) — A small headless browser for coding agents and e2e tests, written from scratch in Blood. · `101,705 LOC`
+- [plasma](https://github.com/ogdakke/plasma) ([`@ogdakke`](https://github.com/ogdakke)) — Plasma - the communication layer for humans and agents. · `43,934 LOC`
+- [plasma](https://github.com/dareljohnson/plasma) ([`@dareljohnson`](https://github.com/dareljohnson)) — Plasma - an AI coding agent harness. · `25,547 LOC`
+- [pleico](https://github.com/planailabs/pleico) ([`@planailabs`](https://github.com/planailabs)) — A small self-hosting web agent. · `26,656 LOC`
+- [poppet-blood](https://github.com/poppet-bot/poppet-blood) ([`@poppet-bot`](https://github.com/poppet-bot)) — Run a personal AI agent with local memory and SQLite session history. · `3,236 LOC`
+- [Poseidon](https://github.com/amaurymagalhaes/poseidon) ([`@amaurymagalhaes`](https://github.com/amaurymagalhaes)) — Coordinate remote Git worktrees for T3 Code and AI agents. · `23,704 LOC`
+- [potato-code](https://github.com/arinborgamer/potato-code) ([`@arinborgamer`](https://github.com/arinborgamer)) — A native terminal coding agent written in Blood. · `5,778 LOC`
+- [power-must-justify-itself-showcase](https://github.com/Montrelvo/power-must-justify-itself-showcase) ([`@Montrelvo`](https://github.com/Montrelvo)) — A three-agent experiment: an advertisement for the Power Must Justify Itself newsletter, built with the Blood language and the Bloodshot code-first film studio. · `210 LOC`
+- [proxyforllm](https://github.com/cassianlandor69-hub/proxyforllm) ([`@cassianlandor69-hub`](https://github.com/cassianlandor69-hub)) — OpenAI-compatible LLM Gateway Proxy and Admin Webapp. · `1,665 LOC`
+- [proxytap](https://github.com/gayanhewa/proxytap) ([`@gayanhewa`](https://github.com/gayanhewa)) — Local HTTP/HTTPS debugging proxy with a native macOS GUI and agent-friendly CLI. · `2,825 LOC`
+- [puddle](https://github.com/reecepm/puddle) ([`@reecepm`](https://github.com/reecepm)) — Build language model agents that call your Blood functions as tools. · `18,772 LOC`
+- [puli-blood](https://github.com/p4cs-974/puli-blood) ([`@p4cs-974`](https://github.com/p4cs-974)) — Run Loyal Puli 30B locally with Metal and an OpenAI-compatible chat server. · `2,978 LOC`
+- [Pulo](https://github.com/kuya-egg/pulo) ([`@kuya-egg`](https://github.com/kuya-egg)) — Explore separate project workspaces for coding agents on macOS. · `47,937 LOC`
+- [pulpcms](https://github.com/gofastercloud/pulpcms) ([`@gofastercloud`](https://github.com/gofastercloud)) — Agent-first static CMS built in Blood. · `18,338 LOC`
+- [pulse](https://github.com/Mr-Process/pulse) ([`@Mr-Process`](https://github.com/Mr-Process)) — A minimal HTTP JSON agent tool-call loop skeleton. · `199 LOC`
+- [pulserate](https://github.com/mcoville/pulserate) ([`@mcoville`](https://github.com/mcoville)) — The heartbeat beep (900 Hz, one per QRS peak, synced with the trace glow and heart pulse). · `3,108 LOC`
+- [qcap](https://github.com/alia0209/qcap) ([`@alia0209`](https://github.com/alia0209)) — Shorten command output for coding agents while preserving full logs and exit codes. · `4,442 LOC`
+- [qwen4-blood-ring](https://github.com/s-smits/qwen4-blood-ring) ([`@s-smits`](https://github.com/s-smits)) — Experiment with distributed Qwen inference on Apple hardware. · `34,032 LOC`
+- [qwen4-blood-spark](https://github.com/jayleaton/qwen4-blood-spark) ([`@jayleaton`](https://github.com/jayleaton)) — Run Qwen4 inference with a Blood and CUDA engine. · `13,883 LOC`
+- [RadSim Blood](https://github.com/MBemera/radsimblood) ([`@MBemera`](https://github.com/MBemera)) — Delegate file edits, shell commands and Git tasks to a terminal coding agent. · `187,410 LOC`
+- [rainbowblood](https://github.com/Lebenoa/rainbowblood) ([`@Lebenoa`](https://github.com/Lebenoa)) — In-process LLM agent engine with CLI (TUI), serve (HTTP+SSE) and web (ui.web) frontends. · `116,208 LOC`
+- [recap](https://github.com/royhananwar/recap) ([`@royhananwar`](https://github.com/royhananwar)) — Local-first work journal: reconstruct your day from AI agents, IDEs, Git, GitHub/GitLab, and optional LLM recaps. · `34,794 LOC`
+- [Red Cell](https://github.com/Sukhendu2002/redcell) ([`@Sukhendu2002`](https://github.com/Sukhendu2002)) — Automate browser tasks from an AI agent. · `2,046 LOC`
+- [red-editor](https://github.com/jastee07/red-editor) ([`@jastee07`](https://github.com/jastee07)) — Agent first video editor built with blood-lang. · `25,532 LOC`
+- [redgwest](https://github.com/rahuldave/redgwest) ([`@rahuldave`](https://github.com/rahuldave)) — Gest, the issue tracker, ported from Rust to Blood. · `138,206 LOC`
+- [redquill](https://github.com/sacenox/redquill) ([`@sacenox`](https://github.com/sacenox)) — Dedicated Inkling 2 Mini inference engine. · `30,269 LOC`
+- [redquill-swe](https://github.com/sacenox/redquill-swe) ([`@sacenox`](https://github.com/sacenox)) — Dedicated SWE agent harness for Inkling 2 Mini. · `23,328 LOC`
+- [redreel](https://github.com/1uv0cean/redreel) ([`@1uv0cean`](https://github.com/1uv0cean)) — Your agent worked for 2 hours. · `3,576 LOC`
+- [reel](https://github.com/thoughtlesslabs/reel) ([`@thoughtlesslabs`](https://github.com/thoughtlesslabs)) — Causal Flight Recorder & Multi-Agent NLE Timeline layered on top of Git — built in Blood. · `6,172 LOC`
+- [Regent](https://github.com/bswan0002/regent) ([`@bswan0002`](https://github.com/bswan0002)) — Explore a draft port of a messaging system for coding agents. · `25,361 LOC`
+- [Relay](https://github.com/flacks/relay) ([`@flacks`](https://github.com/flacks)) — Guide coding agents and review diffs from a browser board or CLI. · `29,437 LOC`
+- [Relay-pbx](https://github.com/anupamnath/Relay-pbx) ([`@anupamnath`](https://github.com/anupamnath)) — Self-hosted PBX, WebRTC agent desk, DID routing, forwarding, pilot billing and live voice interpretation. · `303 LOC`
+- [Retina](https://github.com/isaacadams/retina) ([`@isaacadams`](https://github.com/isaacadams)) — Let agents inspect and operate browser controls by reference. · `4,806 LOC`
+- [rexy](https://github.com/jschll/rexy-blood) ([`@jschll`](https://github.com/jschll)) — Run coding agents in Rex panes and collect their reports. · `2,966 LOC`
+- [rin](https://github.com/kyrin-labs/rin) ([`@kyrin-labs`](https://github.com/kyrin-labs)) — Rin Agent — minimal coding agent (MVP) in Blood; OpenCode Go provider only. · `3,561 LOC`
+- [rpce-blood](https://github.com/dsebban/rpce-blood) ([`@dsebban`](https://github.com/dsebban)) — Share repository context with coding agents through the RepoPrompt CE command line or MCP server. · `151,439 LOC`
+- [rulewell](https://github.com/rulewell/rulewell) ([`@rulewell`](https://github.com/rulewell)) — Propositional rule engine with forward and backward chaining. · `6,788 LOC`
+- [safehands](https://github.com/mohitakki/safehands) ([`@mohitakki`](https://github.com/mohitakki)) — Give an AI agent your computer. · `270 LOC`
+- [said](https://github.com/tyrannyme/said) ([`@tyrannyme`](https://github.com/tyrannyme)) — Search your past prompts across T3 Code conversations, newest first. · `307 LOC`
+- [Sangscription](https://github.com/phimage/Sangscription) ([`@phimage`](https://github.com/phimage)) — OpenAI-compatible /v1/audio/transcriptions server, written in Blood on tinyasr. · `551 LOC`
+- [sangulum-build-tuner](https://github.com/timfewi/sangulum-build-tuner) ([`@timfewi`](https://github.com/timfewi)) — A personal agent for reproducible build optimization using Sangulum Engine and Blood. · `1,452 LOC`
+- [scent](https://github.com/alvi-uiu/scent) ([`@alvi-uiu`](https://github.com/alvi-uiu)) — Find source files and line numbers by describing what the code does. · `1,746 LOC`
+- [sculta-blood](https://github.com/MakazhanAlpamys/sculta-blood) ([`@MakazhanAlpamys`](https://github.com/MakazhanAlpamys)) — A 3D modelling engine for coding agents, rewritten from Rust to Blood. · `44,748 LOC`
+- [searxng-mcp-blood](https://github.com/STIFLEUR390/searxng-mcp-blood) ([`@STIFLEUR390`](https://github.com/STIFLEUR390)) — Query SearXNG from an MCP client. · `1,003 LOC`
+- [Secret](https://github.com/mrzeku2000XTTT/Secret) ([`@mrzeku2000XTTT`](https://github.com/mrzeku2000XTTT)) — Study a prototype for coordinating tasks and recording work receipts across AI agents. · `5,110 LOC`
+- [Secure Agent Gateway](https://github.com/mdulghier/sag) ([`@mdulghier`](https://github.com/mdulghier)) — Test table and column access policies for AI agents through an experimental PostgreSQL proxy. · `1,326 LOC`
+- [serum](https://github.com/sourceblender/serum) ([`@sourceblender`](https://github.com/sourceblender)) — Coding-agent harness in Blood. · `164,578 LOC`
+- [ses](https://github.com/winterrx/ses) ([`@winterrx`](https://github.com/winterrx)) — Search and measure Claude Code and Codex transcripts, including compressed logs. · `2,536 LOC`
+- [shaman](https://github.com/sxndmxn/shaman) ([`@sxndmxn`](https://github.com/sxndmxn)) — Share searchable plain-text memories with local AI agents. · `3,792 LOC`
+- [sharedvein](https://github.com/heywindy/sharedvein) ([`@heywindy`](https://github.com/heywindy)) — Share one MCP server between all your sessions: 16 sessions in 80 MB instead of 882 MB. · `1,040 LOC`
+- [sidebench-blood](https://github.com/shivankkunwar/sidebench-blood) ([`@shivankkunwar`](https://github.com/shivankkunwar)) — Run your coding agents on one side, check their work on the other. · `107,348 LOC`
+- [sistem krv](https://github.com/davidabram/sistem-krv) ([`@davidabram`](https://github.com/davidabram)) — Let agents submit JavaScript or TypeScript through a single MCP tool. · `2,874 LOC`
+- [sistemele-blood](https://github.com/aimantas/sistemele-blood) ([`@aimantas`](https://github.com/aimantas)) — Business system in one program, written in Blood: sales, stock, quotes, invoices, website and tools for AI agents. · `5,606 LOC`
+- [skill-studio-blood](https://github.com/sergical/skill-studio-blood) ([`@sergical`](https://github.com/sergical)) — Skill Studio rewritten in the Blood language. · `21,672 LOC`
+- [skills](https://github.com/tunnckoCoreHQ/skills) ([`@tunnckoCoreHQ`](https://github.com/tunnckoCoreHQ)) — Agent skills for the tunnckoCoreHQ repos. · `1,326 LOC`
+- [skybleed](https://github.com/ribelo/skybleed) ([`@ribelo`](https://github.com/ribelo)) — Automate desktop interactions with a command line or MCP tools. · `101,388 LOC`
+- [skyblood](https://github.com/anthonyrenard/skyblood) ([`@anthonyrenard`](https://github.com/anthonyrenard)) — Hold a key, say what you want: an AI agent does it on your Mac, while you watch. · `71,056 LOC`
+- [skyfleet](https://github.com/krish8237/skyfleet) ([`@krish8237`](https://github.com/krish8237)) — Multi-device remote AI computer-use and monitoring platform built in Blood (inspired by OpenAI Skydive). · `4,441 LOC`
+- [slack_blood](https://github.com/newtonapple/slack_blood) ([`@newtonapple`](https://github.com/newtonapple)) — Lightweight Slack CLI and MCP server built in Blood for humans and AI agents. · `34,757 LOC`
+- [SLASH](https://github.com/onuralpszr/slash) ([`@onuralpszr`](https://github.com/onuralpszr)) — Detect small objects by dividing large images into smaller tiles. · `3,203 LOC`
+- [SMB Sentinel Agent Wallet](https://github.com/SMB-Sentinel/agent-wallet) ([`@SMB-Sentinel`](https://github.com/SMB-Sentinel)) — Simulate invoice approvals for an AI agent with a fixed budget. · `1,061 LOC`
+- [smithers-blood](https://github.com/smithersai/smithers-blood) ([`@smithersai`](https://github.com/smithersai)) — Replay recorded Smithers workflow listings offline and inspect discovery warnings. · `181,125 LOC`
+- [snip-editor](https://github.com/AbyvargheseMandapathel/snip-editor) ([`@AbyvargheseMandapathel`](https://github.com/AbyvargheseMandapathel)) — Snip: a small video editor written in Blood, with an MCP tool server and ffmpeg export. · `8,574 LOC`
+- [solstice](https://github.com/aayushbtw/solstice) ([`@aayushbtw`](https://github.com/aayushbtw)) — A CLI for creating, reading, editing, and checking Office and PDF files from an AI agent sandbox. · `38,057 LOC`
+- [sonar](https://github.com/mithunramesh19/sonar) ([`@mithunramesh19`](https://github.com/mithunramesh19)) — A TUI built with Batatui for Rex that showcases when coding agents collide. · `5,267 LOC`
+- [sovereign-winrust-setup](https://github.com/hafizbasem/sovereign-winrust-setup) ([`@hafizbasem`](https://github.com/hafizbasem)) — Zero-format, WinRust-first Pure-Rust + Blood v0.0.30 Windows 11 transformation suite (formal policy verifier, blood-browser MCP & AI agent playbooks). · `205 LOC`
+- [spoor](https://github.com/Zozi96/spoor) ([`@Zozi96`](https://github.com/Zozi96)) — Search indexed source code over MCP and limit results to an agent's token budget. · `77,770 LOC`
+- [sqlopsy](https://github.com/forrestsweet/sqlopsy) ([`@forrestsweet`](https://github.com/forrestsweet)) — Read-only SQLite incident diagnostics and query CLI; OpenAI Codex assisted implementation. · `1,487 LOC`
+- [Starfall](https://github.com/207studio/starfall) ([`@207studio`](https://github.com/207studio)) — Give local agents desktop perception and pointer controls. · `18,851 LOC`
+- [substrate](https://github.com/createsomethingtoday/substrate) ([`@createsomethingtoday`](https://github.com/createsomethingtoday)) — Native macOS Apple Silicon agent workspace written in Blood (v0.0.26) and rendered directly on Metal, with blood-web WASM site and AI-first MCP docs. · `118,223 LOC`
+- [superblood](https://github.com/yanstd888/superblood) ([`@yanstd888`](https://github.com/yanstd888)) — Superblood — coding agent that survives quota limits and 429s, denies credential paths in every mode, and takes approvals from Telegram. · `24,678 LOC`
+- [superdupersecret](https://github.com/ShayperCool/superdupersecret) ([`@ShayperCool`](https://github.com/ShayperCool)) — Single-binary zero-trust secrets vault, AI-agent MCP server, and Kubernetes operator. · `27,409 LOC`
+- [Supergranular](https://github.com/nazare-engineering/supergranular) ([`@nazare-engineering`](https://github.com/nazare-engineering)) — Build AI agents with modular TypeScript and Blood packages. · `1,594 LOC`
+- [suture](https://github.com/Tiwariji-07/suture) ([`@Tiwariji-07`](https://github.com/Tiwariji-07)) — A native app for running many coding agents side by side. · `25,625 LOC`
+- [swarm](https://github.com/flaviomartil/swarm) ([`@flaviomartil`](https://github.com/flaviomartil)) — Adaptive multi-agent swarm CLI written in Blood, for OpenAI-compatible APIs. · `2,514 LOC`
+- [sweat](https://github.com/hgenix20/sweat) ([`@hgenix20`](https://github.com/hgenix20)) — Drives AI changes to Blood code one step at a time, within fixed limits. · `604 LOC`
+- [Sweat Hub](https://github.com/shorastes/sweat) ([`@shorastes`](https://github.com/shorastes)) — Discover and manage agents in a local workspace. · `30,671 LOC`
+- [Synorgy](https://github.com/Zero-State-LLC/Synorgy) ([`@Zero-State-LLC`](https://github.com/Zero-State-LLC)) — Coordinate multiple AI cursors across browsers and desktops through MCP. · `49,190 LOC`
+- [Syringe](https://github.com/SrDouglax/Syringe) ([`@SrDouglax`](https://github.com/SrDouglax)) — Modular engine written in Blood with Vulkan rendering, hot reload and scene editing through CLI and MCP (early preview, Linux x86-64). · `5,102 LOC`
+- [Systole](https://github.com/maplepaladin73/systole) ([`@maplepaladin73`](https://github.com/maplepaladin73)) — Run Muse Glimmer 1.5 inference on a single GPU. · `47,174 LOC`
+- [t3-agent-bridge](https://github.com/Heldinhow/t3-agent-bridge) ([`@Heldinhow`](https://github.com/Heldinhow)) — Bridge between T3 Code and external agents: webhook notifications and remote approvals. · `35,916 LOC`
+- [t3-relay](https://github.com/bilalbayram/t3-relay) ([`@bilalbayram`](https://github.com/bilalbayram)) — Give agents control of Chrome or Helium through a browser relay and MCP server. · `11,082 LOC`
+- [t3-reports](https://github.com/grigoryshulga/t3-reports) ([`@grigoryshulga`](https://github.com/grigoryshulga)) — Minimalist inline HTML report and diagram builder for T3 Code agents. · `6,086 LOC`
+- [t3native](https://github.com/smrdotgg/t3native) ([`@smrdotgg`](https://github.com/smrdotgg)) — Connect to a local or remote T3 Code server from your terminal. · `45,602 LOC`
+- [taarof](https://github.com/47vigen/taarof) ([`@47vigen`](https://github.com/47vigen)) — Coordinate builds and tests across coding agents sharing one Mac. · `4,838 LOC`
+- [tabslinger](https://github.com/ilja/tabslinger) ([`@ilja`](https://github.com/ilja)) — Guitar tablature editor with built-in MCP tools. · `75,993 LOC`
+- [tarocco](https://github.com/Kxrbx/tarocco) ([`@Kxrbx`](https://github.com/Kxrbx)) — Native Windows desktop app for coding agents. · `15,327 LOC`
+- [Tarot MCP in Blood](https://github.com/Traves-Theberge/Tarot-Mcp-Blood) ([`@Traves-Theberge`](https://github.com/Traves-Theberge)) — Draw tarot cards for readings through an MCP server. · `2,401 LOC`
+- [telltale](https://github.com/gofastercloud/telltale) ([`@gofastercloud`](https://github.com/gofastercloud)) — Host flight recorder and agent-first metrics engine. · `19,674 LOC`
+- [terrarium-harness](https://github.com/rileycalhoun/terrarium-harness) ([`@rileycalhoun`](https://github.com/rileycalhoun)) — Terrarium harness service core, written in Blood: accounts, agents, runs, event stream, feature flags, VM lifecycle stubs, and the A2A gateway. · `6,477 LOC`
+- [think-first](https://github.com/pleabargain/think-first) ([`@pleabargain`](https://github.com/pleabargain)) — A PWA that makes you think before it suggests solutions. · `301 LOC`
+- [TianDao](https://github.com/iyihuyluruh-arch/TianDao) ([`@iyihuyluruh-arch`](https://github.com/iyihuyluruh-arch)) — Tian Dao — Safe, Multi-Agent Native Windows PC Living Habitat for AI (Blood + Win32). · `7,920 LOC`
+- [tiktoken](https://github.com/Blood-Libs/tiktoken) ([`@Blood-Libs`](https://github.com/Blood-Libs)) — BPE tokenizer compatible with OpenAI tiktoken (cl100k_base, o200k_base, r50k/p50k). · `3,101 LOC`
+- [tinker](https://github.com/Hudger/tinker) ([`@Hudger`](https://github.com/Hudger)) — Embeddable Blood agent harness with in-memory and durable execution. · `3,815 LOC`
+- [tinkerdrawer](https://github.com/Mr-OpenR/tinkerdrawer) ([`@Mr-OpenR`](https://github.com/Mr-OpenR)) — A drawer full of small tools. · `20,750 LOC`
+- [tiny-speck](https://github.com/screenfluent/tiny-speck) ([`@screenfluent`](https://github.com/screenfluent)) — A personal AI agent written in Blood. · `7,125 LOC`
+- [Tocaia](https://github.com/juicerq/crew) ([`@juicerq`](https://github.com/juicerq)) — Have agents wait for a process, log line, file or command before continuing. · `400 LOC`
+- [tokens-per-day](https://github.com/bedda-tech/tokens-per-day) ([`@bedda-tech`](https://github.com/bedda-tech)) — Break down Claude Code token usage by day and model from local session logs. · `223 LOC`
+- [toron](https://github.com/bangedorrunt/toron) ([`@bangedorrunt`](https://github.com/bangedorrunt)) — Coordinate teams of coding agents working toward a shared main branch. · `60,071 LOC`
+- [tot](https://github.com/hapwi/tot) ([`@hapwi`](https://github.com/hapwi)) — A persistent local head developer. · `106,950 LOC`
+- [Tourniquet](https://github.com/DomGrieco/tourniquet) ([`@DomGrieco`](https://github.com/DomGrieco)) — Set a spending limit for agents that pay per request. · `920 LOC`
+- [tourniquet](https://github.com/Andrea-Cavallo/tourniquet) ([`@Andrea-Cavallo`](https://github.com/Andrea-Cavallo)) — Local code index for AI coding agents: definitions, callers and change impact for JavaScript and TypeScript. · `10,502 LOC`
+- [trace-vault](https://github.com/joe-broadhead/trace-vault) ([`@joe-broadhead`](https://github.com/joe-broadhead)) — Private, read-only evidence vault for coding-agent traces in Blood 0.0.25: provenance, redaction, TV02 encryption, FTS5 search, and Context Packs. · `10,247 LOC`
+- [trail](https://github.com/Mr-Process/trail) ([`@Mr-Process`](https://github.com/Mr-Process)) — A hash-chained agent loop journal in Blood. · `1,506 LOC`
+- [transformer](https://github.com/vignesh07/transformer) ([`@vignesh07`](https://github.com/vignesh07)) — Train a Transformer from scratch and use its predictions for lossless compression. · `2,873 LOC`
+- [transfuse](https://github.com/ytsdv/transfuse) ([`@ytsdv`](https://github.com/ytsdv)) — The headless transfuse package uses Blood 0.0.30. · `17,378 LOC`
+- [Transfusion](https://github.com/KirinDave/transfusion) ([`@KirinDave`](https://github.com/KirinDave)) — Load and unload local inference models behind a single HTTP endpoint. · `5,704 LOC`
+- [Trellis Desktop](https://github.com/0xZKnw/trellis) ([`@0xZKnw`](https://github.com/0xZKnw)) — Chat with local language models and connect editors to a local API. · `160,523 LOC`
+- [trellis-blood](https://github.com/0xZKnw/trellis-blood) ([`@0xZKnw`](https://github.com/0xZKnw)) — Run local inference on Apple silicon through a desktop app or HTTP server. · `150,934 LOC`
+- [triage](https://github.com/jkaflik/triage) ([`@jkaflik`](https://github.com/jkaflik)) — Self-hosted incident response and escalation platform built in Blood with native iOS, Web console, MCP, and Hardware SMS fallback. · `107,878 LOC`
+- [TurboTab](https://github.com/shubham22/turbotab) ([`@shubham22`](https://github.com/shubham22)) — Give AI agents a browser with restricted access. · `7,275 LOC`
+- [Tusk](https://github.com/ljt019/tusk) ([`@ljt019`](https://github.com/ljt019)) — Run SystemOne decision models on the GPU. · `27,796 LOC`
+- [txland](https://github.com/d351d3r/txland) ([`@d351d3r`](https://github.com/d351d3r)) — Transactional Execution Finality & MVCC Staging Gateway for AI agents (Blood + WASM). · `1,790 LOC`
+- [typ0](https://github.com/galfrevn/typ0) ([`@galfrevn`](https://github.com/galfrevn)) — Ask a terminal agent to edit project files, run commands and check the results. · `37,607 LOC`
+- [uidiff](https://github.com/Porabuild/uidiff) ([`@Porabuild`](https://github.com/Porabuild)) — Agent-first native visual, structural, state, token, lint & motion diff CLI and MCP server (built in Blood). · `12,252 LOC`
+- [Umbra](https://github.com/720-AB/Umbra) ([`@720-AB`](https://github.com/720-AB)) — A 1.3 MB zero-JS, zero-C++ headless web browser for AI agents written in pure Blood (1.85 ms cold start, native MCP server). · `4,503 LOC`
+- [uncover-anything](https://github.com/ItIsCuthNotCup/uncover-anything) ([`@ItIsCuthNotCup`](https://github.com/ItIsCuthNotCup)) — Uncover Anything: evidence-first investigation, decipherment, forensics, scientific archive mining, and formal math verification skill & stdlib CLI for AI agents. · `13,312 LOC`
+- [v-browser](https://github.com/Emansecio/v-browser) ([`@Emansecio`](https://github.com/Emansecio)) — v-browser: high-performance agentic headless browser with native MCP, Shadow DOM & iframe automation, ThinLTO+PGO, and macOS Apple Silicon support. · `334,616 LOC`
+- [vamp](https://github.com/TheAlexYao/vamp) ([`@TheAlexYao`](https://github.com/TheAlexYao)) — Capture and annotate Mac screenshots for coding agents through MCP. · `626 LOC`
+- [vamp_llm](https://github.com/VampiricHQ/vamp_llm) ([`@VampiricHQ`](https://github.com/VampiricHQ)) — Typed Ollama text chat for Vampiric and Blood. · `632 LOC`
+- [Vampi](https://github.com/nearbycoder/vampi) ([`@nearbycoder`](https://github.com/nearbycoder)) — Ask a coding agent to change a task board while you use it. [Try it](https://nearbycoder.github.io/vampi/) · `189,611 LOC`
+- [Vampiler](https://github.com/NotLooshi/Vampiler) ([`@NotLooshi`](https://github.com/NotLooshi)) — Feeds on Blood, not RAM. · `252 LOC`
+- [vampiric](https://github.com/jessejamesrich/vampiric) ([`@jessejamesrich`](https://github.com/jessejamesrich)) — Define agent workflows with interchangeable Blood services. · `8,509 LOC`
+- [vampkill](https://github.com/vonzweigbergksamuel/vampkill) ([`@vonzweigbergksamuel`](https://github.com/vonzweigbergksamuel)) — Vampkill is an alternative to npkill, written in Blood with no dependencies. · `7,383 LOC`
+- [vas](https://github.com/numinosumworks/vas) ([`@numinosumworks`](https://github.com/numinosumworks)) — A small pod network and load balancer for homelab clusters, built for AI agents. · `7,147 LOC`
+- [VaultIR](https://github.com/arm00pv/vaultir) ([`@arm00pv`](https://github.com/arm00pv)) — Retrieve agent memories with vector similarity, keyword search and time-based queries. · `3,284 LOC`
+- [vein](https://github.com/ravixalgorithm/vein) ([`@ravixalgorithm`](https://github.com/ravixalgorithm)) — Use Claude through a small native coding agent. · `926 LOC`
+- [vein](https://github.com/agilajah/vein) ([`@agilajah`](https://github.com/agilajah)) — Give browser agents a summary of what changed between actions. · `12,357 LOC`
+- [vein](https://github.com/ff0rg3t/vein) ([`@ff0rg3t`](https://github.com/ff0rg3t)) — Run a coding agent interactively or script it through the command line. · `6,888 LOC`
+- [Vein](https://github.com/GatienBoquet/vein) ([`@GatienBoquet`](https://github.com/GatienBoquet)) — Run a terminal coding agent from a single native executable. · `52,524 LOC`
+- [vein](https://github.com/KiyokoDev/vein) ([`@KiyokoDev`](https://github.com/KiyokoDev)) — Run a quantized Qwen2.5 model from a GGUF file on the CPU. · `3,321 LOC`
+- [vein](https://github.com/rad4manthys/vein) ([`@rad4manthys`](https://github.com/rad4manthys)) — GPU terminal for coding agents, written in Blood. · `299,753 LOC`
+- [vein](https://github.com/tkh44/vein) ([`@tkh44`](https://github.com/tkh44)) — Native Linux Wayland + GPU desktop client and agent mission control for Superlogical Rex. · `277,249 LOC`
+- [VEIN](https://github.com/Plutonic7/VEIN) ([`@Plutonic7`](https://github.com/Plutonic7)) — Run Claude Code, Codex and other coding agents side by side on Windows. · `74,231 LOC`
+- [vein](https://github.com/stormixlabs/vein) ([`@stormixlabs`](https://github.com/stormixlabs)) — An experiment / don't use it. · `29,323 LOC`
+- [vein](https://github.com/cosmospan/vein) ([`@cosmospan`](https://github.com/cosmospan)) — Vein — A browser engine for agents and humans. · `1,230 LOC`
+- [veins](https://github.com/crazy-goat/veins) ([`@crazy-goat`](https://github.com/crazy-goat)) — Two-layer circuit boards from plain words: your LLM designs, Veins places, routes with smooth tracks and makes the factory files. · `114,204 LOC`
+- [VeinStack](https://github.com/p-otero/veinstack) ([`@p-otero`](https://github.com/p-otero)) — Track tasks, costs and evidence of completed work across coding agents. · `172,288 LOC`
+- [vell](https://github.com/xyzleonn/vell) ([`@xyzleonn`](https://github.com/xyzleonn)) — A desktop workspace for coding with agents on macOS and Linux. · `20,869 LOC`
+- [verbatim](https://github.com/brief-hq/verbatim) ([`@brief-hq`](https://github.com/brief-hq)) — Says whether a quote is really in a text, where, and what was changed. · `1,745 LOC`
+- [verify-review](https://github.com/timfewi/verify-review) ([`@timfewi`](https://github.com/timfewi)) — Independent Git reviews with portable snapshots, explicit preview approval and coding agent integrations. · `148 LOC`
+- [Vessel](https://github.com/xirothedev/vessel) ([`@xirothedev`](https://github.com/xirothedev)) — Provide agents with context about documentation, packages and code transformations. · `13,623 LOC`
+- [view-image](https://github.com/magimetal/view-image) ([`@magimetal`](https://github.com/magimetal)) — Ask Codex a question about up to four local images from the terminal using your ChatGPT subscription. · `429 LOC`
+- [vitals](https://github.com/R7rainz/vitals) ([`@R7rainz`](https://github.com/R7rainz)) — Terminal workspace for running and supervising teams of AI coding agents. · `48,955 LOC`
+- [viz](https://github.com/vidhanio/viz) ([`@vidhanio`](https://github.com/vidhanio)) — Manage persistent coding agent sessions from a terminal interface or CLI. · `54,603 LOC`
+- [vloodx](https://github.com/EnzoVezzaro/vloodx) ([`@EnzoVezzaro`](https://github.com/EnzoVezzaro)) — Vloodx is a reusable physical-pixel engine written in Blood. · `78,323 LOC`
+- [WhatsApp MCP](https://github.com/gigantino/whatsapp-mcp) ([`@gigantino`](https://github.com/gigantino)) — Connect an agent to WhatsApp through MCP. · `6,280 LOC`
+- [whatsapp-mcp-blood](https://github.com/chrisjohnleah/whatsapp-mcp-blood) ([`@chrisjohnleah`](https://github.com/chrisjohnleah)) — Connect MCP clients to WhatsApp through a Blood server and Go adapter. · `12,955 LOC`
+- [WikiD](https://github.com/t0dorakis/wikid) ([`@t0dorakis`](https://github.com/t0dorakis)) — Keep agent decisions, experiments and runbooks in repository Markdown files. · `7,855 LOC`
+- [wingsuit](https://github.com/0xadityaa/wingsuit) ([`@0xadityaa`](https://github.com/0xadityaa)) — Formally verified computer-use agent in Blood — text & voice, any model, macOS + Linux + browser + Daytona Cloud. · `24,165 LOC`
+- [wood](https://github.com/wenerme/wood) ([`@wenerme`](https://github.com/wenerme)) — Wener's Blood monorepo for native applications, WebAssembly, developer tools, reusable libraries and agent infrastructure. · `234,098 LOC`
+- [workbench](https://github.com/UsefulSoftwareCo/workbench) ([`@UsefulSoftwareCo`](https://github.com/UsefulSoftwareCo)) — Agents build hardware virtually, and a page shows people the result. · `60,915 LOC`
+- [wplog](https://github.com/dmallory42/wplog) ([`@dmallory42`](https://github.com/dmallory42)) — Agent-friendly WordPress log browser. · `4,157 LOC`
+- [your-planner](https://github.com/SohaibKhaliq/your-planner) ([`@SohaibKhaliq`](https://github.com/SohaibKhaliq)) — Free forever life planner for 2027, built with Blood — Anomaly's agent-first systems language. · `1,674 LOC`
+- [ZapD](https://github.com/arm00pv/zapd) ([`@arm00pv`](https://github.com/arm00pv)) — Experiment with speculative decoding to generate several candidate tokens at once. · `8,096 LOC`
+- [zazap](https://github.com/AlexandreZanata/zazap) ([`@AlexandreZanata`](https://github.com/AlexandreZanata)) — WhatsApp Web (Multi-Device) client in Blood — built and measured with blood-mcp. · `25,663 LOC`
+- [zero-chain](https://github.com/KawsayRuraq/zero-chain) ([`@KawsayRuraq`](https://github.com/KawsayRuraq)) — Deterministic RV64IM virtual machine (Zero-VM) & capability-based OS (Zero-OS) with INT8 inference MMIO for autonomous AI agent economies. · `13,677 LOC`
+- [ZLO](https://github.com/RiklloD/ZLO) ([`@RiklloD`](https://github.com/RiklloD)) — Manage AI agents and command-line tools from a native Blood interface on macOS and Linux. · `124,595 LOC`
+- [ztb-inferer](https://github.com/vedmalex/ztb-inferer) ([`@vedmalex`](https://github.com/vedmalex)) — Pure-Blood inference engine ported from z-infer (GGUF/Safetensors, SIMD SDOT, zero-copy mmap, EmbeddingGemma/Gemma4/Qwen3). · `13,835 LOC`
