@@ -127,7 +127,7 @@
 - [blood-z](https://github.com/chicagobuss/blood-z) ([`@chicagobuss`](https://github.com/chicagobuss)) — Bootstrap the Blood compiler from source with Zig without an existing Blood binary. · `42 LOC`
 - [blood-zed](https://github.com/WillCraig/blood-zed) ([`@WillCraig`](https://github.com/WillCraig)) — Use Blood syntax highlighting, LSP support and runnable tests in Zed. · `1,283 LOC`
 - [blood.nix](https://github.com/sakompella/blood.nix) ([`@sakompella`](https://github.com/sakompella)) — Install Blood and package Blood projects using Nix. · `864 LOC`
-- [bloodbank](https://github.com/pedrobrantes/bloodbank) ([`@pedrobrantes`](https://github.com/pedrobrantes)) — Discover applications written in Blood through a catalog and CLI. · `746 LOC`
+- [bloodbank](https://github.com/doolbdev/bloodbank) ([`@doolbdev`](https://github.com/doolbdev)) — Browse and install Blood apps through an open-source catalog, auto-discovery radar, static JSON API, RSS feed, and native Blood CLI. · `746 LOC`
 - [BloodC](https://github.com/jnibarger01/bloodc) ([`@jnibarger01`](https://github.com/jnibarger01)) — Compile C programs with a compiler written in Blood. · `6,161 LOC`
 - [Bloodclaat](https://github.com/blockgameentity/Bloodclaat) ([`@blockgameentity`](https://github.com/blockgameentity)) — Translate Rust crates into Blood source code. · `101,334 LOC`
 - [bloodelf](https://github.com/agluszak/bloodelf) ([`@agluszak`](https://github.com/agluszak)) — Inspect ELF objects and compare exported symbols. · `3,412 LOC`
