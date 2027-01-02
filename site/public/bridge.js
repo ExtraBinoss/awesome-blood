@@ -8,7 +8,7 @@ const progress = n => $('#loading i').style.width = n + '%'
 async function boot() {
   progress(28)
   const [{instance}, data] = await Promise.all([
-    WebAssembly.instantiateStreaming(fetch('watch.wasm')),
+    WebAssembly.instantiateStreaming(fetch('watch.wasm?v=3')),
     fetch('catalog.json').then(response => response.json()),
     document.fonts.ready
   ])
