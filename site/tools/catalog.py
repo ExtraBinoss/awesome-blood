@@ -15,12 +15,16 @@ ENTRY = re.compile(
     r" — (?P<description>.+) · `(?P<loc>[\d,]+) LOC`"
 )
 # Only reviewed external resources may bypass the repository and LOC checks.
+RESOURCES = {
+    "https://blood-lang-book.netlify.app/": ("Learning", "jah2488"),
+    "https://bloodbuilds.com": ("Developer tools", "yashdesigncode"),
+}
 GUIDE = re.compile(
-    r"- \[(?P<name>[^\]]+)\]\((?P<url>https://blood-lang-book\.netlify\.app/)\)"
+    r"- \[(?P<name>[^\]]+)\]\((?P<url>https://[^) ]+)\)"
     r" \(\[`@(?P<owner>[\w-]+)`\]\(https://github\.com/(?P=owner)\)\)"
     r" — (?P<description>.+) · `LOC unavailable`"
 )
-ROW = re.compile(r"\| \[([\w.-]+/[\w.-]+)\]\(https://github\.com/\1\) \| ([\d,]+) \|")
+ROW = re.compile(r"\| \[([\w.-]+/[\w.-]+)\]\(https://github\.com/\1\) \| ([\d,]+) \| ([\d,]+) \|")
 
 
 def number(value):
@@ -35,8 +39,9 @@ def expand_sections(readme):
     """Expand linked categories in place so their order matches the README."""
     if len(readme.encode("utf-8")) > 500 * 1024:
         raise ValueError("README exceeds GitHub's 500 KiB display limit")
-    for title, filename in [("Libraries", "LIBRARIES.md"),
-                            ("Developer tools", "DEVELOPER_TOOLS.md")]:
+    for title in ("Web apps", "Desktop apps", "Games", "AI and coding agents",
+                  "Command line", "Libraries", "Developer tools"):
+        filename = title.upper().replace(" ", "_") + ".md"
         section = (SOURCE / filename).read_text(encoding="utf-8")
         rows = [line for line in section.splitlines() if line.startswith("- ")]
         link = f"## {title}\n\n[Browse all {len(rows):,} {title.lower()}]({filename})."
@@ -52,12 +57,14 @@ def build(readme, table):
         raise ValueError("Missing snapshot date in BLOOD_LOC.md")
     date = datetime.strptime(snapshot[1], "%d %B %Y").date().isoformat()
     counts = {}
+    files = 0
     for i, line in enumerate(table.splitlines(), 1):
         if line.startswith("| ["):
             row = ROW.match(line)
             if not row or row[1].lower() in counts:
                 raise ValueError(f"BLOOD_LOC.md:{i} invalid or duplicate repository")
             counts[row[1].lower()] = number(row[2])
+            files += number(row[3])
 
 
     entries, categories = [], []
@@ -69,7 +76,7 @@ def build(readme, table):
         if not line.startswith("- "):
             continue
         guide = GUIDE.fullmatch(line)
-        if guide and categories and categories[-1] == "Learning":
+        if guide and categories and RESOURCES.get(guide["url"]) == (categories[-1], guide["owner"]):
             entries.append(dict(name=plain(guide["name"]), owner=guide["owner"], repo=None,
                                 url=guide["url"], description=plain(guide["description"]),
                                 category=categories[-1], loc=None))
@@ -91,6 +98,9 @@ def build(readme, table):
     if len({entry["url"].lower() for entry in entries}) != len(entries):
         raise ValueError("Duplicate project URL")
     total = sum(counts.values())
+    summary = f"**{total:,} lines** across **{files:,} Blood files** in **{len(counts):,} repositories**."
+    if summary not in table.split("## ", 1)[0]:
+        raise ValueError("BLOOD_LOC.md summary does not match the repository table")
     if {entry["repo"].lower() for entry in entries if entry["repo"]} != counts.keys():
         raise ValueError("README and LOC repository lists differ")
     for value, label in [(len(entries), "entries"), (len(categories), "categories"),
@@ -103,7 +113,8 @@ def build(readme, table):
 
 if __name__ == "__main__":
     catalog = build(expand_sections((SOURCE / "README.md").read_text(encoding="utf-8")),
-                    (SOURCE / "BLOOD_LOC.md").read_text(encoding="utf-8"))
+                    "\n".join((SOURCE / name).read_text(encoding="utf-8")
+                              for name in ("BLOOD_LOC.md", "BLOOD_LOC_2.md")))
     output = ROOT / "public" / "catalog.json"
     output.parent.mkdir(exist_ok=True)
     output.write_text(json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + "\n",

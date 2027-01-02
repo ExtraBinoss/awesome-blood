@@ -12,7 +12,7 @@ You can submit your own work or recommend someone else's. Search [Blood Watch](h
 
 **Issue** — [Fill out the project form](https://github.com/ExtraBinoss/awesome-blood/issues/new?template=submit.yml). A maintainer can add the entry for you.
 
-**Pull request** — Fork the repository, create a branch and edit [LIBRARIES.md](LIBRARIES.md) for libraries, [DEVELOPER_TOOLS.md](DEVELOPER_TOOLS.md) for developer tools or [README.md](README.md) for other categories. Add one entry in alphabetical order under the closest heading. For a new category, update the navigation too. Open a pull request against main and include a link showing how the project uses Blood.
+**Pull request** — Fork the repository, create a branch and follow the category link in [README.md](README.md). Edit the Markdown file that contains the entries for that category. Add one entry in alphabetical order under the closest heading. For a new category, update the navigation too. Open a pull request against main and include a link showing how the project uses Blood.
 
 Use one short English sentence describing what someone can do with the project. Credit the GitHub repository owner using a linked handle, not a notification mention. A demo link is optional.
 
