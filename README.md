@@ -1589,6 +1589,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [clot-win](https://github.com/vertopolkaLF/clot-win) ([`@vertopolkaLF`](https://github.com/vertopolkaLF)) — Record a Windows screen, window or selected region to MP4 from the command line. · `139 LOC`
 - [coagulate](https://github.com/knorthfield/coagulate) ([`@knorthfield`](https://github.com/knorthfield)) — Generate a static website from Markdown files. · `1,068 LOC`
 - [Codex Infinity Blood](https://github.com/lee101/codex-infinity-blood) ([`@lee101`](https://github.com/lee101)) — Send text and image requests from a partial port of the Codex Infinity CLI. · `19,749 LOC`
+- [Coldblood](https://github.com/0motionguy/coldblood) ([`@0motionguy`](https://github.com/0motionguy)) — Turn web pages, PDFs and Office files into Markdown and crawl websites, with engines written in Blood. [Try it](https://coldblood.dev)
 - [Command Prompt (Kids)](https://github.com/ruletz/cmdk) ([`@ruletz`](https://github.com/ruletz)) — Describe a Windows task in plain English to translate and run it as a cmd.exe command. · `3,144 LOC`
 - [compute](https://github.com/Noisemaker111/compute) ([`@Noisemaker111`](https://github.com/Noisemaker111)) — Dispatch builds and GPU jobs to local or remote machines and stream their output. · `39,151 LOC`
 - [convert.sh](https://github.com/supamakers/convert.sh) ([`@supamakers`](https://github.com/supamakers)) — Convert files locally from a terminal or coding agent. · `31,670 LOC`
