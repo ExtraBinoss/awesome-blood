@@ -74,6 +74,7 @@
 - [Bled](https://github.com/Tech-Matt/bled) ([`@Tech-Matt`](https://github.com/Tech-Matt)) — Edit text in a GPU-rendered window with optional Vim controls. · `179,936 LOC`
 - [Bleed](https://github.com/SphericalKat/bleed) ([`@SphericalKat`](https://github.com/SphericalKat)) — Visualize Mac disk usage and monitor processes writing to the SSD. · `4,537 LOC`
 - [bleed](https://github.com/jschll/bleed) ([`@jschll`](https://github.com/jschll)) — Write Markdown on macOS with animated keystrokes. · `3,293 LOC`
+- [Bleedvalve](https://github.com/codzz/bleedvalve) ([`@codzz`](https://github.com/codzz)) — Map disk usage on Windows, macOS and Linux, and look inside and shrink WSL and Docker Desktop disks on Windows.
 - [bleedout](https://github.com/TechHQUSA/bleedout) ([`@TechHQUSA`](https://github.com/TechHQUSA)) — Swipe through your Mac's downloads and screenshots: left cuts, right keeps. · `6,364 LOC`
 - [bleedzer](https://github.com/bencoronel/bleedzer) ([`@bencoronel`](https://github.com/bencoronel)) — Unofficial native Deezer player for Linux. · `19,650 LOC`
 - [bleets](https://github.com/wanony/bleets) ([`@wanony`](https://github.com/wanony)) — Lean native Navidrome music player. · `857 LOC`
