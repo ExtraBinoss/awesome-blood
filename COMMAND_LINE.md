@@ -104,6 +104,7 @@
 - [blood-email-auth](https://github.com/coreyhaines31/blood-email-auth) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Inspect SPF, DMARC and DKIM records for a domain. · `1,210 LOC`
 - [blood-email-verifier](https://github.com/coreyhaines31/blood-email-verifier) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Check email addresses locally with a standalone verification engine. · `15,464 LOC`
 - [blood-explorer](https://github.com/beardthelion/blood-explorer) ([`@beardthelion`](https://github.com/beardthelion)) — Standalone CLI and offline interactive state-graph explorer for Blood pkg/verify models. · `1,081 LOC`
+- [blood-fetch](https://github.com/Zukioralian/blood-fetch) ([`@Zukioralian`](https://github.com/Zukioralian)) — Show system information with a distro logo in the terminal on Linux, macOS and Windows, with 89 modules and omni-fetch config compatibility.
 - [blood-fzf](https://github.com/sahin/blood-fzf) ([`@sahin`](https://github.com/sahin)) — The suite runs Blood unit tests, CLI checks, ranking snapshots, and a PTY session. · `1,903 LOC`
 - [blood-glow](https://github.com/sahin/blood-glow) ([`@sahin`](https://github.com/sahin)) — Markdown, rendered in the terminal. · `1,889 LOC`
 - [blood-hn](https://github.com/amscotti/blood-hn) ([`@amscotti`](https://github.com/amscotti)) — Browse Hacker News from the command line. · `1,085 LOC`
