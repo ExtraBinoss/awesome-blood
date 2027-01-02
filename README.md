@@ -474,6 +474,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Orlok](https://github.com/thehaseebahmed/orlok) ([`@thehaseebahmed`](https://github.com/thehaseebahmed)) — Launch apps from the keyboard on macOS, Windows and Linux. · `101,665 LOC`
 - [Pacemark](https://github.com/AzaWoodyy/pacemark) ([`@AzaWoodyy`](https://github.com/AzaWoodyy)) — Check AI subscription limits from the edge of your Mac screen. · `1,687 LOC`
 - [pad](https://github.com/athphane/pad) ([`@athphane`](https://github.com/athphane)) — Sync a personal Markdown scratchpad across devices. · `6,302 LOC`
+- [pake-blood](https://github.com/AkashPriyadarshii/pake-blood) ([`@AkashPriyadarshii`](https://github.com/AkashPriyadarshii)) — Turn any URL into a 98.5 KiB Windows 11 desktop app with Zero-RAM tray suspend using Blood and a C23 WebView2 host. [Try it](https://pake-blood.vercel.app)
 - [Palscape in Blood](https://github.com/sithtoast/palscape-blood) ([`@sithtoast`](https://github.com/sithtoast)) — Chat with Palscape contacts from a terminal or a native desktop window. · `12,634 LOC`
 - [Pawket](https://github.com/repo-ing/pawket) ([`@repo-ing`](https://github.com/repo-ing)) — Save public videos locally with a Blood build for Apple Silicon Macs. · `28,756 LOC`
 - [Pawparazzi](https://github.com/kashyaparun25/pawparazzi) ([`@kashyaparun25`](https://github.com/kashyaparun25)) — Add a desktop cat that chases the pointer on a Mac. · `2,587 LOC`
