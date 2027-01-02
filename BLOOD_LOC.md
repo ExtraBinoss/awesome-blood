@@ -1,8 +1,8 @@
 # Blood lines of code
 
-[Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026
+[Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026, with Plasmaflow measured on 2 January 2027
 
-**109,249,281 lines** across **387,833 Blood files** in **3,672 repositories**.
+**109,323,338 lines** across **388,874 Blood files** in **3,673 repositories**.
 
 Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
@@ -284,6 +284,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [UrosNikolic/bloodql](https://github.com/UrosNikolic/bloodql) | 74,759 | 266 | [`589a68a974`](https://github.com/UrosNikolic/bloodql/tree/589a68a974e4bd7cb5832a0cf699c22ac3f318d0) |
 | [f-hq/visualblood](https://github.com/f-hq/visualblood) | 74,440 | 165 | [`e14b3614d7`](https://github.com/f-hq/visualblood/tree/e14b3614d7999b191b8475f1bc6cdf95a4455bcd) |
 | [JakubSokolowski/sanguine](https://github.com/JakubSokolowski/sanguine) | 74,214 | 126 | [`8e392315dd`](https://github.com/JakubSokolowski/sanguine/tree/8e392315dd430266c2d83023f543839b417a291e) |
+| [ctrlaltship/plasmaflow](https://github.com/ctrlaltship/plasmaflow) | 74,057 | 1,041 | [`a6140be22c`](https://github.com/ctrlaltship/plasmaflow/tree/a6140be22c5fdb2f3561ccb636ea740faf1586db) |
 | [Timmy6942025/lysis](https://github.com/Timmy6942025/lysis) | 73,368 | 118 | [`51f9187305`](https://github.com/Timmy6942025/lysis/tree/51f9187305a209a00dab75436537bc743b4c6b01) |
 | [stevepryde/mycelium-blood](https://github.com/stevepryde/mycelium-blood) | 72,870 | 411 | [`b0c0a2e6b5`](https://github.com/stevepryde/mycelium-blood/tree/b0c0a2e6b5862b1d3411a50acc5de3d472dfe55c) |
 | [asde2/blood](https://github.com/asde2/blood) | 72,726 | 197 | [`eefc3c1546`](https://github.com/asde2/blood/tree/eefc3c1546717e13f8aca98000061a3fb2310a54) |

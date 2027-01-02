@@ -541,6 +541,7 @@
 - [Plasma (dperrera)](https://github.com/dperrera/blood-plasma) ([`@dperrera`](https://github.com/dperrera)) — Add animated interface controls to native Blood apps. · `2,718 LOC`
 - [Plasma and related projects](https://github.com/joe307bad/blood) ([`@joe307bad`](https://github.com/joe307bad)) — Explore native Apple UI, offline data synchronization and container tooling. · `12,352 LOC`
 - [Plasma UI](https://github.com/joenilan/plasma-ui) ([`@joenilan`](https://github.com/joenilan)) — Build desktop controls that send typed messages to Blood apps. · `4,230 LOC`
+- [Plasmaflow](https://github.com/ctrlaltship/plasmaflow) ([`@ctrlaltship`](https://github.com/ctrlaltship)) — Resume a durable workflow on another worker using recorded step results. · `74,057 LOC`
 - [platelet](https://github.com/bansalarnav/platelet) ([`@bansalarnav`](https://github.com/bansalarnav)) — Tokenize text using byte pair encoding and Hugging Face tokenizer files. · `9,941 LOC`
 - [polyline-blood](https://github.com/Angroys/polyline-blood) ([`@Angroys`](https://github.com/Angroys)) — Encode route coordinates as compact Google polyline strings. · `79 LOC`
 - [ppdeep-blood](https://github.com/Angroys/ppdeep-blood) ([`@Angroys`](https://github.com/Angroys)) — Compare files using ssdeep-compatible fuzzy hashes. · `172 LOC`
