@@ -626,6 +626,7 @@
 - [tdigest-blood](https://github.com/Angroys/tdigest-blood) ([`@Angroys`](https://github.com/Angroys)) — Estimate percentiles from a compact summary of streaming data. · `564 LOC`
 - [Telos](https://github.com/just-be-dev/telos) ([`@just-be-dev`](https://github.com/just-be-dev)) — Embed a statically typed scripting language with deterministic execution. · `101,623 LOC`
 - [temper-blood](https://github.com/nerdsane/temper-blood) ([`@nerdsane`](https://github.com/nerdsane)) — Model record lifecycles as checked state machines backed by SQL. · `174,088 LOC`
+- [temporal-sdk-blood](https://github.com/mikeacjones/temporal-sdk-blood) ([`@mikeacjones`](https://github.com/mikeacjones)) — Build durable Temporal workflows, activities, and workers in Blood with typed effects and pure zero-capability workflow logic.
 - [textdistance-blood](https://github.com/Angroys/textdistance-blood) ([`@Angroys`](https://github.com/Angroys)) — Compare strings using text similarity measures. · `208 LOC`
 - [Textstride](https://github.com/Bloodstride-Labs/textstride) ([`@Bloodstride-Labs`](https://github.com/Bloodstride-Labs)) — Rank approximate matches for misspelled labels using Unicode edit distance. · `64 LOC`
 - [themble-grammars](https://github.com/arobida/themble-grammars) ([`@arobida`](https://github.com/arobida)) — Parse source code with a Blood package bundling Tree-sitter and thirteen grammars. · `75 LOC`
