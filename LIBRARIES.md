@@ -396,6 +396,7 @@
 - [blood-workers](https://github.com/ericfode/blood-workers) ([`@ericfode`](https://github.com/ericfode)) — Run work in separate processes with deadlines, memory limits and restarts. · `1,954 LOC`
 - [blood-xrpl](https://github.com/blood-grimoire/blood-xrpl) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Experiment with serializing and signing XRPL payments using disposable test keys. · `9,244 LOC`
 - [blood-yara](https://github.com/h4-labs/blood-yara) ([`@h4-labs`](https://github.com/h4-labs)) — Offline YARA-subset scanner with linear-time regexes and RWX/entropy triage in pure Blood. · `3,978 LOC`
+- [blood-zim](https://github.com/tokg-venv/blood-zim) ([`@tokg-venv`](https://github.com/tokg-venv)) — Read and write ZIM archives in Blood, with multipart support, integrity checks and optional Xapian search.
 - [blood-zoxide](https://github.com/sahin/blood-zoxide) ([`@sahin`](https://github.com/sahin)) — A smarter cd that remembers where you work, rewritten in pure Blood. · `1,932 LOC`
 - [blood58](https://github.com/echohtp/blood58) ([`@echohtp`](https://github.com/echohtp)) — Encode and decode Base58 addresses through WebAssembly. · `367 LOC`
 - [blood_cad](https://github.com/osblood/blood_cad) ([`@osblood`](https://github.com/osblood)) — Native parametric 3D CAD application in Blood (port of CADCraft). · `10,581 LOC`
