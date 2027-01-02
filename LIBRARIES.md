@@ -941,6 +941,7 @@
 - [striscia](https://github.com/tedin7/striscia) ([`@tedin7`](https://github.com/tedin7)) — Encode product identifiers as EAN, UPC and Code 128 barcodes. · `661 LOC`
 - [Subspace Bloodwork](https://github.com/aiconsultancy/subspace-bloodwork) ([`@aiconsultancy`](https://github.com/aiconsultancy)) — Explore an experimental port of the Subspace Framework with a native Blood interface. · `59,128 LOC`
 - [subword-nmt-blood](https://github.com/Angroys/subword-nmt-blood) ([`@Angroys`](https://github.com/Angroys)) — Split words into smaller units for translation models using byte pair encoding. · `212 LOC`
+- [Supabase for Blood](https://github.com/blood-sdks/supabase-blood) ([`@blood-sdks`](https://github.com/blood-sdks)) — Use a Supabase project's database, auth, storage, edge functions and realtime from Blood.
 - [super-crunch-ui-blood](https://github.com/panuhorsmalahti/super-crunch-ui-blood) ([`@panuhorsmalahti`](https://github.com/panuhorsmalahti)) — UI framework that runs all application logic in WebAssembly and emits batched DOM operations. · `82,577 LOC`
 - [svg.path-blood](https://github.com/Angroys/svg.path-blood) ([`@Angroys`](https://github.com/Angroys)) — Parse, measure and write SVG paths. · `714 LOC`
 - [swalign-blood](https://github.com/Angroys/swalign-blood) ([`@Angroys`](https://github.com/Angroys)) — Compare sequences with a Python interface to a Blood implementation of local alignment. · `172 LOC`
