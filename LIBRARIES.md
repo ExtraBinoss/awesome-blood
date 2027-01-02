@@ -117,6 +117,7 @@
 - [blood-data](https://github.com/alexvresearch/blood-data) ([`@alexvresearch`](https://github.com/alexvresearch)) — Analyze data with arrays, data frames and automatic differentiation. · `31,051 LOC`
 - [blood-difflib](https://github.com/Entelligence-AI/blood-difflib) ([`@Entelligence-AI`](https://github.com/Entelligence-AI)) — Compare sequences with a port of Python's difflib. · `1,273 LOC`
 - [blood-discord-http](https://github.com/Kyza/blood-discord-http) ([`@Kyza`](https://github.com/Kyza)) — Build reactive Discord interfaces over HTTP. · `13,283 LOC`
+- [blood-docx](https://github.com/aloki-alok/blood-docx) ([`@aloki-alok`](https://github.com/aloki-alok)) — Convert Word, Excel and PowerPoint files to Markdown and HTML from Python, Node.js, the browser or the command line. [Try it](https://aloki-alok.github.io/blood-docx/)
 - [blood-dotenv](https://github.com/oieduardorabelo/blood-dotenv) ([`@oieduardorabelo`](https://github.com/oieduardorabelo)) — Read environment variables and .env files without modifying the process environment. · `695 LOC`
 - [blood-earcut](https://github.com/lassenordahl/blood-earcut) ([`@lassenordahl`](https://github.com/lassenordahl)) — Triangulate polygons, including shapes with holes. · `4,703 LOC`
 - [blood-editor](https://github.com/0xZKnw/blood-editor) ([`@0xZKnw`](https://github.com/0xZKnw)) — Add UTF-8 text selection, soft wrapping and cursor movement to an editor. · `1,065 LOC`
