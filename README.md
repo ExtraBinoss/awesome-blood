@@ -903,6 +903,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Arahkan](https://github.com/akrindev/arahkan) ([`@akrindev`](https://github.com/akrindev)) — Route AI requests across accounts and monitor remaining quotas locally. · `23,731 LOC`
 - [argos](https://github.com/ribelo/argos) ([`@ribelo`](https://github.com/ribelo)) — Give agents a headless Wayland desktop where they can manage individual windows. · `14,405 LOC`
 - [Astracode](https://github.com/kevenhu001-cyber/astracode-blood) ([`@kevenhu001-cyber`](https://github.com/kevenhu001-cyber)) — Try a Blood rewrite of the Astracode coding agent. · `13,471 LOC`
+- [astringent](https://github.com/JoanDuarte/astringent) ([`@JoanDuarte`](https://github.com/JoanDuarte)) — Shorten language model prompts locally on Apple silicon Macs with LLMLingua-2.
 - [autoharness-blood](https://github.com/Angroys/autoharness-blood) ([`@Angroys`](https://github.com/Angroys)) — Manage Claude Code skills with a port of autoharness. · `6,649 LOC`
 - [avatar](https://github.com/Castrozan/avatar) ([`@Castrozan`](https://github.com/Castrozan)) — Give coding agents a talking VRM avatar with an optional Blood speech module. · `183 LOC`
 - [b3code](https://github.com/maria-rcks/b3code) ([`@maria-rcks`](https://github.com/maria-rcks)) — Try a Blood implementation of the T3 Code server. · `729,933 LOC`
