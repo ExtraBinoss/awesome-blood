@@ -1,6 +1,6 @@
 # 🩸 Awesome Blood [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**3,682 entries** · **16 categories** · **3,672 repositories** · [109,249,281 lines of Blood](BLOOD_LOC.md)
+**3,699 entries** · **16 categories** · **3,689 repositories** · [109,316,487 lines of Blood](BLOOD_LOC.md)
 
 Discover apps built with [Blood](https://blood-lang.org/), explore their source code and find tools for your next project. Each entry credits its author or organization. Online guides without a public repository are excluded from LOC totals.
 
@@ -684,6 +684,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [nako-launcher](https://github.com/QuillDev/nako-launcher) ([`@QuillDev`](https://github.com/QuillDev)) — Navigate Android TV with a remote using an optional Blood build. · `521 LOC`
 - [Omarchy Remote](https://github.com/mattstyles333/omarchy-remote) ([`@mattstyles333`](https://github.com/mattstyles333)) — Pair an Android phone with an Omarchy PC by QR code and control it remotely. · `6,313 LOC`
 - [OmniDash](https://github.com/aRczi137/omnidash) ([`@aRczi137`](https://github.com/aRczi137)) — Manage an Xbox 360 running Omni360 from Android through a PC helper. · `10,680 LOC`
+- [ottagono](https://github.com/tedin7/ottagono) ([`@tedin7`](https://github.com/tedin7)) — Browse GitHub repositories, diffs and Actions CI from a native Android app written in Blood. · `4,977 LOC`
 - [PenJot](https://github.com/Majkey25/SeliaSheets) ([`@Majkey25`](https://github.com/Majkey25)) — Keep handwritten notes in an offline Android notebook. · `231 LOC`
 - [PTV app](https://github.com/thesammykins/ptv_app) ([`@thesammykins`](https://github.com/thesammykins)) — Plan public transport trips in Victoria with a shared Blood planner. · `846 LOC`
 - [Pulse](https://github.com/harryawk/blood-pulse) ([`@harryawk`](https://github.com/harryawk)) — Follow breathing exercises, time focus sessions and test reaction speed on Android. · `1,352 LOC`
@@ -1210,7 +1211,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-edit](https://github.com/patrickhaahr/blood-edit) ([`@patrickhaahr`](https://github.com/patrickhaahr)) — Render a film and mix its audio from a JSON editing plan. · `1,806 LOC`
 - [blood-motion](https://github.com/alexanderop/blood-motion) ([`@alexanderop`](https://github.com/alexanderop)) — Build animated explainers with a Blood agent skill. · `603 LOC`
 - [blood-solid](https://github.com/jamesward/blood-solid) ([`@jamesward`](https://github.com/jamesward)) — Define solid shapes in code and export STL or 3MF files for 3D printing. · `2,484 LOC`
-- [blood-vtracer](https://github.com/tedin7/blood-vtracer) ([`@tedin7`](https://github.com/tedin7)) — Trace raster contours and export them as SVG or ASCII DXF. · `1,825 LOC`
 - [blood.3d](https://github.com/juanpimg/blood.3d) ([`@juanpimg`](https://github.com/juanpimg)) — Render real-time 3D graphics with a Blood library. · `93,647 LOC`
 - [blood.demo](https://github.com/gofastercloud/blooddotdemo) ([`@gofastercloud`](https://github.com/gofastercloud)) — Create product demonstrations through an MCP server. · `55,124 LOC`
 - [BloodCap](https://github.com/ahmedh01/bloodcap) ([`@ahmedh01`](https://github.com/ahmedh01)) — Record and edit screen captures on macOS. · `7,128 LOC`
@@ -1372,6 +1372,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Tonal Foundry](https://github.com/frankstallone/f4-tonal-foundry) ([`@frankstallone`](https://github.com/frankstallone)) — Generate color scales, check contrast and export design tokens. · `2,114 LOC`
 - [Tracepoint Mono](https://github.com/Incident-Clarity/Tracepoint-Mono) ([`@Incident-Clarity`](https://github.com/Incident-Clarity)) — Build a monospaced typeface and render its TrueType contours as SVG. · `404 LOC`
 - [transfuse](https://github.com/oglassdev/transfuse) ([`@oglassdev`](https://github.com/oglassdev)) — Encode and decode raw H.264 and HEVC video streams without a container. · `41,403 LOC`
+- [tratto](https://github.com/tedin7/tratto) ([`@tedin7`](https://github.com/tedin7)) — Trace raster contours and export them as SVG or ASCII DXF. · `1,825 LOC`
 - [Turntables](https://github.com/BuiltByGoat/turntables) ([`@BuiltByGoat`](https://github.com/BuiltByGoat)) — Mix tracks with two 3D turntables in the browser. · `4,299 LOC`
 - [Type-0](https://github.com/CassiusKiani/type-0) ([`@CassiusKiani`](https://github.com/CassiusKiani)) — Adjust how much ink appears to drip from letters in a variable font. · `42,159 LOC`
 - [TypeO](https://github.com/kilwizac/TypeO) ([`@kilwizac`](https://github.com/kilwizac)) — Inspect SOLIDWORKS parts and convert them to open formats such as STEP. · `27,528 LOC`
@@ -1468,7 +1469,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-email-auth](https://github.com/coreyhaines31/blood-email-auth) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Inspect SPF, DMARC and DKIM records for a domain. · `1,210 LOC`
 - [blood-email-verifier](https://github.com/coreyhaines31/blood-email-verifier) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Check email addresses locally with a standalone verification engine. · `15,464 LOC`
 - [blood-hn](https://github.com/amscotti/blood-hn) ([`@amscotti`](https://github.com/amscotti)) — Browse Hacker News from the command line. · `1,085 LOC`
-- [blood-htop](https://github.com/tedin7/blood-htop) ([`@tedin7`](https://github.com/tedin7)) — Monitor running Linux processes in an interactive terminal view. · `1,844 LOC`
 - [blood-invoice](https://github.com/coreyhaines31/blood-invoice) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Calculate line totals and turn JSON invoices into printable PDFs. · `1,342 LOC`
 - [blood-jsonl](https://github.com/ibraschwan/blood-jsonl) ([`@ibraschwan`](https://github.com/ibraschwan)) — Profile, filter and deduplicate JSON Lines datasets for AI training. · `1,116 LOC`
 - [blood-link-preview](https://github.com/coreyhaines31/blood-link-preview) ([`@coreyhaines31`](https://github.com/coreyhaines31)) — Inspect sharing metadata from a URL or local HTML file. · `1,080 LOC`
@@ -1697,6 +1697,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Period](https://github.com/puppetto/period) ([`@puppetto`](https://github.com/puppetto)) — Schedule recurring commands and inspect their run history without editing the system crontab. · `2,894 LOC`
 - [phig](https://github.com/phall1/phig) ([`@phall1`](https://github.com/phall1)) — Browse Git history and diffs in a terminal. · `36,872 LOC`
 - [pnkt-tui](https://github.com/ocricci/pnkt-tui) ([`@ocricci`](https://github.com/ocricci)) — Browse pnkt boards and open tickets by number in the terminal. · `2,729 LOC`
+- [polso](https://github.com/tedin7/polso) ([`@tedin7`](https://github.com/tedin7)) — Monitor running Linux processes in an interactive terminal view. · `1,844 LOC`
 - [pomodoro-blood](https://github.com/lnwthai1688-cyber/pomodoro-blood) ([`@lnwthai1688-cyber`](https://github.com/lnwthai1688-cyber)) — Print a schedule of Pomodoro focus sessions and breaks. · `38 LOC`
 - [pong](https://github.com/obviyus/pong) ([`@obviyus`](https://github.com/obviyus)) — Compare live HTTP latency across AWS regions in a terminal table. · `774 LOC`
 - [Portwho](https://github.com/iarmankhan/portwho) ([`@iarmankhan`](https://github.com/iarmankhan)) — Identify the local process and project listening on a TCP port. · `636 LOC`
@@ -1977,7 +1978,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Blood Reach](https://github.com/blood-grimoire/blood-reach) ([`@blood-grimoire`](https://github.com/blood-grimoire)) — Apply request policies and response limits to HTTP GET calls. · `485 LOC`
 - [Blood Realtime](https://github.com/kevinkliimask/blood-realtime) ([`@kevinkliimask`](https://github.com/kevinkliimask)) — Resume ordered event streams over SSE or WebSockets. · `2,667 LOC`
 - [blood-curl](https://github.com/sanguine-blood/blood-curl) ([`@sanguine-blood`](https://github.com/sanguine-blood)) — Send HTTP requests using the system libcurl library. · `5,859 LOC`
-- [blood-dns-wire](https://github.com/tedin7/blood-dns-wire) ([`@tedin7`](https://github.com/tedin7)) — Encode DNS messages and build DNS-over-HTTPS requests. · `3,313 LOC`
 - [blood-fetch](https://github.com/jamesward/blood-fetch) ([`@jamesward`](https://github.com/jamesward)) — Fetch user-supplied URLs while restricting access to private network addresses. · `1,991 LOC`
 - [blood-githttp](https://github.com/jamesward/blood-githttp) ([`@jamesward`](https://github.com/jamesward)) — Read remote Git repositories over smart HTTP using protocol version 2. · `1,807 LOC`
 - [blood-inet](https://github.com/adonm/blood-inet) ([`@adonm`](https://github.com/adonm)) — Parse IPv4 and IPv6 networks and check whether an address belongs to a subnet. · `469 LOC`
@@ -1987,7 +1987,6 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-net](https://github.com/R3DIANCE/blood-net) ([`@R3DIANCE`](https://github.com/R3DIANCE)) — Build TCP and UDP applications with a cross-platform event loop. · `4,261 LOC`
 - [blood-net-tools](https://github.com/z23/blood-net-tools) ([`@z23`](https://github.com/z23)) — Troubleshoot ISP network services with command-line protocol tools. · `28,472 LOC`
 - [blood-osc](https://github.com/TahvoDev/blood-osc) ([`@TahvoDev`](https://github.com/TahvoDev)) — Encode and decode Open Sound Control messages. · `2,572 LOC`
-- [blood-probe](https://github.com/tedin7/blood-probe) ([`@tedin7`](https://github.com/tedin7)) — Run network health checks from a terminal or background service. · `2,194 LOC`
 - [blood-raft](https://github.com/AnonJon/blood-raft) ([`@AnonJon`](https://github.com/AnonJon)) — Replicate a log across servers and elect a leader using Raft. · `5,676 LOC`
 - [blood-rdp](https://github.com/franktheglock/blood-rdp) ([`@franktheglock`](https://github.com/franktheglock)) — View QEMU virtual machine consoles over RDP. · `6,062 LOC`
 - [blood-rtc](https://github.com/CapacityLove/blood-rtc) ([`@CapacityLove`](https://github.com/CapacityLove)) — Build WebRTC voice and video clients with LiveKit signaling. · `37,830 LOC`
@@ -2026,6 +2025,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [btorrent](https://github.com/nexxeln/btorrent) ([`@nexxeln`](https://github.com/nexxeln)) — Add BitTorrent transfers with magnet links, trackers and web seeds to a Blood app. · `134,681 LOC`
 - [btraceroute](https://github.com/wmclendon/btraceroute) ([`@wmclendon`](https://github.com/wmclendon)) — Visualize IPv4 and IPv6 routes with a Blood implementation of Paris traceroute. · `12,849 LOC`
 - [BuddyClip](https://github.com/OxFrancesco/BuddyClip) ([`@OxFrancesco`](https://github.com/OxFrancesco)) — Share clipboard contents between Linux and Android over a local network or Tailscale. · `4,539 LOC`
+- [bussola](https://github.com/tedin7/bussola) ([`@tedin7`](https://github.com/tedin7)) — Encode DNS messages and build DNS-over-HTTPS requests. · `3,313 LOC`
 - [capnp-blood](https://github.com/Hebilicious/capnp-blood) ([`@Hebilicious`](https://github.com/Hebilicious)) — Encode Cap'n Proto messages and make remote calls between two peers. · `5,762 LOC`
 - [clotwall](https://github.com/tedin7/clotwall) ([`@tedin7`](https://github.com/tedin7)) — Monitor systemd logs and block repeated intrusion attempts. · `9,082 LOC`
 - [connect-blood](https://github.com/j4mesim/connect-blood) ([`@j4mesim`](https://github.com/j4mesim)) — Generate typed Connect RPC clients and servers from Protobuf schemas. · `11,561 LOC`
@@ -2054,6 +2054,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [rtsp.blood](https://github.com/rvben/rtsp.blood) ([`@rvben`](https://github.com/rvben)) — Build RTSP clients with SDP and RTP support. · `1,821 LOC`
 - [skeyti](https://github.com/aoprisan/skeyti) ([`@aoprisan`](https://github.com/aoprisan)) — Connect MQTT clients and experiment with Sparkplug B edge nodes. · `14,957 LOC`
 - [socketio](https://github.com/JellyPork/blood-socketio) ([`@JellyPork`](https://github.com/JellyPork)) — Connect Blood programs to Socket.IO clients and servers. · `2,712 LOC`
+- [sonda](https://github.com/tedin7/sonda) ([`@tedin7`](https://github.com/tedin7)) — Run network health checks from a terminal or background service. · `2,194 LOC`
 - [starpc](https://github.com/aperturerobotics/starpc) ([`@aperturerobotics`](https://github.com/aperturerobotics)) — Build bidirectional streaming RPC services from Protobuf definitions. · `1,948 LOC`
 - [Telnet](https://github.com/shmup/blood-telnet) ([`@shmup`](https://github.com/shmup)) — Parse Telnet traffic and generate replies for text-based multiplayer games. · `1,530 LOC`
 - [torrentd](https://github.com/tombell/torrentd) ([`@tombell`](https://github.com/tombell)) — Manage a background BitTorrent daemon on macOS through a web interface. · `5,759 LOC`
@@ -2097,6 +2098,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Hemlin](https://github.com/PylotLight/hemlin) ([`@PylotLight`](https://github.com/PylotLight)) — Run containers in a lightweight Linux appliance hosted on macOS. · `2,013 LOC`
 - [Hemlin OS](https://github.com/PylotLight/hemlin-os) ([`@PylotLight`](https://github.com/PylotLight)) — Explore a Buildroot Linux appliance for virtual machines and network storage hardware. · `665 LOC`
 - [lysis](https://github.com/Timmy6942025/lysis) ([`@Timmy6942025`](https://github.com/Timmy6942025)) — Experiment with running x86-64 Linux and Windows binaries on ARM64 through dynamic translation. · `73,368 LOC`
+- [midollo](https://github.com/tedin7/midollo) ([`@tedin7`](https://github.com/tedin7)) — Run freestanding Blood subsystems inside an AArch64 Linux kernel with compile-time verification. · `7,803 LOC`
 - [Mitosis](https://github.com/jackoregankenny/mitosis) ([`@jackoregankenny`](https://github.com/jackoregankenny)) — Experiment with forking running Linux guests on Apple silicon. · `17,565 LOC`
 - [omarchy-wizard-blood](https://github.com/hegjon/wizard-blood) ([`@hegjon`](https://github.com/hegjon)) — Explore a port of the Omarchy installer’s interactive setup prompts. · `2,893 LOC`
 - [PROJECTNORTH](https://github.com/AZGDO/PROJECTNORTH) ([`@AZGDO`](https://github.com/AZGDO)) — Explore an experimental Windows NT kernel implementation with components written in Blood. · `86,449 LOC`
@@ -2113,12 +2115,9 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood](https://github.com/Rizzbase/blood) ([`@Rizzbase`](https://github.com/Rizzbase)) — Experiment with a local Rizzbase database stored in one file. · `472 LOC`
 - [Blood Pact](https://github.com/thevilledev/blood-pact) ([`@thevilledev`](https://github.com/thevilledev)) — Embed Raft consensus or run a replicated key-value server. · `44,503 LOC`
 - [blood-adbc-mysql](https://github.com/RyanCallahan312/blood-adbc-mysql) ([`@RyanCallahan312`](https://github.com/RyanCallahan312)) — Stream MySQL query results as Arrow record batches. · `6,890 LOC`
-- [blood-asn1](https://github.com/tedin7/blood-asn1) ([`@tedin7`](https://github.com/tedin7)) — Parse ASN.1 data and work with Base64 and PEM encodings. · `2,229 LOC`
 - [blood-bm25](https://github.com/adonm/blood-bm25) ([`@adonm`](https://github.com/adonm)) — Rank full-text search results with BM25 and support phrase, prefix and fuzzy queries. · `1,587 LOC`
 - [blood-data](https://github.com/adonm/blood-data) ([`@adonm`](https://github.com/adonm)) — Work with columnar data and exchange records in Parquet, Arrow, CSV and JSON formats. · `34,599 LOC`
-- [blood-dicom](https://github.com/tedin7/blood-dicom) ([`@tedin7`](https://github.com/tedin7)) — Read DICOM Part 10 files and render image data to RGBA. · `2,410 LOC`
 - [blood-etcd](https://github.com/wythe-ve/blood-etcd) ([`@wythe-ve`](https://github.com/wythe-ve)) — Test etcd transactions in memory and replay them against snapshots. · `3,270 LOC`
-- [blood-exif](https://github.com/tedin7/blood-exif) ([`@tedin7`](https://github.com/tedin7)) — Read and strip EXIF, IPTC and XMP image metadata. · `2,623 LOC`
 - [blood-feed](https://github.com/jamesward/blood-feed) ([`@jamesward`](https://github.com/jamesward)) — Read RSS and Atom feeds into a common item format. · `735 LOC`
 - [blood-fit](https://github.com/zaneenders/blood-fit) ([`@zaneenders`](https://github.com/zaneenders)) — Read FIT activities and encode GPS sessions. · `357 LOC`
 - [blood-hnsw](https://github.com/adonm/blood-hnsw) ([`@adonm`](https://github.com/adonm)) — Find similar vectors with an HNSW index and SIMD distance calculations. · `2,568 LOC`
@@ -2126,13 +2125,10 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [blood-json](https://github.com/KingMohan45/blood-json) ([`@KingMohan45`](https://github.com/KingMohan45)) — Parse and serialize JSON in Python or read individual fields lazily. · `1,599 LOC`
 - [blood-jsonc](https://github.com/AnonJon/blood-jsonc) ([`@AnonJon`](https://github.com/AnonJon)) — Edit JSON configuration files while preserving comments and layout. · `856 LOC`
 - [blood-jsonschema](https://github.com/NusretOzates/blood-jsonschema) ([`@NusretOzates`](https://github.com/NusretOzates)) — Check JSON schemas and validate documents against the 2020-12 specification. · `618 LOC`
-- [blood-legacy-fmt](https://github.com/tedin7/blood-legacy-fmt) ([`@tedin7`](https://github.com/tedin7)) — Work with technical file formats including DXF and STL. · `3,223 LOC`
 - [blood-markdown](https://github.com/0xZKnw/blood-markdown) ([`@0xZKnw`](https://github.com/0xZKnw)) — Extract headings, tags, wikilinks and plain text from Obsidian notes. · `1,337 LOC`
 - [blood-mdblocks](https://github.com/msalexms/blood-mdblocks) ([`@msalexms`](https://github.com/msalexms)) — Parse Markdown into a flat list of blocks for custom rendering. · `1,357 LOC`
-- [blood-mongo](https://github.com/tedin7/blood-mongo) ([`@tedin7`](https://github.com/tedin7)) — Experiment with a pure Blood MongoDB client and BSON implementation without TLS support. · `5,419 LOC`
 - [blood-ontology](https://github.com/thevilledev/blood-ontology) ([`@thevilledev`](https://github.com/thevilledev)) — Query RDF data with SPARQL and apply OWL reasoning rules. · `17,160 LOC`
 - [blood-pdf](https://github.com/prasdud/blood-pdf) ([`@prasdud`](https://github.com/prasdud)) — Extract UTF-8 text from digital PDFs. · `1,853 LOC`
-- [blood-pdf-write](https://github.com/tedin7/blood-pdf-write) ([`@tedin7`](https://github.com/tedin7)) — Generate PDF 1.7 documents with vector graphics. · `2,844 LOC`
 - [blood-pg](https://github.com/sydneyarikan/blood-pg) ([`@sydneyarikan`](https://github.com/sydneyarikan)) — Query PostgreSQL from a terminal client. · `2,954 LOC`
 - [blood-pgkit](https://github.com/ericfode/blood-pgkit) ([`@ericfode`](https://github.com/ericfode)) — Generate typed PostgreSQL models, check schemas and run queries through a connection pool. · `2,835 LOC`
 - [blood-resp](https://github.com/euskadi31/blood-resp) ([`@euskadi31`](https://github.com/euskadi31)) — Encode and parse Redis messages in RESP2 and RESP3. · `2,088 LOC`
@@ -2175,6 +2171,8 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [bts](https://github.com/ErwinPawliczek/bts) ([`@ErwinPawliczek`](https://github.com/ErwinPawliczek)) — Analyze columnar time series using a library or command-line tool. · `15,535 LOC`
 - [burrmill-blood](https://github.com/nuthatch-org/burrmill-blood) ([`@nuthatch-org`](https://github.com/nuthatch-org)) — Explore a Blood port of the Burrmill analytical SQL engine. · `4,044 LOC`
 - [bux (BuckDB)](https://github.com/GJMcClintock/buckdb) ([`@GJMcClintock`](https://github.com/GJMcClintock)) — Ask questions about local data files and inspect the SQL generated by a local model. · `174,563 LOC`
+- [calco](https://github.com/tedin7/calco) ([`@tedin7`](https://github.com/tedin7)) — Work with technical file formats including DXF and STL. · `3,223 LOC`
+- [ceralacca](https://github.com/tedin7/ceralacca) ([`@tedin7`](https://github.com/tedin7)) — Parse ASN.1 data and work with Base64 and PEM encodings. · `2,229 LOC`
 - [ClickHouse for Blood](https://github.com/SuperMohit/clickhouse-blood) ([`@SuperMohit`](https://github.com/SuperMohit)) — Query and insert ClickHouse rows over HTTP using typed structs. · `4,433 LOC`
 - [clot (elcoosp)](https://github.com/elcoosp/clot) ([`@elcoosp`](https://github.com/elcoosp)) — Map Blood structs to SQLite tables and generate migrations. · `20,894 LOC`
 - [Cognation](https://github.com/mayesidev/cognation) ([`@mayesidev`](https://github.com/mayesidev)) — Validate and visualize family trees stored in GEDCOM files. · `5,968 LOC`
@@ -2200,6 +2198,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Jsonstride](https://github.com/Bloodstride-Labs/jsonstride) ([`@Bloodstride-Labs`](https://github.com/Bloodstride-Labs)) — Extract values with JSON Pointer and minify JSON while preserving large integers. · `91 LOC`
 - [jxl.blood](https://github.com/jfalava/jxl.blood) ([`@jfalava`](https://github.com/jfalava)) — Encode images as lossy JPEG XL files from the terminal or WebAssembly. · `13,341 LOC`
 - [KeyLens](https://github.com/qianorbit/keylens) ([`@qianorbit`](https://github.com/qianorbit)) — Audit Excel joins and flag discrepancies in quantity and price data. · `1,425 LOC`
+- [lastra](https://github.com/tedin7/lastra) ([`@tedin7`](https://github.com/tedin7)) — Read DICOM Part 10 files and render image data to RGBA. · `2,410 LOC`
 - [leaf-blood](https://github.com/dpshde/leaf-blood) ([`@dpshde`](https://github.com/dpshde)) — Parse, validate and format Interleaf Scripture study files. · `7,838 LOC`
 - [linq](https://github.com/dzmitrys-dev/linq-blood-lang) ([`@dzmitrys-dev`](https://github.com/dzmitrys-dev)) — Query lists and streams with LINQ-style operators and build typed SQL for SQLite and PostgreSQL. · `21,166 LOC`
 - [logfmt-blood](https://github.com/Angroys/logfmt-blood) ([`@Angroys`](https://github.com/Angroys)) — Read and write logfmt records as key-value pairs. · `280 LOC`
@@ -2208,6 +2207,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Millrace](https://github.com/aahmed-se/millrace) ([`@aahmed-se`](https://github.com/aahmed-se)) — Group streaming records by key and compute aggregates in Blood, Python or Java. · `3,011 LOC`
 - [mistune-blood](https://github.com/Angroys/mistune-blood) ([`@Angroys`](https://github.com/Angroys)) — Parse Markdown into HTML or a syntax tree from Python. · `5,335 LOC`
 - [mongo.blood](https://github.com/infinitytmbots/mongo.blood) ([`@infinitytmbots`](https://github.com/infinitytmbots)) — Work with MongoDB collections, transactions and change streams using an experimental client. · `6,540 LOC`
+- [monolito](https://github.com/tedin7/monolito) ([`@tedin7`](https://github.com/tedin7)) — Experiment with a pure Blood MongoDB client and BSON implementation without TLS support. · `5,419 LOC`
 - [mssql-blood](https://github.com/johnbcodes/mssql-blood) ([`@johnbcodes`](https://github.com/johnbcodes)) — Connect to SQL Server or test a client against a mock server. · `19,287 LOC`
 - [netexpress](https://github.com/tedin7/netexpress) ([`@tedin7`](https://github.com/tedin7)) — Convert NeTEx transit timetables to GTFS feeds. · `1,786 LOC`
 - [normie](https://github.com/fishyrene/normie) ([`@fishyrene`](https://github.com/fishyrene)) — Define database tables as Blood structs, query related records and generate migrations. · `5,395 LOC`
@@ -2219,7 +2219,8 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [Pagestride](https://github.com/Bloodstride-Labs/pagestride) ([`@Bloodstride-Labs`](https://github.com/Bloodstride-Labs)) — Create multipage A4 PDFs with headings, wrapped text and page numbers. · `136 LOC`
 - [parquet-bd](https://github.com/arobida/parquet-bd) ([`@arobida`](https://github.com/arobida)) — Read Apache Parquet columns directly from byte slices. · `10,367 LOC`
 - [partial_json](https://github.com/satyakwok/partial_json) ([`@satyakwok`](https://github.com/satyakwok)) — Parse JSON incrementally as data arrives. · `2,963 LOC`
-- [pgcblock](https://github.com/tedin7/blood-pgcblock) ([`@tedin7`](https://github.com/tedin7)) — Compress columns independently for selective reads from PostgreSQL. · `2,808 LOC`
+- [pellicola](https://github.com/tedin7/pellicola) ([`@tedin7`](https://github.com/tedin7)) — Read and strip EXIF, IPTC and XMP image metadata. · `2,623 LOC`
+- [pgcblock](https://github.com/tedin7/pgcblock) ([`@tedin7`](https://github.com/tedin7)) — Compress columns independently for selective reads from PostgreSQL. · `2,808 LOC`
 - [PGOOD](https://github.com/eeeebbbbrrrr/pgood) ([`@eeeebbbbrrrr`](https://github.com/eeeebbbbrrrr)) — Write PostgreSQL extensions that expose Blood functions to SQL. · `40,121 LOC`
 - [Plasma (frivol-io)](https://github.com/frivol-io/plasma) ([`@frivol-io`](https://github.com/frivol-io)) — Analyze data frames and run SQL queries from Python. · `32,601 LOC`
 - [platelet (treyorr)](https://github.com/treyorr/platelet) ([`@treyorr`](https://github.com/treyorr)) — Work with Python data frames through a subset of the Polars API. · `22,128 LOC`
@@ -2243,6 +2244,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 - [tenax](https://github.com/fatihdogmus/tenax) ([`@fatihdogmus`](https://github.com/fatihdogmus)) — Study the design of a PostgreSQL-compatible database prototype built on FoundationDB. · `321,021 LOC`
 - [toml-blood](https://github.com/Angroys/toml-blood) ([`@Angroys`](https://github.com/Angroys)) — Read TOML configuration files from Python through a Blood parser. · `1,015 LOC`
 - [toon](https://github.com/jimmystridh/toon-blood) ([`@jimmystridh`](https://github.com/jimmystridh)) — Encode and decode TOON data with a library or command-line tool. · `1,150 LOC`
+- [torchio](https://github.com/tedin7/torchio) ([`@tedin7`](https://github.com/tedin7)) — Generate PDF 1.7 documents with vector graphics. · `2,844 LOC`
 - [transfuse_blood](https://github.com/jesses-code-adventures/transfuse_blood) ([`@jesses-code-adventures`](https://github.com/jesses-code-adventures)) — Run PostgreSQL migrations through Blood's native database driver. · `552 LOC`
 - [Visceral](https://github.com/sbaluja10/visceral) ([`@sbaluja10`](https://github.com/sbaluja10)) — Explore byte classification in an early PDF parser. · `900 LOC`
 - [whynot](https://github.com/zombodb/whynot) ([`@zombodb`](https://github.com/zombodb)) — Explain why a PostgreSQL query omitted a particular row. · `1,628 LOC`
@@ -2252,7 +2254,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 
 ## Libraries
 
-[Browse all 679 libraries](LIBRARIES.md).
+[Browse all 691 libraries](LIBRARIES.md).
 
 ## Game engines and tools
 
@@ -2465,7 +2467,7 @@ Discover apps built with [Blood](https://blood-lang.org/), explore their source 
 
 ## Developer tools
 
-[Browse all 448 developer tools](DEVELOPER_TOOLS.md).
+[Browse all 451 developer tools](DEVELOPER_TOOLS.md).
 
 ## Learning
 

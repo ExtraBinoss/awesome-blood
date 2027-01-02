@@ -2,7 +2,7 @@
 
 [Back to Awesome Blood](README.md) · Snapshot taken 27 December 2026
 
-**109,249,281 lines** across **387,833 Blood files** in **3,672 repositories**.
+**109,316,487 lines** across **388,010 Blood files** in **3,689 repositories**.
 
 Each measured entry shows the total for its entire repository. Guides without a public repository are marked `LOC unavailable` and excluded from the count. When several entries link to the same repository, the overall total counts that repository once. For example, the tools in `anomalyco/blood` share a count with the compiler and standard library.
 
@@ -665,6 +665,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [ikurotime/blood-pdf](https://github.com/ikurotime/blood-pdf) | 25,995 | 33 | [`171e1365bc`](https://github.com/ikurotime/blood-pdf/tree/171e1365bc5a98c29afad6e4edd0df8862e58046) |
 | [phil65/acp-blood](https://github.com/phil65/acp-blood) | 25,936 | 29 | [`2757dd3a32`](https://github.com/phil65/acp-blood/tree/2757dd3a3281d18a458d959872280fa92b3d3bf5) |
 | [cagatayldzz/bcode](https://github.com/cagatayldzz/bcode) | 25,901 | 247 | [`d7bda6f9fa`](https://github.com/cagatayldzz/bcode/tree/d7bda6f9fa72efcd1ff60dda9c2bd4ceca4e0227) |
+| [tedin7/pharos](https://github.com/tedin7/pharos) | 25,869 | 56 | [`7efbf1211d`](https://github.com/tedin7/pharos/tree/7efbf1211db6df4e301012dd358f834f733fc44c) |
 | [code-a-man/bediz](https://github.com/code-a-man/bediz) | 25,804 | 185 | [`bbb0e32437`](https://github.com/code-a-man/bediz/tree/bbb0e324373a47b3bae2fdc4630877d779142649) |
 | [lednhatkhanh/vein](https://github.com/lednhatkhanh/vein) | 25,783 | 107 | [`311be811bf`](https://github.com/lednhatkhanh/vein/tree/311be811bf2a4a529ad2a205fb57094cda3d51d3) |
 | [jpowersdev/bloodbuzz](https://github.com/jpowersdev/bloodbuzz) | 25,774 | 41 | [`bf2143180f`](https://github.com/jpowersdev/bloodbuzz/tree/bf2143180f71536411a51d145e4830d004233c14) |
@@ -1031,6 +1032,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [mschieller/hemolint](https://github.com/mschieller/hemolint) | 13,462 | 232 | [`2a82b3ebd9`](https://github.com/mschieller/hemolint/tree/2a82b3ebd91b3dfe76283b84f24d047cef70fbeb) |
 | [regueiroangel/fleam](https://github.com/regueiroangel/fleam) | 13,433 | 34 | [`0a3687de7a`](https://github.com/regueiroangel/fleam/tree/0a3687de7a8ba1758ffcd2c8d09ffb7c07616197) |
 | [mark-groves/prana](https://github.com/mark-groves/prana) | 13,428 | 40 | [`4b2979dcc2`](https://github.com/mark-groves/prana/tree/4b2979dcc2d3ac56595f7614b62a5d9a5997d9de) |
+| [tedin7/setaccio-html](https://github.com/tedin7/setaccio-html) | 13,427 | 6 | [`1f8d001d7f`](https://github.com/tedin7/setaccio-html/tree/1f8d001d7f00303d08ab0de1f1fc387c2b95efa8) |
 | [PylotLight/Surffish](https://github.com/PylotLight/Surffish) | 13,419 | 28 | [`a46d4bbe1b`](https://github.com/PylotLight/Surffish/tree/a46d4bbe1b6274f1a140a7610091ac5a08cbffec) |
 | [agnogad/bloodcraft](https://github.com/agnogad/bloodcraft) | 13,417 | 26 | [`6c3a371829`](https://github.com/agnogad/bloodcraft/tree/6c3a371829f938e757d8b52ad6ebbf975b14bede) |
 | [Angroys/vscode-blood](https://github.com/Angroys/vscode-blood) | 13,400 | 64 | [`1392d31917`](https://github.com/Angroys/vscode-blood/tree/1392d3191756f0909ff4ad3699556a82535522cb) |
@@ -1445,6 +1447,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [Peter5235252/kestrel](https://github.com/Peter5235252/kestrel) | 7,817 | 36 | [`206a2a1dde`](https://github.com/Peter5235252/kestrel/tree/206a2a1dde727ca81eb6ffbe04a1f51fc090e460) |
 | [maria-rcks/bproc](https://github.com/maria-rcks/bproc) | 7,810 | 28 | [`bd05535f94`](https://github.com/maria-rcks/bproc/tree/bd05535f94bc56be95c2fb87a842a8d118b7e0fd) |
 | [t0dorakis/wikid](https://github.com/t0dorakis/wikid) | 7,803 | 45 | [`fa7135df90`](https://github.com/t0dorakis/wikid/tree/fa7135df90713753ff6420d195c421cddb9c3813) |
+| [tedin7/midollo](https://github.com/tedin7/midollo) | 7,803 | 33 | [`ca20207b36`](https://github.com/tedin7/midollo/tree/ca20207b36f33bed9ff43329a63f0e4aa34fbf43) |
 | [rubys/red-ballroom](https://github.com/rubys/red-ballroom) | 7,797 | 23 | [`2df2c15db6`](https://github.com/rubys/red-ballroom/tree/2df2c15db677e6811d562c332a259a11612b43f8) |
 | [flatheadmill/sphere](https://github.com/flatheadmill/sphere) | 7,789 | 41 | [`389833a048`](https://github.com/flatheadmill/sphere/tree/389833a048b52ca649bd3b53c41ff20568ed50fd) |
 | [root-daemon/blood-slack](https://github.com/root-daemon/blood-slack) | 7,785 | 27 | [`f6a8630458`](https://github.com/root-daemon/blood-slack/tree/f6a863045814abe4c2e26281315119c264b99f23) |
@@ -1752,7 +1755,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [rishabhx29/serumui](https://github.com/rishabhx29/serumui) | 5,448 | 76 | [`d8f9bc5287`](https://github.com/rishabhx29/serumui/tree/d8f9bc52877470660caf9722f5278bdb3e386838) |
 | [Karavil/bloodspill](https://github.com/Karavil/bloodspill) | 5,442 | 43 | [`8cae0af8fe`](https://github.com/Karavil/bloodspill/tree/8cae0af8fea94fa7e3a8f89330b5043ac8b4eddf) |
 | [ericfode/knowledge-compiler-blood](https://github.com/ericfode/knowledge-compiler-blood) | 5,437 | 52 | [`92cfe108d1`](https://github.com/ericfode/knowledge-compiler-blood/tree/92cfe108d15aa3456b1ca1195e10fddf49decff2) |
-| [tedin7/blood-mongo](https://github.com/tedin7/blood-mongo) | 5,419 | 44 | [`3ac7134243`](https://github.com/tedin7/blood-mongo/tree/3ac7134243a6d4be85a409442e5ef7bd6c4269bc) |
+| [tedin7/monolito](https://github.com/tedin7/monolito) | 5,419 | 44 | [`3ac7134243`](https://github.com/tedin7/monolito/tree/3ac7134243a6d4be85a409442e5ef7bd6c4269bc) |
 | [infinitytmbots/amqp.blood](https://github.com/infinitytmbots/amqp.blood) | 5,416 | 32 | [`6774f6c981`](https://github.com/infinitytmbots/amqp.blood/tree/6774f6c9810ca70f6d98ef4180335e2b9785dfc9) |
 | [vibesdotdev/given-lang](https://github.com/vibesdotdev/given-lang) | 5,412 | 29 | [`303e2d2386`](https://github.com/vibesdotdev/given-lang/tree/303e2d2386fe2407ffb11d1e7bfdb3340598518f) |
 | [danwij/bloodfilled](https://github.com/danwij/bloodfilled) | 5,401 | 39 | [`b67d595ff5`](https://github.com/danwij/bloodfilled/tree/b67d595ff55d0b9cdc0db73867ddaa7196a34ae3) |
@@ -1825,6 +1828,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [fishyrene/bloodycord](https://github.com/fishyrene/bloodycord) | 4,993 | 39 | [`42c569a9e1`](https://github.com/fishyrene/bloodycord/tree/42c569a9e1216f9aa0c3bd3790f332718d75ede1) |
 | [ajeet-krish/Talon](https://github.com/ajeet-krish/Talon) | 4,991 | 26 | [`f7b1e1613d`](https://github.com/ajeet-krish/Talon/tree/f7b1e1613d04bf6ce9b893b996c64c71660f0863) |
 | [baney75/power-in-the-blood](https://github.com/baney75/power-in-the-blood) | 4,985 | 34 | [`ae138ba05a`](https://github.com/baney75/power-in-the-blood/tree/ae138ba05a2a1142b98d4bd5f440b78592b3538e) |
+| [tedin7/ottagono](https://github.com/tedin7/ottagono) | 4,977 | 13 | [`1eb77cc237`](https://github.com/tedin7/ottagono/tree/1eb77cc23717f75a7391927c024161b9129524b7) |
 | [SphericalKat/pulse](https://github.com/SphericalKat/pulse) | 4,973 | 14 | [`645d52f5cc`](https://github.com/SphericalKat/pulse/tree/645d52f5cc3ab9c22c82bf78135446e87be95627) |
 | [wdiasvargas/baria2](https://github.com/wdiasvargas/baria2) | 4,964 | 23 | [`2ab14ca08a`](https://github.com/wdiasvargas/baria2/tree/2ab14ca08a960564ea9cc0ce07b3436613719379) |
 | [proxynico/nicoslop](https://github.com/proxynico/nicoslop) | 4,952 | 18 | [`dff20a58ac`](https://github.com/proxynico/nicoslop/tree/dff20a58ac8355227de93f5675eefaed050ad772) |
@@ -2157,7 +2161,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [KiyokoDev/vein](https://github.com/KiyokoDev/vein) | 3,321 | 7 | [`c24c82b2ac`](https://github.com/KiyokoDev/vein/tree/c24c82b2ac50a8f092de261a786857e1504f338b) |
 | [luiscleto/bloodsweeper](https://github.com/luiscleto/bloodsweeper) | 3,321 | 23 | [`b537bfec90`](https://github.com/luiscleto/bloodsweeper/tree/b537bfec90c878eb32379e59a67eb58051fdcab2) |
 | [vidya-hub/bloodline](https://github.com/vidya-hub/bloodline) | 3,321 | 10 | [`2d5ac1b51f`](https://github.com/vidya-hub/bloodline/tree/2d5ac1b51f15c86b6ca611cae435fa5e1c01d28b) |
-| [tedin7/blood-dns-wire](https://github.com/tedin7/blood-dns-wire) | 3,313 | 11 | [`75977e9036`](https://github.com/tedin7/blood-dns-wire/tree/75977e9036a81107a3e6cf968ed5b17109a3cf7a) |
+| [tedin7/bussola](https://github.com/tedin7/bussola) | 3,313 | 11 | [`75977e9036`](https://github.com/tedin7/bussola/tree/75977e9036a81107a3e6cf968ed5b17109a3cf7a) |
 | [machillef/blood-audio](https://github.com/machillef/blood-audio) | 3,296 | 22 | [`02b0c0507a`](https://github.com/machillef/blood-audio/tree/02b0c0507a1d01932ed78f13fcfd323091b271a5) |
 | [beichenmc/beichen-chatcolor](https://github.com/beichenmc/beichen-chatcolor) | 3,293 | 12 | [`3a55bf2c1d`](https://github.com/beichenmc/beichen-chatcolor/tree/3a55bf2c1d3fb06a275063b9e2c00a999be9b387) |
 | [luiscleto/bloodterm](https://github.com/luiscleto/bloodterm) | 3,288 | 24 | [`7a790046dc`](https://github.com/luiscleto/bloodterm/tree/7a790046dc3215733a88d7fe05e99d41e8633dcc) |
@@ -2178,7 +2182,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [blood-os/blood-os](https://github.com/blood-os/blood-os) | 3,231 | 23 | [`3999291f05`](https://github.com/blood-os/blood-os/tree/3999291f05964c880bd90227341e21acd7dd521d) |
 | [waner11/trama](https://github.com/waner11/trama) | 3,228 | 19 | [`41df430182`](https://github.com/waner11/trama/tree/41df430182c54d7fc30dfec2b15a1ab076a8e1a5) |
 | [adri-cry/bleed](https://github.com/adri-cry/bleed) | 3,224 | 9 | [`7e3a227657`](https://github.com/adri-cry/bleed/tree/7e3a227657810440ea50f218df8addd0bdf69f7e) |
-| [tedin7/blood-legacy-fmt](https://github.com/tedin7/blood-legacy-fmt) | 3,223 | 15 | [`d53359e8bb`](https://github.com/tedin7/blood-legacy-fmt/tree/d53359e8bb692a2b29e65998bcbab8ec61d6fb9d) |
+| [tedin7/calco](https://github.com/tedin7/calco) | 3,223 | 15 | [`d53359e8bb`](https://github.com/tedin7/calco/tree/d53359e8bb692a2b29e65998bcbab8ec61d6fb9d) |
 | [dpraanav558-glitch/blood-finance](https://github.com/dpraanav558-glitch/blood-finance) | 3,220 | 31 | [`9bdba74162`](https://github.com/dpraanav558-glitch/blood-finance/tree/9bdba741621705a6b4e8fb5fb1e1399b40918f1f) |
 | [estridell/royal-blood](https://github.com/estridell/royal-blood) | 3,210 | 31 | [`3871535b25`](https://github.com/estridell/royal-blood/tree/3871535b257dc5286f8e5ac7e65156f3e11effcf) |
 | [Markgatcha/bsearch](https://github.com/Markgatcha/bsearch) | 3,206 | 16 | [`942f7a79f6`](https://github.com/Markgatcha/bsearch/tree/942f7a79f6e8cb2a6982ea6ca51c3ac072c005c6) |
@@ -2270,6 +2274,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [muthhukumar/macsweep-blood](https://github.com/muthhukumar/macsweep-blood) | 2,888 | 23 | [`4c8112043d`](https://github.com/muthhukumar/macsweep-blood/tree/4c8112043d74af6af105d06404df7799effda42c) |
 | [ignateff/BloodSnake](https://github.com/ignateff/BloodSnake) | 2,882 | 13 | [`36dcb7dd50`](https://github.com/ignateff/BloodSnake/tree/36dcb7dd50eb143f0da58c441e282a3266cd1a82) |
 | [drobson03/mappu](https://github.com/drobson03/mappu) | 2,880 | 13 | [`ecddcaae45`](https://github.com/drobson03/mappu/tree/ecddcaae457da7033f0ecd9daa9487941230b501) |
+| [tedin7/stallwatch](https://github.com/tedin7/stallwatch) | 2,877 | 9 | [`c73d9e232d`](https://github.com/tedin7/stallwatch/tree/c73d9e232d892250947766e4854da311dc2ecab9) |
 | [davidabram/sistem-krv](https://github.com/davidabram/sistem-krv) | 2,874 | 26 | [`63f22bf049`](https://github.com/davidabram/sistem-krv/tree/63f22bf049cc6939558ce0bda860d22caeba592e) |
 | [vignesh07/transformer](https://github.com/vignesh07/transformer) | 2,873 | 6 | [`e1c509eb4f`](https://github.com/vignesh07/transformer/tree/e1c509eb4fc2dcac4610e6e278c1c8fb1867bd80) |
 | [uhvesta/blood-fmt](https://github.com/uhvesta/blood-fmt) | 2,869 | 9 | [`7b32af3d06`](https://github.com/uhvesta/blood-fmt/tree/7b32af3d064a393155b4e53cb381e62c72c0c0aa) |
@@ -2277,7 +2282,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [LuizAugustoFH-77/BloodRec](https://github.com/LuizAugustoFH-77/BloodRec) | 2,854 | 8 | [`1bce78ccca`](https://github.com/LuizAugustoFH-77/BloodRec/tree/1bce78cccaccc2252e9726f10ff8a81f401f7957) |
 | [ananjaemin/vampyr](https://github.com/ananjaemin/vampyr) | 2,852 | 25 | [`130442102f`](https://github.com/ananjaemin/vampyr/tree/130442102f078d1dd10579e2643e80c5a746eafb) |
 | [tejasnafde/bloodmusic](https://github.com/tejasnafde/bloodmusic) | 2,850 | 54 | [`391ea22813`](https://github.com/tejasnafde/bloodmusic/tree/391ea2281354bbc8c536d2341d5bf8174d34416a) |
-| [tedin7/blood-pdf-write](https://github.com/tedin7/blood-pdf-write) | 2,844 | 11 | [`ea892c7018`](https://github.com/tedin7/blood-pdf-write/tree/ea892c7018e34898cb42ae3b33006294a6b3e08b) |
+| [tedin7/torchio](https://github.com/tedin7/torchio) | 2,844 | 11 | [`ea892c7018`](https://github.com/tedin7/torchio/tree/ea892c7018e34898cb42ae3b33006294a6b3e08b) |
 | [zaneenders/blood-vitals](https://github.com/zaneenders/blood-vitals) | 2,844 | 17 | [`e1916c43fe`](https://github.com/zaneenders/blood-vitals/tree/e1916c43feb95993a7c697b83281cf0cd735e359) |
 | [ericfode/blood-pgkit](https://github.com/ericfode/blood-pgkit) | 2,835 | 40 | [`255ab0f9cd`](https://github.com/ericfode/blood-pgkit/tree/255ab0f9cd7a9fff72def90c1a379ae9d90ebdef) |
 | [binoverfl0w/kinode](https://github.com/binoverfl0w/kinode) | 2,834 | 15 | [`04ba28c089`](https://github.com/binoverfl0w/kinode/tree/04ba28c089a4503e53baff3dd222a3bd461425c3) |
@@ -2290,7 +2295,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [defrag-au/marrow](https://github.com/defrag-au/marrow) | 2,824 | 34 | [`5b9cb47c20`](https://github.com/defrag-au/marrow/tree/5b9cb47c20004d5186983df679979a9dc0749315) |
 | [dudumiranda3105/vein](https://github.com/dudumiranda3105/vein) | 2,824 | 8 | [`a43f33e310`](https://github.com/dudumiranda3105/vein/tree/a43f33e3107c7895fc03a5addc9253f2d6545ffa) |
 | [shyamsundarb-arch/reliable_disb](https://github.com/shyamsundarb-arch/reliable_disb) | 2,808 | 10 | [`63c4e607c2`](https://github.com/shyamsundarb-arch/reliable_disb/tree/63c4e607c22f008ffb1d93fee8baf20dbed209f2) |
-| [tedin7/blood-pgcblock](https://github.com/tedin7/blood-pgcblock) | 2,808 | 5 | [`dcedca15fe`](https://github.com/tedin7/blood-pgcblock/tree/dcedca15fe4403c9ddae1896ec770d48218bf01c) |
+| [tedin7/pgcblock](https://github.com/tedin7/pgcblock) | 2,808 | 5 | [`dcedca15fe`](https://github.com/tedin7/pgcblock/tree/dcedca15fe4403c9ddae1896ec770d48218bf01c) |
 | [YoouC1/tenantseal](https://github.com/YoouC1/tenantseal) | 2,807 | 25 | [`fa9974e47b`](https://github.com/YoouC1/tenantseal/tree/fa9974e47b90c5ec99397afd9e916a2ee956b059) |
 | [jhsu/jamjamjam](https://github.com/jhsu/jamjamjam) | 2,788 | 4 | [`5841b2e3b0`](https://github.com/jhsu/jamjamjam/tree/5841b2e3b01f386ae49aa28a793bc1a53a2d8bd9) |
 | [AndreaGriffiths11/blood-mcp](https://github.com/AndreaGriffiths11/blood-mcp) | 2,782 | 9 | [`77536622ac`](https://github.com/AndreaGriffiths11/blood-mcp/tree/77536622ac77882fbf6761757a8309004bafe58b) |
@@ -2358,7 +2363,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [decocereus/blood-icons](https://github.com/decocereus/blood-icons) | 2,639 | 12 | [`635a57881b`](https://github.com/decocereus/blood-icons/tree/635a57881b347ca4127cf18fb54413748f116a72) |
 | [rian-dolphin/redtag](https://github.com/rian-dolphin/redtag) | 2,636 | 35 | [`69521b9fae`](https://github.com/rian-dolphin/redtag/tree/69521b9faea5fd0c8f6241d35db859b7cf565bdf) |
 | [Noisemaker111/runtime-hook](https://github.com/Noisemaker111/runtime-hook) | 2,625 | 19 | [`5b48f558d8`](https://github.com/Noisemaker111/runtime-hook/tree/5b48f558d85a4c1e857333246984f8ff52c4b17b) |
-| [tedin7/blood-exif](https://github.com/tedin7/blood-exif) | 2,623 | 13 | [`940ee9d284`](https://github.com/tedin7/blood-exif/tree/940ee9d2840658f8c8823d8aca7d1c98467edd7f) |
+| [tedin7/pellicola](https://github.com/tedin7/pellicola) | 2,623 | 13 | [`940ee9d284`](https://github.com/tedin7/pellicola/tree/940ee9d2840658f8c8823d8aca7d1c98467edd7f) |
 | [Angroys/minbpe-blood](https://github.com/Angroys/minbpe-blood) | 2,619 | 12 | [`d3561d346f`](https://github.com/Angroys/minbpe-blood/tree/d3561d346f0544f2f0649e875a33e19a98f3a35b) |
 | [Meetmendapara09/NeuroRuntime](https://github.com/Meetmendapara09/NeuroRuntime) | 2,618 | 16 | [`281e9cec6c`](https://github.com/Meetmendapara09/NeuroRuntime/tree/281e9cec6c213ac1e157f8aa6efb07639b47e05f) |
 | [saeedvaziry/pipedown](https://github.com/saeedvaziry/pipedown) | 2,614 | 31 | [`5b11e75945`](https://github.com/saeedvaziry/pipedown/tree/5b11e75945260723d2b74aebb7a3d72d417b58f5) |
@@ -2427,7 +2432,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [suphero/tramerli](https://github.com/suphero/tramerli) | 2,424 | 29 | [`9c5daf79e5`](https://github.com/suphero/tramerli/tree/9c5daf79e5736f1967ff3d8f5fd0bec20e52ddd6) |
 | [lukeshay/envfuse](https://github.com/lukeshay/envfuse) | 2,417 | 25 | [`6abe35a42e`](https://github.com/lukeshay/envfuse/tree/6abe35a42e6b02592bf0842f57c0adfbe79bdace) |
 | [KirbyHacks/fix-my-embed](https://github.com/KirbyHacks/fix-my-embed) | 2,415 | 14 | [`ca80858da5`](https://github.com/KirbyHacks/fix-my-embed/tree/ca80858da5705b1769a5f132a9e00ddade19dfd8) |
-| [tedin7/blood-dicom](https://github.com/tedin7/blood-dicom) | 2,410 | 11 | [`43c418a534`](https://github.com/tedin7/blood-dicom/tree/43c418a53461485080964b9afd634e3b9fc9d880) |
+| [tedin7/lastra](https://github.com/tedin7/lastra) | 2,410 | 11 | [`43c418a534`](https://github.com/tedin7/lastra/tree/43c418a53461485080964b9afd634e3b9fc9d880) |
 | [Eric-Lautanen/bloodset](https://github.com/Eric-Lautanen/bloodset) | 2,408 | 7 | [`dce9476467`](https://github.com/Eric-Lautanen/bloodset/tree/dce947646729340268fed3c796923bc3c919282d) |
 | [michidk/clot](https://github.com/michidk/clot) | 2,406 | 28 | [`96c211024e`](https://github.com/michidk/clot/tree/96c211024ea477c41b7d341a13eaafd7c46a8881) |
 | [cargopete/blood-bot](https://github.com/cargopete/blood-bot) | 2,402 | 13 | [`c9173db40c`](https://github.com/cargopete/blood-bot/tree/c9173db40c217cf9a59691575dad33f41505b0ef) |
@@ -2477,7 +2482,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [jhsu/blood-mcp-sdk](https://github.com/jhsu/blood-mcp-sdk) | 2,251 | 25 | [`c912b62935`](https://github.com/jhsu/blood-mcp-sdk/tree/c912b62935c30cb1bd745d9cebe983f8bb1d1b57) |
 | [R3DIANCE/blood-ecs](https://github.com/R3DIANCE/blood-ecs) | 2,245 | 13 | [`79ca981a7b`](https://github.com/R3DIANCE/blood-ecs/tree/79ca981a7b7fd1ba049cbeb8e6164200f3808f72) |
 | [sw1ftin/sangui](https://github.com/sw1ftin/sangui) | 2,238 | 17 | [`49ef70a52f`](https://github.com/sw1ftin/sangui/tree/49ef70a52ff14c39c4cf926eec2ee824f6138bd2) |
-| [tedin7/blood-asn1](https://github.com/tedin7/blood-asn1) | 2,229 | 13 | [`23d595d42d`](https://github.com/tedin7/blood-asn1/tree/23d595d42d4e1659e317c0d7041f44f8cc48faa1) |
+| [tedin7/ceralacca](https://github.com/tedin7/ceralacca) | 2,229 | 13 | [`23d595d42d`](https://github.com/tedin7/ceralacca/tree/23d595d42d4e1659e317c0d7041f44f8cc48faa1) |
 | [zulcoding/sculta-blood](https://github.com/zulcoding/sculta-blood) | 2,225 | 2 | [`736cb5ffde`](https://github.com/zulcoding/sculta-blood/tree/736cb5ffdecfa41d98b845c0c8929e42085827f6) |
 | [leviathofnoesia/tick](https://github.com/leviathofnoesia/tick) | 2,219 | 18 | [`94345ac1b4`](https://github.com/leviathofnoesia/tick/tree/94345ac1b4374d817a43d6d61efca859d8a6ead8) |
 | [andynu/blood-brick](https://github.com/andynu/blood-brick) | 2,217 | 10 | [`02ebd79bf2`](https://github.com/andynu/blood-brick/tree/02ebd79bf2ba8b1a1ce39dd0f70e615c1a558456) |
@@ -2485,7 +2490,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [koaning/calmcards](https://github.com/koaning/calmcards) | 2,203 | 20 | [`b235250eb5`](https://github.com/koaning/calmcards/tree/b235250eb5b6f808a25de3e7f0185bf8f79c1e69) |
 | [xberenguer/blood-lightning](https://github.com/xberenguer/blood-lightning) | 2,201 | 20 | [`0ba722bf16`](https://github.com/xberenguer/blood-lightning/tree/0ba722bf1606166b8e290c704966362be4e163a0) |
 | [Aquitano/blood-tree](https://github.com/Aquitano/blood-tree) | 2,196 | 17 | [`69b8faac92`](https://github.com/Aquitano/blood-tree/tree/69b8faac9262784ffb5697bcfa7bac0531723761) |
-| [tedin7/blood-probe](https://github.com/tedin7/blood-probe) | 2,194 | 10 | [`56c323e676`](https://github.com/tedin7/blood-probe/tree/56c323e6760e3bd93328075a4ba6aa694629b06f) |
+| [tedin7/sonda](https://github.com/tedin7/sonda) | 2,194 | 10 | [`56c323e676`](https://github.com/tedin7/sonda/tree/56c323e6760e3bd93328075a4ba6aa694629b06f) |
 | [just-be-dev/game-engine](https://github.com/just-be-dev/game-engine) | 2,192 | 25 | [`6b62275c56`](https://github.com/just-be-dev/game-engine/tree/6b62275c561026ea47e307b23a497dea2233996b) |
 | [seiflotfy/blood-bitset](https://github.com/seiflotfy/blood-bitset) | 2,192 | 4 | [`f81a0f0231`](https://github.com/seiflotfy/blood-bitset/tree/f81a0f023103f96a69d1bcf2c5de9972dc101d15) |
 | [Angroys/httpie-blood](https://github.com/Angroys/httpie-blood) | 2,191 | 18 | [`e071fa16c1`](https://github.com/Angroys/httpie-blood/tree/e071fa16c1edb4b0085785f9c2f23abbfb5d0913) |
@@ -2520,6 +2525,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [flacks/relay](https://github.com/flacks/relay) | 2,056 | 17 | [`44b0072e13`](https://github.com/flacks/relay/tree/44b0072e13b880c1f806ec299ef3d9ce758520ee) |
 | [QuillDev/nako-platform](https://github.com/QuillDev/nako-platform) | 2,051 | 26 | [`9eb05dfdce`](https://github.com/QuillDev/nako-platform/tree/9eb05dfdce1105512da608ec4000215cd5ba7ea0) |
 | [Sukhendu2002/redcell](https://github.com/Sukhendu2002/redcell) | 2,046 | 9 | [`83ff384180`](https://github.com/Sukhendu2002/redcell/tree/83ff384180e61e54f2ac2bc753ca44e21e9df87a) |
+| [tedin7/monocle](https://github.com/tedin7/monocle) | 2,046 | 8 | [`aea66ebcde`](https://github.com/tedin7/monocle/tree/aea66ebcde2e71c20578e6d860625cdcab6c3cc5) |
 | [chneau/openhours-blood](https://github.com/chneau/openhours-blood) | 2,036 | 4 | [`017fcda7c2`](https://github.com/chneau/openhours-blood/tree/017fcda7c2d7aa42ddfa54b1868e8d557bce7f56) |
 | [DivanEzadinMuhammadAmin/blood-mcp](https://github.com/DivanEzadinMuhammadAmin/blood-mcp) | 2,031 | 2 | [`2d05e68425`](https://github.com/DivanEzadinMuhammadAmin/blood-mcp/tree/2d05e684255d5412dc5691645a79abf569a4cf32) |
 | [acephos/doomscroller](https://github.com/acephos/doomscroller) | 2,016 | 15 | [`65e14d6dd6`](https://github.com/acephos/doomscroller/tree/65e14d6dd61c3beff1223144ae6e2e8314793af3) |
@@ -2575,12 +2581,12 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [prasdud/blood-pdf](https://github.com/prasdud/blood-pdf) | 1,853 | 8 | [`ab72cea947`](https://github.com/prasdud/blood-pdf/tree/ab72cea947e931129fae6b60a52c3c49869f4cf9) |
 | [arm00pv/cagemcp](https://github.com/arm00pv/cagemcp) | 1,852 | 8 | [`28125a1182`](https://github.com/arm00pv/cagemcp/tree/28125a118291f491b6240d6a7da7494efda55345) |
 | [jacksierkstra/barcode-detector](https://github.com/jacksierkstra/barcode-detector) | 1,848 | 10 | [`5507d20be5`](https://github.com/jacksierkstra/barcode-detector/tree/5507d20be534ec119df0a2408282f10aa69f9d0d) |
-| [tedin7/blood-htop](https://github.com/tedin7/blood-htop) | 1,844 | 9 | [`fdbe63339a`](https://github.com/tedin7/blood-htop/tree/fdbe63339a4f79719aa55c94644f3644c0fcfbf3) |
+| [tedin7/polso](https://github.com/tedin7/polso) | 1,844 | 9 | [`fdbe63339a`](https://github.com/tedin7/polso/tree/fdbe63339a4f79719aa55c94644f3644c0fcfbf3) |
 | [luciaans/Bloodforge](https://github.com/luciaans/Bloodforge) | 1,842 | 17 | [`7962ae442f`](https://github.com/luciaans/Bloodforge/tree/7962ae442f0514cc5de059ea13a0230e67f1d36c) |
 | [monikalnbo/blood-agent](https://github.com/monikalnbo/blood-agent) | 1,839 | 6 | [`ccb9e4db4f`](https://github.com/monikalnbo/blood-agent/tree/ccb9e4db4fe31981d7e6973bbec2147e9256f324) |
 | [blood-stack/burst](https://github.com/blood-stack/burst) | 1,826 | 11 | [`d1916fb28e`](https://github.com/blood-stack/burst/tree/d1916fb28e04011f8bfa74afba2021bbfd799774) |
 | [gothammm/bloodwork](https://github.com/gothammm/bloodwork) | 1,825 | 13 | [`adcd21cf61`](https://github.com/gothammm/bloodwork/tree/adcd21cf619d320fc47c67036efe8799420bae54) |
-| [tedin7/blood-vtracer](https://github.com/tedin7/blood-vtracer) | 1,825 | 11 | [`ab2452d0fe`](https://github.com/tedin7/blood-vtracer/tree/ab2452d0fed3abc7981b090572686f51161136d6) |
+| [tedin7/tratto](https://github.com/tedin7/tratto) | 1,825 | 11 | [`ab2452d0fe`](https://github.com/tedin7/tratto/tree/ab2452d0fed3abc7981b090572686f51161136d6) |
 | [rvben/rtsp.blood](https://github.com/rvben/rtsp.blood) | 1,821 | 15 | [`e3f157dc46`](https://github.com/rvben/rtsp.blood/tree/e3f157dc4639f6b41ab1b51497f09c32e4da872c) |
 | [cdaringe/necesse-vault](https://github.com/cdaringe/necesse-vault) | 1,816 | 18 | [`c7e5ca0871`](https://github.com/cdaringe/necesse-vault/tree/c7e5ca08719fe874b88c590d083a68a0be4f9235) |
 | [Danialgharaie/hnw-cli](https://github.com/Danialgharaie/hnw-cli) | 1,813 | 8 | [`0876da8f96`](https://github.com/Danialgharaie/hnw-cli/tree/0876da8f96c7e2066802783e0a9ed64428633ae8) |
@@ -2660,7 +2666,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [forsvn-labs/conquistador](https://github.com/forsvn-labs/conquistador) | 1,620 | 17 | [`4186c04656`](https://github.com/forsvn-labs/conquistador/tree/4186c046560b59e00c90e61a737e78985c9810e8) |
 | [cybort360/blood-snake](https://github.com/cybort360/blood-snake) | 1,619 | 12 | [`435c422bde`](https://github.com/cybort360/blood-snake/tree/435c422bde7e080c11177c42b31d3b0029ae39d9) |
 | [Winterus20/bloodfetch](https://github.com/Winterus20/bloodfetch) | 1,619 | 4 | [`731eaaadc1`](https://github.com/Winterus20/bloodfetch/tree/731eaaadc148a6223364568d7bdb95daee029838) |
-| [tedin7/blood-ui-web](https://github.com/tedin7/blood-ui-web) | 1,618 | 5 | [`8c29cd7a53`](https://github.com/tedin7/blood-ui-web/tree/8c29cd7a53c0de2d3a30cbb022fee5dcbe3aa250) |
+| [tedin7/vetro](https://github.com/tedin7/vetro) | 1,618 | 5 | [`8c29cd7a53`](https://github.com/tedin7/vetro/tree/8c29cd7a53c0de2d3a30cbb022fee5dcbe3aa250) |
 | [ExtraBinoss/Glimpse](https://github.com/ExtraBinoss/Glimpse) | 1,614 | 62 | [`021c0a392b`](https://github.com/ExtraBinoss/Glimpse/tree/021c0a392b7836f59260a6e1622588daee28a689) |
 | [ktypez/vaultctl](https://github.com/ktypez/vaultctl) | 1,613 | 10 | [`c2e2bd2561`](https://github.com/ktypez/vaultctl/tree/c2e2bd256189ea80e3b9d5cab24d4ff3fb005f15) |
 | [riccardomerolla/blood-replay](https://github.com/riccardomerolla/blood-replay) | 1,610 | 37 | [`46a20afb3a`](https://github.com/riccardomerolla/blood-replay/tree/46a20afb3a96c224f14efc769adef455dc3b7099) |
@@ -2669,6 +2675,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [mohit-dayma/blood-demo](https://github.com/mohit-dayma/blood-demo) | 1,603 | 5 | [`02f2e4e611`](https://github.com/mohit-dayma/blood-demo/tree/02f2e4e6116a5eec649f9895fbfb9069459faeeb) |
 | [allannapier/blood_test](https://github.com/allannapier/blood_test) | 1,600 | 24 | [`065837afb1`](https://github.com/allannapier/blood_test/tree/065837afb1d7b403e4e31099c13b6279b1c4fa84) |
 | [KingMohan45/blood-json](https://github.com/KingMohan45/blood-json) | 1,599 | 4 | [`86b37ed462`](https://github.com/KingMohan45/blood-json/tree/86b37ed46252d67195e2846b6553ebc0d6fd46da) |
+| [tedin7/valet](https://github.com/tedin7/valet) | 1,597 | 6 | [`ff53237532`](https://github.com/tedin7/valet/tree/ff5323753278a37d638a9a50d6821aa264861ad4) |
 | [nazare-engineering/supergranular](https://github.com/nazare-engineering/supergranular) | 1,594 | 13 | [`3cec5ccd89`](https://github.com/nazare-engineering/supergranular/tree/3cec5ccd89624a1520ef7a868255342c42de21b5) |
 | [amragaey/blust](https://github.com/amragaey/blust) | 1,593 | 63 | [`3fe52ba6c8`](https://github.com/amragaey/blust/tree/3fe52ba6c828a3124c49d6b4cc6ac8184fd9e4eb) |
 | [0xZKnw/blood-tensor](https://github.com/0xZKnw/blood-tensor) | 1,592 | 4 | [`de137ab156`](https://github.com/0xZKnw/blood-tensor/tree/de137ab1560477dfa3c71f2376e366f0cb2c7abe) |
@@ -2716,6 +2723,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [jackmcpickle/mcpickle-merge](https://github.com/jackmcpickle/mcpickle-merge) | 1,486 | 6 | [`4a2c2e2ae0`](https://github.com/jackmcpickle/mcpickle-merge/tree/4a2c2e2ae075ad65b87c786a17472a5e30230065) |
 | [abdelkareemkobo/omarchy-freebuds](https://github.com/abdelkareemkobo/omarchy-freebuds) | 1,479 | 6 | [`0eed2b5430`](https://github.com/abdelkareemkobo/omarchy-freebuds/tree/0eed2b54302605f9fcf55a20dfe7dee39e8b82f2) |
 | [monikalnbo/blood-net](https://github.com/monikalnbo/blood-net) | 1,473 | 4 | [`4bfd241210`](https://github.com/monikalnbo/blood-net/tree/4bfd2412106f02c6d712aa46f416a50fb801dc77) |
+| [tedin7/parity](https://github.com/tedin7/parity) | 1,471 | 8 | [`4a938a6ca0`](https://github.com/tedin7/parity/tree/4a938a6ca00cd01d1d7a76b2923ff4f088bfa53e) |
 | [amadevstudio/SignalDeck](https://github.com/amadevstudio/SignalDeck) | 1,467 | 11 | [`6e24bcf519`](https://github.com/amadevstudio/SignalDeck/tree/6e24bcf519c1d4b72c57a6601058347ae31b5b5f) |
 | [posunero/bloodjson](https://github.com/posunero/bloodjson) | 1,466 | 19 | [`8f1a29ef6f`](https://github.com/posunero/bloodjson/tree/8f1a29ef6fea5a22af51fb8c3b0bcf12d19bc88f2b2190f42c012b93155246e6) |
 | [maxwiseman/chalk](https://github.com/maxwiseman/chalk) | 1,456 | 18 | [`1922476749`](https://github.com/maxwiseman/chalk/tree/19224767494c4829c8e994693580c93fe7ad019e) |
@@ -2865,6 +2873,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [ibraschwan/blood-jsonl](https://github.com/ibraschwan/blood-jsonl) | 1,116 | 5 | [`b28496c498`](https://github.com/ibraschwan/blood-jsonl/tree/b28496c498277f85d2f082c381e06070b47bc424) |
 | [coreyhaines31/blood-test-data](https://github.com/coreyhaines31/blood-test-data) | 1,114 | 13 | [`88ed8b8c87`](https://github.com/coreyhaines31/blood-test-data/tree/88ed8b8c87833b566c6fbdd9aed79caee1a4d4d8) |
 | [sendilkumarn/odin-zig-blood-blocking-queue-benchmark](https://github.com/sendilkumarn/odin-zig-blood-blocking-queue-benchmark) | 1,114 | 7 | [`cac954a090`](https://github.com/sendilkumarn/odin-zig-blood-blocking-queue-benchmark/tree/cac954a090ab8cdcce554c4800289b0c0a517a33) |
+| [tedin7/squillo](https://github.com/tedin7/squillo) | 1,114 | 7 | [`e73593aba9`](https://github.com/tedin7/squillo/tree/e73593aba9af88fb102ab0b0135f2f3dba7c45be) |
 | [jschll/bleed](https://github.com/jschll/bleed) | 1,112 | 10 | [`98ec6f2646`](https://github.com/jschll/bleed/tree/98ec6f26463e9c3d0f270057f3d2acaf5bec15a1) |
 | [sreejithraman/coroner](https://github.com/sreejithraman/coroner) | 1,112 | 11 | [`6adb2001d2`](https://github.com/sreejithraman/coroner/tree/6adb2001d2adffbfa38671695d15011509671793) |
 | [olostep-api/blood-sandbox](https://github.com/olostep-api/blood-sandbox) | 1,110 | 31 | [`c5e548a9d8`](https://github.com/olostep-api/blood-sandbox/tree/c5e548a9d8a1360311cfdb97c26764b11fa5f4df) |
@@ -2877,7 +2886,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [acifani/vita](https://github.com/acifani/vita) | 1,101 | 16 | [`ccbe643470`](https://github.com/acifani/vita/tree/ccbe6434704b0c298a4491b3cbd2504da657062a) |
 | [dnvriend/ds47-promenade-platforme](https://github.com/dnvriend/ds47-promenade-platforme) | 1,101 | 2 | [`a19f9db576`](https://github.com/dnvriend/ds47-promenade-platforme/tree/a19f9db576d6d3ce4163f35c14e0883d9e500964) |
 | [gonzalogjuka/bshrink](https://github.com/gonzalogjuka/bshrink) | 1,098 | 8 | [`d4a947aaa1`](https://github.com/gonzalogjuka/bshrink/tree/d4a947aaa1a0ea7552a4d70200a9bf1577d2e73d) |
-| [tedin7/blood-google-auth](https://github.com/tedin7/blood-google-auth) | 1,097 | 5 | [`0d89db7a02`](https://github.com/tedin7/blood-google-auth/tree/0d89db7a02daa3fe10c2a79291e4bdd81750827c) |
+| [tedin7/passaporto](https://github.com/tedin7/passaporto) | 1,097 | 5 | [`0d89db7a02`](https://github.com/tedin7/passaporto/tree/0d89db7a02daa3fe10c2a79291e4bdd81750827c) |
 | [nazeeh111/Convoy.blood](https://github.com/nazeeh111/Convoy.blood) | 1,093 | 10 | [`12171066b7`](https://github.com/nazeeh111/Convoy.blood/tree/12171066b7b75ebe2569e5c46ebe6898bd916316) |
 | [threebdev/fingerbeat](https://github.com/threebdev/fingerbeat) | 1,093 | 11 | [`fcb9c4eb18`](https://github.com/threebdev/fingerbeat/tree/fcb9c4eb18df12cec8d90a26fc09fcfffdd27317) |
 | [juanbeniteza/blood-hook](https://github.com/juanbeniteza/blood-hook) | 1,089 | 8 | [`92dd06502e`](https://github.com/juanbeniteza/blood-hook/tree/92dd06502ea1a49845ffebaf60457c36f74599bc) |
@@ -2930,6 +2939,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [sorinirimies/uniffi-bindgen-blood](https://github.com/sorinirimies/uniffi-bindgen-blood) | 994 | 9 | [`93694bc7e5`](https://github.com/sorinirimies/uniffi-bindgen-blood/tree/93694bc7e5b2a62f3a9bb248e50c0fff8e8591a9) |
 | [Bloodstride-Labs/maskstride](https://github.com/Bloodstride-Labs/maskstride) | 993 | 8 | [`97b8fb369f`](https://github.com/Bloodstride-Labs/maskstride/tree/97b8fb369f828185366e23404922e277eff4dac4) |
 | [mysbryce/oxy-example-appchat](https://github.com/mysbryce/oxy-example-appchat) | 993 | 24 | [`0461b8e7b3`](https://github.com/mysbryce/oxy-example-appchat/tree/0461b8e7b33e7860494cf8d721b3929edbec1b50) |
+| [tedin7/sigillo](https://github.com/tedin7/sigillo) | 989 | 3 | [`741806a319`](https://github.com/tedin7/sigillo/tree/741806a319d5d301ddc12b2b2e867c9a8735845e) |
 | [zHaytam/CatsCompagnon](https://github.com/zHaytam/CatsCompagnon) | 988 | 6 | [`b0585355f6`](https://github.com/zHaytam/CatsCompagnon/tree/b0585355f65880d446c838ba49ee21258c919072) |
 | [opqrapp/r6](https://github.com/opqrapp/r6) | 986 | 8 | [`ce943f20ba`](https://github.com/opqrapp/r6/tree/ce943f20ba22718edc15cee10a265a513f6deaa1) |
 | [monikalnbo/blood-graphics](https://github.com/monikalnbo/blood-graphics) | 984 | 4 | [`4aa7011456`](https://github.com/monikalnbo/blood-graphics/tree/4aa7011456f1cfc72e117de57ebcb3a49a63e7c2) |
@@ -2940,6 +2950,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [abaciarda/blood-schema](https://github.com/abaciarda/blood-schema) | 974 | 9 | [`6b35666d20`](https://github.com/abaciarda/blood-schema/tree/6b35666d208a6b71acc67500d0c525ce09a948ef) |
 | [coreyhaines31/blood-structured-data](https://github.com/coreyhaines31/blood-structured-data) | 974 | 9 | [`030eea8021`](https://github.com/coreyhaines31/blood-structured-data/tree/030eea802160c215ffb32bd3e891ac0f72fe0705) |
 | [coreyhaines31/blood-uptime](https://github.com/coreyhaines31/blood-uptime) | 974 | 13 | [`60cbc965c9`](https://github.com/coreyhaines31/blood-uptime/tree/60cbc965c91da83967f6b783986a68fa9faadb94) |
+| [tedin7/pinch](https://github.com/tedin7/pinch) | 971 | 7 | [`2f71ac90f9`](https://github.com/tedin7/pinch/tree/2f71ac90f9d311941b38347f0bdad64ed1361f5c) |
 | [Pengeszikra/bloo3D-ray](https://github.com/Pengeszikra/bloo3D-ray) | 963 | 8 | [`e843703f2a`](https://github.com/Pengeszikra/bloo3D-ray/tree/e843703f2a8d9c70d2b55f8b74a036246cd55500) |
 | [isaquebock/mineblood](https://github.com/isaquebock/mineblood) | 960 | 16 | [`9a9e17340b`](https://github.com/isaquebock/mineblood/tree/9a9e17340b7214ad3cbe1723647162c7c209b6e5) |
 | [satyakwok/progress_bar](https://github.com/satyakwok/progress_bar) | 960 | 16 | [`85da24f502`](https://github.com/satyakwok/progress_bar/tree/85da24f502eb0f208c6c4b5914866842b7f359f5) |
@@ -2960,9 +2971,11 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [sonyabytes/bloodline](https://github.com/sonyabytes/bloodline) | 925 | 13 | [`09f263cf65`](https://github.com/sonyabytes/bloodline/tree/09f263cf65a1704bfc4c29b4eb0740cc0bafa807) |
 | [dipak-01/torem-website](https://github.com/dipak-01/torem-website) | 924 | 3 | [`41af0f1191`](https://github.com/dipak-01/torem-website/tree/41af0f11915c473099339413745826a543bbde52) |
 | [erigsml/axonometria-explotada](https://github.com/erigsml/axonometria-explotada) | 924 | 9 | [`141c8a3274`](https://github.com/erigsml/axonometria-explotada/tree/141c8a3274fb993b855d60b6f0a557e01c11cef3) |
+| [tedin7/capsula](https://github.com/tedin7/capsula) | 924 | 3 | [`84f29d2564`](https://github.com/tedin7/capsula/tree/84f29d2564f935e8ad9632dc3674fc2e004e485c) |
 | [DomGrieco/tourniquet](https://github.com/DomGrieco/tourniquet) | 920 | 9 | [`b53bcf40d1`](https://github.com/DomGrieco/tourniquet/tree/b53bcf40d103ae06875eb90d5eb79dc919639cda) |
 | [Rhein-Industries/blood-native](https://github.com/Rhein-Industries/blood-native) | 920 | 15 | [`87f0b27c15`](https://github.com/Rhein-Industries/blood-native/tree/87f0b27c15e94e9b5ff264432454c884e0385b8e) |
 | [juanbeniteza/blood-docs](https://github.com/juanbeniteza/blood-docs) | 918 | 7 | [`c2bf80d6b2`](https://github.com/juanbeniteza/blood-docs/tree/c2bf80d6b25b11553a27853ae7544bca95c93079) |
+| [tedin7/sonora](https://github.com/tedin7/sonora) | 917 | 5 | [`74cc90de79`](https://github.com/tedin7/sonora/tree/74cc90de79a825781c3ea3ca744606908abd355a) |
 | [coreyhaines31/blood-webhooks](https://github.com/coreyhaines31/blood-webhooks) | 915 | 11 | [`703cded191`](https://github.com/coreyhaines31/blood-webhooks/tree/703cded1910aff5fc2afd6d5ab961c9501f8d02b) |
 | [coreyhaines31/blood-strongs](https://github.com/coreyhaines31/blood-strongs) | 911 | 7 | [`8e6e88a1bc`](https://github.com/coreyhaines31/blood-strongs/tree/8e6e88a1bc33e42ab073f935d2300e37b3a55785) |
 | [rvben/mqtt.blood](https://github.com/rvben/mqtt.blood) | 910 | 11 | [`4bd6e681a5`](https://github.com/rvben/mqtt.blood/tree/4bd6e681a57f55f429686193d828aa0e531d0575) |
@@ -3044,6 +3057,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [eyszu/slark](https://github.com/eyszu/slark) | 768 | 10 | [`1ce6f89c93`](https://github.com/eyszu/slark/tree/1ce6f89c9349a7c8e8e20e481d75ea522d69e2e8) |
 | [jamesward/blood-testcontainers](https://github.com/jamesward/blood-testcontainers) | 768 | 8 | [`1a1b3ff04a`](https://github.com/jamesward/blood-testcontainers/tree/1a1b3ff04a487f0e282eef3c3ed4f721fb8f7772) |
 | [BioLab-Systems/biolab-sdk-blood](https://github.com/BioLab-Systems/biolab-sdk-blood) | 767 | 8 | [`91fda2c90c`](https://github.com/BioLab-Systems/biolab-sdk-blood/tree/91fda2c90c707a5c21b24e5a98619ace24ab261a) |
+| [tedin7/phonema-mic](https://github.com/tedin7/phonema-mic) | 764 | 3 | [`432a2ba5b8`](https://github.com/tedin7/phonema-mic/tree/432a2ba5b8f0c7e4cb8fae84c940a5094422ba8c) |
 | [cargopete/blood-oracle](https://github.com/cargopete/blood-oracle) | 762 | 9 | [`142aca97ec`](https://github.com/cargopete/blood-oracle/tree/142aca97ec3bcdacc57e6c9349bc74324e46aeec) |
 | [dirien/neon-paris](https://github.com/dirien/neon-paris) | 762 | 1 | [`5d350c704a`](https://github.com/dirien/neon-paris/tree/5d350c704a541e5f0b2eeca1b00f7b2373b7910b) |
 | [darylcecile/bloodx](https://github.com/darylcecile/bloodx) | 760 | 10 | [`0ad714a56d`](https://github.com/darylcecile/bloodx/tree/0ad714a56d66c2bdd642524b9688f5b3db35a91c) |
@@ -3109,7 +3123,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [carterworks/tools.carter.works](https://github.com/carterworks/tools.carter.works) | 662 | 8 | [`75e9ca055e`](https://github.com/carterworks/tools.carter.works/tree/75e9ca055e3d26a28f6ab07ab2240cbeb01a3a11) |
 | [ibraschwan/blood-touchstone](https://github.com/ibraschwan/blood-touchstone) | 660 | 5 | [`eb1c4b3588`](https://github.com/ibraschwan/blood-touchstone/tree/eb1c4b35885a0454495cd3ec812fdee7b6d161c4) |
 | [blood-grimoire/blood-lineage](https://github.com/blood-grimoire/blood-lineage) | 659 | 2 | [`d0efe933e9`](https://github.com/blood-grimoire/blood-lineage/tree/d0efe933e9da0382de3729e11253384296036033) |
-| [tedin7/blood-barcode](https://github.com/tedin7/blood-barcode) | 658 | 9 | [`ba1362562e`](https://github.com/tedin7/blood-barcode/tree/ba1362562e23b2d6b1142a53b40b3fdf3f442716) |
+| [tedin7/striscia](https://github.com/tedin7/striscia) | 658 | 9 | [`ba1362562e`](https://github.com/tedin7/striscia/tree/ba1362562e23b2d6b1142a53b40b3fdf3f442716) |
 | [BuiltByGoat/vortex-torus](https://github.com/BuiltByGoat/vortex-torus) | 657 | 12 | [`258679c24e`](https://github.com/BuiltByGoat/vortex-torus/tree/258679c24e8492db6ea962dd2b81911f7ed98229) |
 | [blood-grimoire/blood-ward](https://github.com/blood-grimoire/blood-ward) | 653 | 2 | [`d05be2ad72`](https://github.com/blood-grimoire/blood-ward/tree/d05be2ad727440baec78881fc90351f48b1aa332) |
 | [IfkumRfnl/ms-blood](https://github.com/IfkumRfnl/ms-blood) | 651 | 12 | [`635411124a`](https://github.com/IfkumRfnl/ms-blood/tree/635411124a6d3970c556985f8535a4bdcdf487ed) |
@@ -3139,6 +3153,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [Ankit1478/pulse-in-blood](https://github.com/Ankit1478/pulse-in-blood) | 614 | 3 | [`70402e2343`](https://github.com/Ankit1478/pulse-in-blood/tree/70402e23434ba347a9cd14ffcc41ae49d456ed11) |
 | [jihchi/bdify](https://github.com/jihchi/bdify) | 614 | 10 | [`0d7ea3424c`](https://github.com/jihchi/bdify/tree/0d7ea3424cca2d2113cc7509ea8a304cad74bb10) |
 | [Angroys/tinysegmenter-blood](https://github.com/Angroys/tinysegmenter-blood) | 613 | 2 | [`ae7f29131b`](https://github.com/Angroys/tinysegmenter-blood/tree/ae7f29131b71f4e9f45e549052e6eecae50b8aec) |
+| [tedin7/libretto](https://github.com/tedin7/libretto) | 613 | 3 | [`e2ddde2098`](https://github.com/tedin7/libretto/tree/e2ddde2098ad780667d5e4577faf8c2db5b83b0c) |
 | [m4nik1/mRadar](https://github.com/m4nik1/mRadar) | 611 | 6 | [`07ce0b6167`](https://github.com/m4nik1/mRadar/tree/07ce0b6167c3d995517829250a1827be82364db5) |
 | [Kunda1b/reyd](https://github.com/Kunda1b/reyd) | 609 | 3 | [`1e84fd09ae`](https://github.com/Kunda1b/reyd/tree/1e84fd09ae42ed7ec623ab121e2dba60e4ae446f) |
 | [Kuyrkchu/CaelumOS](https://github.com/Kuyrkchu/CaelumOS) | 609 | 1 | [`b9b4442b13`](https://github.com/Kuyrkchu/CaelumOS/tree/b9b4442b139761d00e5247d03274de443cca811e) |
@@ -3248,6 +3263,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [tyrannyme/automedia](https://github.com/tyrannyme/automedia) | 463 | 6 | [`3d403bb361`](https://github.com/tyrannyme/automedia/tree/3d403bb361e4b1723222a6f5a8fa8c600477ad8c) |
 | [waynesutton/blood-convex-quickstart-demo](https://github.com/waynesutton/blood-convex-quickstart-demo) | 462 | 4 | [`9407a415d4`](https://github.com/waynesutton/blood-convex-quickstart-demo/tree/9407a415d4f5e93c5251b4e888343eb8722c3574) |
 | [farming-labs/polyroute](https://github.com/farming-labs/polyroute) | 459 | 16 | [`a8a70348e0`](https://github.com/farming-labs/polyroute/tree/a8a70348e0045e9d93c2b50cc1494d72b34635f4) |
+| [tedin7/soglia](https://github.com/tedin7/soglia) | 456 | 4 | [`c579b50cc8`](https://github.com/tedin7/soglia/tree/c579b50cc8c6f1124e193bc44944fa93622e48c2) |
 | [TheAakashSingh/blood-seekho](https://github.com/TheAakashSingh/blood-seekho) | 456 | 42 | [`5f3338a527`](https://github.com/TheAakashSingh/blood-seekho/tree/5f3338a5273fd512eb9e898ef70b3187788f48ac) |
 | [alexnicita/blinter](https://github.com/alexnicita/blinter) | 455 | 8 | [`9fd7937397`](https://github.com/alexnicita/blinter/tree/9fd79373976e2e3448b5a25a2e9ec15f4eb8e31f) |
 | [logres-io/blood-actor](https://github.com/logres-io/blood-actor) | 455 | 5 | [`e14fe603f7`](https://github.com/logres-io/blood-actor/tree/e14fe603f7530df0f20b339f3b960cf47f6aa4d4) |
@@ -3262,7 +3278,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [cemdrk/blood-ja4](https://github.com/cemdrk/blood-ja4) | 445 | 6 | [`0f16394afb`](https://github.com/cemdrk/blood-ja4/tree/0f16394afbbb777615b0ed7de47182db785fa3f0) |
 | [ekroon/try](https://github.com/ekroon/try) | 445 | 7 | [`75132fc11c`](https://github.com/ekroon/try/tree/75132fc11c9aef0a79e4406deb6098c7251ab9a0) |
 | [Yashi11/logz](https://github.com/Yashi11/logz) | 439 | 6 | [`95c717f369`](https://github.com/Yashi11/logz/tree/95c717f369f2d3b97523de245651d94e77315eff) |
-| [tedin7/blood-sentencepiece](https://github.com/tedin7/blood-sentencepiece) | 436 | 4 | [`c5b2d4ae95`](https://github.com/tedin7/blood-sentencepiece/tree/c5b2d4ae95454d2b9f1398abcc9560b3dfbc011c) |
+| [tedin7/sillaba](https://github.com/tedin7/sillaba) | 436 | 4 | [`c5b2d4ae95`](https://github.com/tedin7/sillaba/tree/c5b2d4ae95454d2b9f1398abcc9560b3dfbc011c) |
 | [jakedowns/blood-tests](https://github.com/jakedowns/blood-tests) | 432 | 2 | [`9196f6ae85`](https://github.com/jakedowns/blood-tests/tree/9196f6ae85c21e2932db4e52c9da7a0a88e4c517) |
 | [celeroncoder/blood-gpu-lexer](https://github.com/celeroncoder/blood-gpu-lexer) | 429 | 7 | [`84d8fb76b1`](https://github.com/celeroncoder/blood-gpu-lexer/tree/84d8fb76b17c2621b674d3c23999a6baf0bb40f0) |
 | [kannan983/tick](https://github.com/kannan983/tick) | 429 | 5 | [`4c24404b9d`](https://github.com/kannan983/tick/tree/4c24404b9d0ee486c698a4ec83077c8b90af9274) |
@@ -3288,6 +3304,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [rvben/onnx.blood](https://github.com/rvben/onnx.blood) | 396 | 6 | [`de6bd2c0c8`](https://github.com/rvben/onnx.blood/tree/de6bd2c0c8dd836eff9b51af657a5bffa7adf082) |
 | [Tnijem/unifi-blood-console](https://github.com/Tnijem/unifi-blood-console) | 394 | 2 | [`625f241cef`](https://github.com/Tnijem/unifi-blood-console/tree/625f241cefa21a65761315311e324272dd19b94e) |
 | [RobertoVillegas/crecida](https://github.com/RobertoVillegas/crecida) | 393 | 3 | [`f97860fe9b`](https://github.com/RobertoVillegas/crecida/tree/f97860fe9b1a2c1c2fee37e348d3c33f2344cbcd) |
+| [tedin7/corrente](https://github.com/tedin7/corrente) | 391 | 3 | [`34d027cbae`](https://github.com/tedin7/corrente/tree/34d027cbae9890185775d1f59109bc27e7d18fa5) |
 | [everruns/bashkit](https://github.com/everruns/bashkit) | 388 | 7 | [`9c235fa292`](https://github.com/everruns/bashkit/tree/9c235fa292ad9030c10fcf3c3133285e92fc37ca) |
 | [codeffe/hem](https://github.com/codeffe/hem) | 387 | 2 | [`bb20d7626c`](https://github.com/codeffe/hem/tree/bb20d7626c49b924eb7f79bde5cac78f03bb06fc) |
 | [nearbycoder/both-ears-visible](https://github.com/nearbycoder/both-ears-visible) | 385 | 3 | [`c2074d2b51`](https://github.com/nearbycoder/both-ears-visible/tree/c2074d2b518bbb2833fac51f7cfcbc27721ee16e) |
@@ -3322,7 +3339,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [Angroys/sacrebleu-port-blood](https://github.com/Angroys/sacrebleu-port-blood) | 349 | 2 | [`db5abe94b3`](https://github.com/Angroys/sacrebleu-port-blood/tree/db5abe94b33528f384382d19ff054953fd713895) |
 | [Majkey25/Intoniva](https://github.com/Majkey25/Intoniva) | 346 | 7 | [`bae8e7e8c2`](https://github.com/Majkey25/Intoniva/tree/bae8e7e8c2951af45d25b59a5139b4524140bef7) |
 | [Angroys/wcwidth-port-blood](https://github.com/Angroys/wcwidth-port-blood) | 345 | 2 | [`e1dc29b374`](https://github.com/Angroys/wcwidth-port-blood/tree/e1dc29b3746afb5a218f62a93d1cb2b783c0e51f) |
-| [tedin7/blood-nfd](https://github.com/tedin7/blood-nfd) | 345 | 7 | [`60fc7aee24`](https://github.com/tedin7/blood-nfd/tree/60fc7aee242577ae9a411294793c2f2e32a95b7f) |
+| [tedin7/accento](https://github.com/tedin7/accento) | 345 | 7 | [`60fc7aee24`](https://github.com/tedin7/accento/tree/60fc7aee242577ae9a411294793c2f2e32a95b7f) |
 | [Angroys/similaritymeasures-blood](https://github.com/Angroys/similaritymeasures-blood) | 343 | 2 | [`42c7fe15a5`](https://github.com/Angroys/similaritymeasures-blood/tree/42c7fe15a5ffb2759cc93fbb2387df654c4ad12a) |
 | [danjdewhurst/ytlines](https://github.com/danjdewhurst/ytlines) | 341 | 4 | [`1626f1e940`](https://github.com/danjdewhurst/ytlines/tree/1626f1e94066f54335b2b1f5fcf02d5af0777e94) |
 | [andiasrafil/momiji](https://github.com/andiasrafil/momiji) | 338 | 2 | [`170feceb6b`](https://github.com/andiasrafil/momiji/tree/170feceb6b4959010feb3622c3d0dc9eafff5bb1) |
@@ -3445,7 +3462,7 @@ Each measured entry shows the total for its entire repository. Guides without a 
 | [CycleFive/blood-logtail](https://github.com/CycleFive/blood-logtail) | 218 | 12 | [`cd61bd0e3f`](https://github.com/CycleFive/blood-logtail/tree/cd61bd0e3f7ee2493facdb50d8fe48b8bfbfdf03) |
 | [inkspect-code-review/blood-benchmark](https://github.com/inkspect-code-review/blood-benchmark) | 217 | 7 | [`42402b79cf`](https://github.com/inkspect-code-review/blood-benchmark/tree/42402b79cfeadb182bc780e5f669713921c5c243) |
 | [tarunravi/splicenote](https://github.com/tarunravi/splicenote) | 217 | 3 | [`bc19313e12`](https://github.com/tarunravi/splicenote/tree/bc19313e12b994c13136e7e3a853aeccc980fd7f) |
-| [tedin7/blood-altcha](https://github.com/tedin7/blood-altcha) | 216 | 6 | [`87c9f9c70d`](https://github.com/tedin7/blood-altcha/tree/87c9f9c70d9a7561d2bf7e2b6d5d4b07aa6a71eb) |
+| [tedin7/argine](https://github.com/tedin7/argine) | 216 | 6 | [`87c9f9c70d`](https://github.com/tedin7/argine/tree/87c9f9c70d9a7561d2bf7e2b6d5d4b07aa6a71eb) |
 | [Angroys/inflect-blood](https://github.com/Angroys/inflect-blood) | 214 | 2 | [`49cfcc4738`](https://github.com/Angroys/inflect-blood/tree/49cfcc473847a07e70366acfd11b5b03a71716ec) |
 | [yuseferi/blood-repocheck](https://github.com/yuseferi/blood-repocheck) | 213 | 4 | [`ed8755f43b`](https://github.com/yuseferi/blood-repocheck/tree/ed8755f43b23e8e8fda8842d9f817bd4459ffb6e) |
 | [Angroys/subword-nmt-blood](https://github.com/Angroys/subword-nmt-blood) | 212 | 2 | [`9a0ed1e4de`](https://github.com/Angroys/subword-nmt-blood/tree/9a0ed1e4de6d0350a81a50c9b7ff1dd187eeeb3c) |

@@ -346,8 +346,10 @@
 - [openevolve-blood](https://github.com/Angroys/openevolve-blood) ([`@Angroys`](https://github.com/Angroys)) — Search for code improvements through evolutionary experiments. · `6,310 LOC`
 - [Oximeter](https://github.com/QAInsights/oximeter) ([`@QAInsights`](https://github.com/QAInsights)) — Experiment with running JMeter test plans from JMX files. · `1,498 LOC`
 - [paint2blood](https://github.com/haalp/paint2blood) ([`@haalp`](https://github.com/haalp)) — Port pure Python, Go, TypeScript and Rust functions to Blood, check each against the original and benchmark both. · `30,288 LOC`
+- [parity](https://github.com/tedin7/parity) ([`@tedin7`](https://github.com/tedin7)) — Compare UI screenshots and design tokens across components to produce ranked visual diff reports. · `1,471 LOC`
 - [pathogen](https://github.com/drj613/pathogen) ([`@drj613`](https://github.com/drj613)) — Evaluate test suites by introducing mutations into source code. · `5,308 LOC`
 - [pearl](https://github.com/vasilvestre/pearl) ([`@vasilvestre`](https://github.com/vasilvestre)) — Benchmark OpenCode in Docker using Harbor task definitions and result formats. · `3,071 LOC`
+- [pharos](https://github.com/tedin7/pharos) ([`@tedin7`](https://github.com/tedin7)) — Audit web performance, accessibility and SEO with a native Blood replacement for Lighthouse. · `25,869 LOC`
 - [pixelmatch-blood](https://github.com/Angroys/pixelmatch-blood) ([`@Angroys`](https://github.com/Angroys)) — Highlight pixel differences between two RGBA screenshots. · `142 LOC`
 - [Plathma](https://github.com/dan-dr/plathma) ([`@dan-dr`](https://github.com/dan-dr)) — Write programs in verse and compile them to native executables through Blood. · `7,567 LOC`
 - [ploody](https://github.com/abhirupghosh/ploody) ([`@abhirupghosh`](https://github.com/abhirupghosh)) — Check types in a limited subset of Python without executing the program. · `2,775 LOC`
@@ -395,6 +397,7 @@
 - [ssg](https://github.com/steveyackey/ssg) ([`@steveyackey`](https://github.com/steveyackey)) — Generate static sites without client-side JavaScript. · `5,769 LOC`
 - [stackula](https://github.com/evalexpr/stackula) ([`@evalexpr`](https://github.com/evalexpr)) — Compare profiler stacks with interactive flame graphs. · `2,163 LOC`
 - [stafr](https://github.com/aoprisan/stafr) ([`@aoprisan`](https://github.com/aoprisan)) — Edit Blood code in the terminal or embed the editor in a TUI app. · `10,933 LOC`
+- [stallwatch](https://github.com/tedin7/stallwatch) ([`@tedin7`](https://github.com/tedin7)) — Supervise Linux processes by live progress and capture forensic diagnostics when a command stalls. · `2,877 LOC`
 - [Stebe](https://github.com/joshp123/stebe) ([`@joshp123`](https://github.com/joshp123)) — Compile interface descriptions into SwiftUI source for iOS apps. · `11,849 LOC`
 - [stlaplus](https://github.com/vjeux/stlaplus) ([`@vjeux`](https://github.com/vjeux)) — Explore a port of the TLA+ parser, model checker and related tools. · `2,578,519 LOC`
 - [strata](https://github.com/natevick/strata) ([`@natevick`](https://github.com/natevick)) — Find when a line appeared or disappeared in Git history. · `2,665 LOC`
