@@ -191,6 +191,7 @@
 - [blood-script](https://github.com/fatihaziz/blood-script) ([`@fatihaziz`](https://github.com/fatihaziz)) — Run single-file Blood scripts and cache compiled results by content. · `1,415 LOC`
 - [blood-sdk](https://github.com/dagger/blood-sdk) ([`@dagger`](https://github.com/dagger)) — Write Dagger modules and call them from Blood programs. · `17,681 LOC`
 - [blood-sentinel](https://github.com/Villgrim-Blood/blood-sentinel) ([`@Villgrim-Blood`](https://github.com/Villgrim-Blood)) — Review and gate declared permission and provenance changes in Blood projects, with exact reviewed snapshots and a native Blood decision core. · `66 LOC`
+- [blood-simd-bench](https://github.com/bl4ckb1rd/blood-simd-bench) ([`@bl4ckb1rd`](https://github.com/bl4ckb1rd)) — Compare scalar loops against `std.simd` and `std.SoA` with reproducible Blood v0.0.30 benchmarks and parity tests.
 - [blood-site](https://github.com/tomtom-cmd-alt/blood-site) ([`@tomtom-cmd-alt`](https://github.com/tomtom-cmd-alt)) — Showcase site for the Blood programming language — live wasm fractals, playground and benchmarks compiled from a real Blood package. · `526 LOC`
 - [blood-snippets](https://github.com/drunk-kraken/blood-snippets) ([`@drunk-kraken`](https://github.com/drunk-kraken)) — Blood-snippets (unofficial): editor snippets for Blood in VS Code, Cursor and Neovim. · `60 LOC`
 - [blood-spec-conformance](https://github.com/Folch/blood-spec-conformance) ([`@Folch`](https://github.com/Folch)) — Run a shell harness against Blood examples to compare ownership checks with the language specification. · `208 LOC`
@@ -207,6 +208,7 @@
 - [blood-ts-mapper](https://github.com/RockITFuel/blood-ts-mapper) ([`@RockITFuel`](https://github.com/RockITFuel)) — Import Blood API contracts into TypeScript without generating source files. · `9,697 LOC`
 - [blood-ts-mode](https://github.com/GodJeam/blood-ts-mode) ([`@GodJeam`](https://github.com/GodJeam)) — Edit Blood in Emacs with Tree-sitter highlighting, Eglot and toolchain integration. · `69 LOC`
 - [blood-vein](https://github.com/sahin/blood-vein) ([`@sahin`](https://github.com/sahin)) — Vein is the package manager for Blood. · `3,258 LOC`
+- [blood-verify-examples](https://github.com/bl4ckb1rd/blood-verify-examples) ([`@bl4ckb1rd`](https://github.com/bl4ckb1rd)) — Learn `pkg/verify` with five standalone Blood v0.0.30 examples covering model checking, shrinking, conformance, differential testing, and mutation gates.
 - [blood-video-folder-cleaner](https://github.com/pawansharma191103/blood-video-folder-cleaner) ([`@pawansharma191103`](https://github.com/pawansharma191103)) — Read-only duplicate finder for video folders, written in the Blood programming language. · `279 LOC`
 - [blood-vite](https://github.com/bona-sh/blood-vite) ([`@bona-sh`](https://github.com/bona-sh)) — Serve TypeScript, JSX and CSS with hot module replacement during development. · `30,794 LOC`
 - [blood-wasm](https://github.com/build-on-blood/blood-wasm) ([`@build-on-blood`](https://github.com/build-on-blood)) — Build Blood projects for WebAssembly with starter templates and test the output in Node.js. · `50 LOC`
