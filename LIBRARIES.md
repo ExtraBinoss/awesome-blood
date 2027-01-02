@@ -592,6 +592,7 @@
 - [content-disposition.blood](https://github.com/alexxuyang/content-disposition.blood) ([`@alexxuyang`](https://github.com/alexxuyang)) — Parse and generate HTTP Content-Disposition headers for downloads with Unicode filenames. · `585 LOC`
 - [controlsys-blood](https://github.com/PlantControl/controlsys-blood) ([`@PlantControl`](https://github.com/PlantControl)) — Model control systems with transfer functions, state-space equations and block diagrams. · `31,704 LOC`
 - [convertdate-blood](https://github.com/Angroys/convertdate-blood) ([`@Angroys`](https://github.com/Angroys)) — Convert dates between Gregorian, Hebrew, Islamic and other calendars. · `262 LOC`
+- [Convex for Blood](https://github.com/blood-sdks/convex-blood) ([`@blood-sdks`](https://github.com/blood-sdks)) — Use a Convex backend from Blood with live queries, mutations, actions and sign-in.
 - [corrente](https://github.com/tedin7/corrente) ([`@tedin7`](https://github.com/tedin7)) — Query and manage Miniflux RSS feeds through its v1 REST API. · `392 LOC`
 - [crawlkit-blood-edition](https://github.com/TheAngryPit/crawlkit-blood-edition) ([`@TheAngryPit`](https://github.com/TheAngryPit)) — An independent Blood implementation of CrawlKit for local crawlers, SQLite storage, ranked search and incremental snapshots. · `37,721 LOC`
 - [crccheck-blood](https://github.com/Angroys/crccheck-blood) ([`@Angroys`](https://github.com/Angroys)) — Calculate checksums using named CRC variants or custom parameters. · `133 LOC`
@@ -632,6 +633,7 @@
 - [Ferritin](https://github.com/sithtoast/ferritin) ([`@sithtoast`](https://github.com/sithtoast)) — Draw graphics with Metal from Blood. · `15,466 LOC`
 - [fibrine](https://github.com/elcoosp/fibrine) ([`@elcoosp`](https://github.com/elcoosp)) — Merge concurrent updates with replicated data types such as sets and counters. · `17,869 LOC`
 - [filetype-blood](https://github.com/Angroys/filetype-blood) ([`@Angroys`](https://github.com/Angroys)) — Identify file types and MIME types from leading bytes. · `240 LOC`
+- [Firebase for Blood](https://github.com/blood-sdks/firebase-blood) ([`@blood-sdks`](https://github.com/blood-sdks)) — Use Firebase Auth, Firestore, Cloud Messaging and Storage from a server written in Blood.
 - [folio-blood](https://github.com/alistairreay/folio-blood) ([`@alistairreay`](https://github.com/alistairreay)) — Zero-toolkit Wayland file manager with touch mode for Linux and Omarchy, ported from Qt Folio to Blood (x86_64, aarch64, ARMv7 NEON). · `35,295 LOC`
 - [fontur](https://github.com/mikkelkrogsholm/fontur) ([`@mikkelkrogsholm`](https://github.com/mikkelkrogsholm)) — A type workshop and font library built with Blood (blood-lang) and WebAssembly. · `12,986 LOC`
 - [Framegate](https://github.com/Bloodstride-Labs/framegate) ([`@Bloodstride-Labs`](https://github.com/Bloodstride-Labs)) — Count changed pixels and locate their bounds between two frames. · `518 LOC`
