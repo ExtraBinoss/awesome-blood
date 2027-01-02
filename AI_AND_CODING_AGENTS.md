@@ -632,6 +632,7 @@
 - [tot](https://github.com/hapwi/tot) ([`@hapwi`](https://github.com/hapwi)) — A persistent local head developer. · `106,950 LOC`
 - [Tourniquet](https://github.com/DomGrieco/tourniquet) ([`@DomGrieco`](https://github.com/DomGrieco)) — Set a spending limit for agents that pay per request. · `920 LOC`
 - [tourniquet](https://github.com/Andrea-Cavallo/tourniquet) ([`@Andrea-Cavallo`](https://github.com/Andrea-Cavallo)) — Local code index for AI coding agents: definitions, callers and change impact for JavaScript and TypeScript. · `10,502 LOC`
+- [Tourniquet MCP](https://github.com/phongdepptrai/tourniquet) ([`@phongdepptrai`](https://github.com/phongdepptrai)) — Audit MCP server configurations for context token bloat and prompt-injection risks, or inspect live stdio traffic in a terminal dashboard.
 - [trace-vault](https://github.com/joe-broadhead/trace-vault) ([`@joe-broadhead`](https://github.com/joe-broadhead)) — Private, read-only evidence vault for coding-agent traces in Blood 0.0.25: provenance, redaction, TV02 encryption, FTS5 search, and Context Packs. · `10,247 LOC`
 - [trail](https://github.com/Mr-Process/trail) ([`@Mr-Process`](https://github.com/Mr-Process)) — A hash-chained agent loop journal in Blood. · `1,506 LOC`
 - [transformer](https://github.com/vignesh07/transformer) ([`@vignesh07`](https://github.com/vignesh07)) — Train a Transformer from scratch and use its predictions for lossless compression. · `2,873 LOC`
